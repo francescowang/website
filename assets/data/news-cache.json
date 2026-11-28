@@ -1,214 +1,214 @@
 {
   "tech": [
     {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 490,
-      "comments": 204,
-      "source": "github.com"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 181,
+      "comments": 67,
+      "source": "tinysfo.com"
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 242,
-      "comments": 80,
-      "source": "xinyadu.github.io"
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 36,
+      "comments": 15,
+      "source": "github.com"
     },
     {
       "title": "Audible removes download option for purchased audiobooks",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 150,
-      "comments": 55,
+      "score": 966,
+      "comments": 396,
       "source": "consumerrights.wiki"
     },
     {
-      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "score": 59,
-      "comments": 27,
-      "source": "scriptor-pro.github.io"
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 172,
+      "comments": 63,
+      "source": "blog.adafruit.com"
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 878,
+      "comments": 327,
+      "source": "xinyadu.github.io"
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "score": 135,
+      "comments": 70,
+      "source": "earthquake.usgs.gov"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 534,
+      "comments": 206,
+      "source": "twitter.com"
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "score": 32,
+      "comments": 2,
+      "source": "rishigoomar.com"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 194,
+      "comments": 146,
+      "source": "emailfa.st"
+    },
+    {
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "score": 46,
+      "comments": 9,
+      "source": "proceedings.iclr.cc"
+    },
+    {
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "score": 55,
+      "comments": 21,
+      "source": "sega-dreamcast-info.com"
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "score": 19,
+      "comments": 13,
+      "source": "trost.co"
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "score": 13,
+      "comments": 11,
+      "source": "allthingsdistributed.com"
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 66,
-      "comments": 21,
+      "score": 242,
+      "comments": 75,
       "source": "malspark.com"
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "score": 459,
-      "comments": 119,
-      "source": "unkernel.dev"
+      "title": "Show HN: Pippin \u2013 Message your agents from any device",
+      "url": "https://pippin.chat",
+      "score": 9,
+      "comments": 1,
+      "source": "pippin.chat"
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "score": 10,
+      "comments": 0,
+      "source": "archive95.net"
+    },
+    {
+      "title": "Tilapia are multi-jawed monsters",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "score": 13,
+      "comments": 0,
+      "source": "signoregalilei.com"
+    },
+    {
+      "title": "Moratorium",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "score": 534,
+      "comments": 362,
+      "source": "www-cs-faculty.stanford.edu"
     },
     {
       "title": "Physics Breakthrough Simulator",
       "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "score": 5,
-      "comments": 0,
+      "score": 144,
+      "comments": 56,
       "source": "pages.ethanmdavidson.com"
     },
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "score": 206,
-      "comments": 27,
-      "source": "news.cornell.edu"
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 980,
+      "comments": 394,
+      "source": "github.com"
     },
     {
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "score": 252,
-      "comments": 140,
-      "source": "www-cs-faculty.stanford.edu"
+      "title": "R\u00f8dhals Man: a life at the end of the Mesolithic world",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+      "score": 17,
+      "comments": 3,
+      "source": "cambridge.org"
     },
     {
       "title": "Diablo II",
       "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "score": 72,
-      "comments": 25,
+      "score": 231,
+      "comments": 90,
       "source": "filfre.net"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "score": 495,
-      "comments": 174,
-      "source": "research.google"
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "score": 567,
+      "comments": 155,
+      "source": "unkernel.dev"
     },
     {
-      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-      "url": "https://github.com/MVS-sysgen/sysgen",
-      "score": 12,
+      "title": "Connect to a livestream and make a robot toss balls",
+      "url": "https://balltoss.comma.ai/",
+      "score": 10,
       "comments": 1,
-      "source": "github.com"
-    },
-    {
-      "title": "The Balatro Timeline",
-      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-      "score": 465,
-      "comments": 139,
-      "source": "localthunk.com"
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "score": 482,
-      "comments": 306,
-      "source": "generativehistory.substack.com"
+      "source": "balltoss.comma.ai"
     },
     {
       "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "score": 11,
-      "comments": 3,
+      "score": 87,
+      "comments": 72,
       "source": "github.com"
     },
     {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "score": 120,
-      "comments": 35,
-      "source": "worldofinteriors.com"
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "score": 270,
+      "comments": 40,
+      "source": "news.cornell.edu"
     },
     {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "score": 566,
-      "comments": 309,
-      "source": "infohawk.com"
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "score": 588,
+      "comments": 201,
+      "source": "research.google"
     },
     {
-      "title": "Skala by Bjango",
-      "url": "https://bjango.com/mac/skala/",
-      "score": 8,
-      "comments": 2,
-      "source": "bjango.com"
+      "title": "How Old Electromechanical Pinball Machines Work",
+      "url": "https://how-old-pinball-machines-work.mattmakai.com/",
+      "score": 53,
+      "comments": 15,
+      "source": "how-old-pinball-machines-work.mattmakai.com"
     },
     {
-      "title": "Swapping Jolt's sorted collections to a B+tree",
-      "url": "https://yogthos.net/posts/2026-11-23-b+trees.html",
-      "score": 16,
-      "comments": 3,
-      "source": "yogthos.net"
-    },
-    {
-      "title": "Signals",
-      "url": "https://www.quarter--mile.com/Signals",
-      "score": 39,
-      "comments": 25,
-      "source": "quarter--mile.com"
-    },
-    {
-      "title": "Sydney Fire Ant Infestation",
-      "url": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-      "score": 84,
-      "comments": 52,
-      "source": "abc.net.au"
-    },
-    {
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "score": 340,
-      "comments": 115,
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "score": 44,
+      "comments": 36,
       "source": "github.com"
     },
     {
-      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-      "score": 11,
-      "comments": 2,
-      "source": "koppar.ai"
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "score": 176,
-      "comments": 61,
-      "source": "tabernet.es"
-    },
-    {
-      "title": "What Is the Metabolism-First Theory for the Origin of Life?",
-      "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
-      "score": 46,
-      "comments": 14,
-      "source": "quantamagazine.org"
-    },
-    {
-      "title": "Citro\u00ebn Hydraulic System",
-      "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-      "score": 223,
-      "comments": 74,
-      "source": "citroenet.org.uk"
-    },
-    {
-      "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "score": 395,
-      "comments": 133,
-      "source": "bouncemarket.minhanhday.com"
-    },
-    {
-      "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-      "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-      "score": 110,
-      "comments": 31,
-      "source": "guitarworld.com"
-    },
-    {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "score": 609,
-      "comments": 428,
-      "source": "neuralnetworksanddeeplearning.com"
-    },
-    {
-      "title": "The Quantum Omelette Problem",
-      "url": "https://quantumfrontiers.com/2026/10/11/the-quantum-omelette-problem-how-much-energy-belongs-to-the-yolk/",
-      "score": 20,
-      "comments": 1,
-      "source": "quantumfrontiers.com"
+      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "score": 144,
+      "comments": 53,
+      "source": "scriptor-pro.github.io"
     }
   ],
   "security": [
