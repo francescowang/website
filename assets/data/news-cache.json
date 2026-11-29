@@ -1,214 +1,214 @@
 {
   "tech": [
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 181,
-      "comments": 67,
-      "source": "tinysfo.com"
+      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "score": 126,
+      "comments": 29,
+      "source": "attentionshoppers.net"
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 49,
+      "comments": 0,
+      "source": "donsz.nl"
     },
     {
       "title": "PocketBase has moved off GitHub",
       "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 36,
-      "comments": 15,
+      "score": 259,
+      "comments": 110,
       "source": "github.com"
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 966,
-      "comments": 396,
-      "source": "consumerrights.wiki"
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "score": 375,
+      "comments": 117,
+      "source": "tinysfo.com"
     },
     {
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 172,
-      "comments": 63,
-      "source": "blog.adafruit.com"
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 878,
-      "comments": 327,
-      "source": "xinyadu.github.io"
-    },
-    {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "score": 135,
-      "comments": 70,
-      "source": "earthquake.usgs.gov"
-    },
-    {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 534,
-      "comments": 206,
-      "source": "twitter.com"
-    },
-    {
-      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "score": 32,
-      "comments": 2,
-      "source": "rishigoomar.com"
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "score": 246,
+      "comments": 149,
+      "source": "blog.jsbarretto.com"
     },
     {
       "title": "Gmail \"Send as\" ends January 2027",
       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 194,
-      "comments": 146,
+      "score": 351,
+      "comments": 204,
       "source": "emailfa.st"
     },
     {
-      "title": "Language Modeling Is Compression [pdf]",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "score": 46,
-      "comments": 9,
-      "source": "proceedings.iclr.cc"
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "score": 29,
+      "comments": 7,
+      "source": "adamgreenough.net"
     },
     {
-      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "score": 55,
-      "comments": 21,
-      "source": "sega-dreamcast-info.com"
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "score": 747,
+      "comments": 302,
+      "source": "twitter.com"
     },
     {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "url": "https://trost.co/venndetta/",
-      "score": 19,
-      "comments": 13,
-      "source": "trost.co"
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 225,
+      "comments": 86,
+      "source": "blog.adafruit.com"
     },
     {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "score": 13,
-      "comments": 11,
-      "source": "allthingsdistributed.com"
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "score": 50,
+      "comments": 15,
+      "source": "remy.wang"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 242,
-      "comments": 75,
-      "source": "malspark.com"
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "score": 1254,
+      "comments": 469,
+      "source": "consumerrights.wiki"
     },
     {
-      "title": "Show HN: Pippin \u2013 Message your agents from any device",
-      "url": "https://pippin.chat",
+      "title": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "score": 34,
+      "comments": 7,
+      "source": "cirg.org"
+    },
+    {
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "score": 39,
+      "comments": 5,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "score": 178,
+      "comments": 109,
+      "source": "earthquake.usgs.gov"
+    },
+    {
+      "title": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
       "score": 9,
-      "comments": 1,
-      "source": "pippin.chat"
+      "comments": 0,
+      "source": "arxiv.org"
     },
     {
       "title": "Show HN: Archive95, an independent archive of the early web",
       "url": "https://archive95.net/",
-      "score": 10,
-      "comments": 0,
+      "score": 84,
+      "comments": 12,
       "source": "archive95.net"
+    },
+    {
+      "title": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "score": 5,
+      "comments": 0,
+      "source": "github.com"
     },
     {
       "title": "Tilapia are multi-jawed monsters",
       "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-      "score": 13,
-      "comments": 0,
+      "score": 69,
+      "comments": 17,
       "source": "signoregalilei.com"
     },
     {
-      "title": "Moratorium",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "score": 534,
-      "comments": 362,
-      "source": "www-cs-faculty.stanford.edu"
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "score": 295,
+      "comments": 92,
+      "source": "malspark.com"
     },
     {
-      "title": "Physics Breakthrough Simulator",
-      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "score": 144,
-      "comments": 56,
-      "source": "pages.ethanmdavidson.com"
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "score": 69,
+      "comments": 28,
+      "source": "allthingsdistributed.com"
     },
     {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "score": 980,
-      "comments": 394,
-      "source": "github.com"
-    },
-    {
-      "title": "R\u00f8dhals Man: a life at the end of the Mesolithic world",
-      "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
+      "title": "Doug Lea's Malloc",
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
       "score": 17,
-      "comments": 3,
-      "source": "cambridge.org"
+      "comments": 4,
+      "source": "gee.cs.oswego.edu"
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "score": 79,
+      "comments": 22,
+      "source": "rishigoomar.com"
+    },
+    {
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "score": 98,
+      "comments": 36,
+      "source": "sega-dreamcast-info.com"
+    },
+    {
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "score": 56,
+      "comments": 12,
+      "source": "github.com"
     },
     {
       "title": "Diablo II",
       "url": "https://www.filfre.net/2026/11/diablo-ii/",
-      "score": 231,
-      "comments": 90,
+      "score": 277,
+      "comments": 103,
       "source": "filfre.net"
     },
     {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "score": 567,
-      "comments": 155,
-      "source": "unkernel.dev"
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "score": 41,
+      "comments": 20,
+      "source": "trost.co"
     },
     {
-      "title": "Connect to a livestream and make a robot toss balls",
-      "url": "https://balltoss.comma.ai/",
-      "score": 10,
-      "comments": 1,
-      "source": "balltoss.comma.ai"
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "score": 950,
+      "comments": 368,
+      "source": "xinyadu.github.io"
     },
     {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "score": 87,
-      "comments": 72,
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "score": 1093,
+      "comments": 425,
       "source": "github.com"
     },
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "score": 270,
-      "comments": 40,
-      "source": "news.cornell.edu"
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "score": 171,
+      "comments": 66,
+      "source": "pages.ethanmdavidson.com"
     },
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "score": 588,
-      "comments": 201,
-      "source": "research.google"
-    },
-    {
-      "title": "How Old Electromechanical Pinball Machines Work",
-      "url": "https://how-old-pinball-machines-work.mattmakai.com/",
-      "score": 53,
-      "comments": 15,
-      "source": "how-old-pinball-machines-work.mattmakai.com"
-    },
-    {
-      "title": "Civet: TypeScript superset that favors more types and less typing",
-      "url": "https://github.com/DanielXMoore/Civet",
-      "score": 44,
-      "comments": 36,
-      "source": "github.com"
-    },
-    {
-      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "score": 144,
-      "comments": 53,
-      "source": "scriptor-pro.github.io"
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "score": 91,
+      "comments": 17,
+      "source": "proceedings.iclr.cc"
     }
   ],
   "security": [
