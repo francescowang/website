@@ -1,214 +1,214 @@
 {
   "tech": [
     {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "score": 195,
-      "comments": 102,
-      "source": "github.com"
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "score": 77,
+      "comments": 35,
+      "source": "cyrusjavan.com"
     },
     {
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "score": 589,
-      "comments": 287,
-      "source": "jannis.io"
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 253,
+      "comments": 110,
+      "source": "joshuawolk.com"
     },
     {
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "score": 48,
-      "comments": 21,
-      "source": "bannedfromgoogle.com"
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 182,
+      "comments": 81,
+      "source": "radar.cloudflare.com"
     },
     {
       "title": "If you want failover to work well, use it often",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 253,
-      "comments": 67,
+      "score": 359,
+      "comments": 86,
       "source": "bencane.com"
     },
     {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 180,
-      "comments": 67,
-      "source": "arxiv.org"
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "score": 92,
+      "comments": 48,
+      "source": "health.clevelandclinic.org"
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 102,
+      "comments": 42,
+      "source": "kudmitry.com"
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 70,
+      "comments": 19,
+      "source": "bioengineer.org"
+    },
+    {
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+      "score": 10,
+      "comments": 1,
+      "source": "maritime-executive.com"
+    },
+    {
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "score": 49,
+      "comments": 8,
+      "source": "umr.io"
+    },
+    {
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "score": 45,
+      "comments": 23,
+      "source": "solar.lowtechmagazine.com"
+    },
+    {
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "score": 82,
+      "comments": 31,
+      "source": "governor.ny.gov"
     },
     {
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "score": 168,
-      "comments": 78,
+      "score": 224,
+      "comments": 107,
       "source": "expressvpn.com"
     },
     {
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "score": 21,
-      "comments": 10,
-      "source": "vedder.io"
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 214,
+      "comments": 70,
+      "source": "arxiv.org"
     },
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 579,
-      "comments": 291,
-      "source": "github.com"
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 425,
+      "comments": 199,
+      "source": "bannedfromgoogle.com"
+    },
+    {
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "score": 92,
+      "comments": 15,
+      "source": "madrigalgames.com"
+    },
+    {
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "score": 25,
+      "comments": 2,
+      "source": "hyperties.org"
+    },
+    {
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "score": 55,
+      "comments": 23,
+      "source": "computer.rip"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 363,
+      "comments": 312,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "score": 747,
+      "comments": 334,
+      "source": "jannis.io"
     },
     {
       "title": "Microplastics in household dust",
       "url": "https://idw-online.de/en/news881452",
-      "score": 118,
-      "comments": 134,
+      "score": 170,
+      "comments": 177,
       "source": "idw-online.de"
+    },
+    {
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "score": 4,
+      "comments": 0,
+      "source": "cetra3.github.io"
+    },
+    {
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "score": 79,
+      "comments": 13,
+      "source": "arxiv.org"
     },
     {
       "title": "Underrated reasons to be thankful VI",
       "url": "https://dynomight.net/thanks-6/",
-      "score": 104,
-      "comments": 36,
+      "score": 166,
+      "comments": 51,
       "source": "dynomight.net"
     },
     {
-      "title": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
-      "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
-      "score": 76,
-      "comments": 26,
-      "source": "futurism.com"
-    },
-    {
-      "title": "A Completely Useless Instruction?",
-      "url": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
-      "score": 27,
-      "comments": 0,
-      "source": "os2museum.com"
-    },
-    {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "score": 188,
-      "comments": 75,
-      "source": "github.com"
-    },
-    {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "score": 180,
-      "comments": 79,
-      "source": "ailately.com"
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "score": 126,
+      "comments": 64,
+      "source": "videocardz.com"
     },
     {
       "title": "\"This message has been on the screen for almost two hours now.\"",
       "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "score": 203,
-      "comments": 129,
+      "score": 254,
+      "comments": 156,
       "source": "unsung.aresluna.org"
+    },
+    {
+      "title": "Emulator for Symbolics XL-1200 Lisp machine",
+      "url": "https://unya.github.io/xl1200-emu/",
+      "score": 7,
+      "comments": 1,
+      "source": "unya.github.io"
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "score": 219,
+      "comments": 81,
+      "source": "github.com"
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "score": 27,
+      "comments": 7,
+      "source": "blog.gingerbeardman.com"
     },
     {
       "title": "The Math Behind Counter-Strike Surfing",
       "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "score": 263,
-      "comments": 41,
+      "score": 339,
+      "comments": 55,
       "source": "healeycodes.com"
     },
     {
-      "title": "Menutr: My favorite network condition diagnostic tool, now in your menu bar",
-      "url": "https://davepedu.com/blog/2026/11/25/menutr/",
-      "score": 7,
-      "comments": 0,
-      "source": "davepedu.com"
-    },
-    {
-      "title": "An exhaustive review of design tool hover areas",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "score": 167,
-      "comments": 22,
-      "source": "tldraw.dev"
-    },
-    {
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "score": 282,
-      "comments": 75,
-      "source": "torrentfreak.com"
-    },
-    {
-      "title": "Your family should have a shared two-factor authentication code",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "score": 327,
-      "comments": 115,
-      "source": "shkspr.mobi"
-    },
-    {
-      "title": "Marmot, an Alternative Go Compiler",
-      "url": "https://marmot.gaurav.zip/",
-      "score": 83,
-      "comments": 22,
-      "source": "marmot.gaurav.zip"
-    },
-    {
-      "title": "Attention Kmart shoppers \u2013 music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 494,
-      "comments": 151,
-      "source": "attentionshoppers.net"
-    },
-    {
-      "title": "Study explains why radiation-triggered failures occur in electronics",
-      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-      "score": 47,
-      "comments": 5,
-      "source": "news.ncsu.edu"
-    },
-    {
-      "title": "So you want to build a mainstream formally verifiable language",
-      "url": "https://danilafe.com/blog/verifiable_language/",
-      "score": 90,
-      "comments": 60,
-      "source": "danilafe.com"
-    },
-    {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "score": 227,
-      "comments": 59,
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "score": 190,
-      "comments": 85,
-      "source": "telecom.csail.mit.edu"
-    },
-    {
-      "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
-      "url": "https://akkartik.name/post/straumli",
-      "score": 134,
-      "comments": 89,
-      "source": "akkartik.name"
-    },
-    {
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
-      "score": 65,
-      "comments": 25,
-      "source": "bbenchoff.com"
-    },
-    {
-      "title": "A portable SCTP userland stack",
-      "url": "https://github.com/sctplab/usrsctp",
-      "score": 34,
-      "comments": 25,
-      "source": "github.com"
-    },
-    {
-      "title": "How the US Economy Works \u2013 an interactive map",
-      "url": "https://economy.fogpier.com/",
-      "score": 109,
-      "comments": 39,
-      "source": "economy.fogpier.com"
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "score": 280,
+      "comments": 117,
+      "source": "ailately.com"
     }
   ],
   "security": [
