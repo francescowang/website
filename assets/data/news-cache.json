@@ -1,214 +1,214 @@
 {
   "tech": [
     {
-      "title": "Sudoku's Hidden Rule",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "score": 77,
-      "comments": 35,
-      "source": "cyrusjavan.com"
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "score": 241,
+      "comments": 157,
+      "source": "cirg.org"
     },
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "score": 253,
-      "comments": 110,
-      "source": "joshuawolk.com"
-    },
-    {
-      "title": "Post-quantum encryption adoption",
-      "url": "https://radar.cloudflare.com/post-quantum",
-      "score": 182,
-      "comments": 81,
-      "source": "radar.cloudflare.com"
-    },
-    {
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 359,
-      "comments": 86,
-      "source": "bencane.com"
-    },
-    {
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "score": 92,
-      "comments": 48,
-      "source": "health.clevelandclinic.org"
-    },
-    {
-      "title": "Self-hosted software development factory",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "score": 102,
-      "comments": 42,
-      "source": "kudmitry.com"
-    },
-    {
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-      "score": 70,
-      "comments": 19,
-      "source": "bioengineer.org"
-    },
-    {
-      "title": "Historic Great Lakes Bulker Departs for Boneyard",
-      "url": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-      "score": 10,
-      "comments": 1,
-      "source": "maritime-executive.com"
-    },
-    {
-      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
-      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-      "score": 49,
-      "comments": 8,
-      "source": "umr.io"
-    },
-    {
-      "title": "How to Brew Solar Powered Coffee",
-      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
-      "score": 45,
-      "comments": 23,
-      "source": "solar.lowtechmagazine.com"
-    },
-    {
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "score": 82,
-      "comments": 31,
-      "source": "governor.ny.gov"
-    },
-    {
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "score": 224,
-      "comments": 107,
-      "source": "expressvpn.com"
-    },
-    {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 214,
-      "comments": 70,
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "score": 425,
-      "comments": 199,
-      "source": "bannedfromgoogle.com"
-    },
-    {
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "score": 92,
-      "comments": 15,
-      "source": "madrigalgames.com"
-    },
-    {
-      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
-      "url": "https://hyperties.org/machine/games/zork/",
-      "score": 25,
-      "comments": 2,
-      "source": "hyperties.org"
-    },
-    {
-      "title": "Mass Destruction of Weapons",
-      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
-      "score": 55,
-      "comments": 23,
-      "source": "computer.rip"
-    },
-    {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "score": 363,
-      "comments": 312,
-      "source": "twitter.com"
-    },
-    {
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "score": 747,
-      "comments": 334,
-      "source": "jannis.io"
-    },
-    {
-      "title": "Microplastics in household dust",
-      "url": "https://idw-online.de/en/news881452",
-      "score": 170,
-      "comments": 177,
-      "source": "idw-online.de"
-    },
-    {
-      "title": "The state of Rust allocators in 2026: stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "score": 4,
-      "comments": 0,
-      "source": "cetra3.github.io"
-    },
-    {
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "score": 79,
-      "comments": 13,
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Underrated reasons to be thankful VI",
-      "url": "https://dynomight.net/thanks-6/",
-      "score": 166,
-      "comments": 51,
-      "source": "dynomight.net"
-    },
-    {
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "score": 126,
-      "comments": 64,
-      "source": "videocardz.com"
-    },
-    {
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "score": 254,
-      "comments": 156,
-      "source": "unsung.aresluna.org"
-    },
-    {
-      "title": "Emulator for Symbolics XL-1200 Lisp machine",
-      "url": "https://unya.github.io/xl1200-emu/",
-      "score": 7,
-      "comments": 1,
-      "source": "unya.github.io"
-    },
-    {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "score": 219,
-      "comments": 81,
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "score": 129,
+      "comments": 50,
       "source": "github.com"
     },
     {
-      "title": "Porting Old Llamasoft Games to iOS",
-      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-      "score": 27,
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "score": 50,
+      "comments": 14,
+      "source": "openai.com"
+    },
+    {
+      "title": "Best Buy will officially sell physical media in stores again",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "score": 98,
+      "comments": 49,
+      "source": "media4k.pages.dev"
+    },
+    {
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "score": 283,
+      "comments": 110,
+      "source": "crowdgpt.net"
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "score": 504,
+      "comments": 700,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "score": 106,
+      "comments": 34,
+      "source": "usb2shell.com"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "score": 788,
+      "comments": 392,
+      "source": "github.com"
+    },
+    {
+      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "score": 19,
       "comments": 7,
-      "source": "blog.gingerbeardman.com"
+      "source": "adventofpuzzles.io"
     },
     {
-      "title": "The Math Behind Counter-Strike Surfing",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "score": 339,
-      "comments": 55,
-      "source": "healeycodes.com"
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "score": 353,
+      "comments": 689,
+      "source": "darioamodei.com"
     },
     {
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "score": 280,
-      "comments": 117,
-      "source": "ailately.com"
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 475,
+      "comments": 154,
+      "source": "weights-as-code.pages.dev"
+    },
+    {
+      "title": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "score": 51,
+      "comments": 3,
+      "source": "italiaciv.it"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "score": 127,
+      "comments": 192,
+      "source": "openai.com"
+    },
+    {
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "score": 80,
+      "comments": 35,
+      "source": "devicedaw.github.io"
+    },
+    {
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "score": 209,
+      "comments": 123,
+      "source": "synthanatomy.com"
+    },
+    {
+      "title": "Rail Cube in Prolog",
+      "url": "https://chen.cat/prolog/railcube/",
+      "score": 21,
+      "comments": 0,
+      "source": "chen.cat"
+    },
+    {
+      "title": "Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer",
+      "url": "https://fat16.asciitweezers.com/",
+      "score": 9,
+      "comments": 1,
+      "source": "fat16.asciitweezers.com"
+    },
+    {
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "score": 140,
+      "comments": 53,
+      "source": "claude.com"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "score": 17,
+      "comments": 2,
+      "source": "bel.belfortlabs.com"
+    },
+    {
+      "title": "iOS on iPod Nano",
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "score": 151,
+      "comments": 54,
+      "source": "github.com"
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "score": 313,
+      "comments": 140,
+      "source": "piyh.github.io"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "score": 434,
+      "comments": 114,
+      "source": "rtfeldman.com"
+    },
+    {
+      "title": "FujiKit \u2013 Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "score": 77,
+      "comments": 20,
+      "source": "github.com"
+    },
+    {
+      "title": "Opus 5.5 is the most condescending model",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "score": 50,
+      "comments": 51,
+      "source": "micjm.com"
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "score": 304,
+      "comments": 36,
+      "source": "cdn77.com"
+    },
+    {
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "score": 383,
+      "comments": 130,
+      "source": "reddit.com"
+    },
+    {
+      "title": "How to Crochet Hyperbolic Space",
+      "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
+      "score": 40,
+      "comments": 2,
+      "source": "crochetcoralreef.org"
+    },
+    {
+      "title": "How Engineers Designed a Mission to One of Jupiter's Icy Moons",
+      "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+      "score": 8,
+      "comments": 0,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "score": 157,
+      "comments": 22,
+      "source": "newsletter.maartengrootendorst.com"
+    },
+    {
+      "title": "TrenTorch: Learn machine learning by building it",
+      "url": "https://trentorch.com/",
+      "score": 26,
+      "comments": 2,
+      "source": "trentorch.com"
     }
   ],
   "security": [
