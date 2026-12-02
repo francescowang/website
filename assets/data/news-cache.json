@@ -1,217 +1,223 @@
 {
   "tech": [
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "score": 241,
-      "comments": 157,
-      "source": "cirg.org"
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 915,
+      "comments": 385,
+      "source": "aboutamazon.com"
     },
     {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-      "score": 129,
-      "comments": 50,
-      "source": "github.com"
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "score": 346,
+      "comments": 504,
+      "source": "adventofcode.com"
     },
     {
-      "title": "GPT-6 Astra sabotages AI safety efforts",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "score": 50,
-      "comments": 14,
-      "source": "openai.com"
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "score": 117,
+      "comments": 32,
+      "source": "today.ucsd.edu"
     },
     {
-      "title": "Best Buy will officially sell physical media in stores again",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "score": 98,
-      "comments": 49,
-      "source": "media4k.pages.dev"
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "score": 420,
+      "comments": 104,
+      "source": "astral.sh"
     },
     {
-      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "score": 283,
-      "comments": 110,
-      "source": "crowdgpt.net"
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "score": 860,
+      "comments": 328,
+      "source": "cnbc.com"
     },
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "score": 504,
-      "comments": 700,
-      "source": "twitter.com"
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "score": 33,
+      "comments": 8,
+      "source": "news.artnet.com"
     },
     {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "url": "https://usb2shell.com/",
-      "score": 106,
-      "comments": 34,
-      "source": "usb2shell.com"
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "score": 216,
+      "comments": 94,
+      "source": "atproto.com"
     },
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "score": 788,
-      "comments": 392,
-      "source": "github.com"
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "score": 61,
+      "comments": 21,
+      "source": "quantamagazine.org"
     },
     {
-      "title": "Advent of Puzzles \u2013 An advent calendar with 25 logic puzzles",
-      "url": "https://adventofpuzzles.io/",
-      "score": 19,
-      "comments": 7,
-      "source": "adventofpuzzles.io"
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "score": 68,
+      "comments": 10,
+      "source": "caveman.so"
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "score": 353,
-      "comments": 689,
-      "source": "darioamodei.com"
-    },
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "score": 475,
-      "comments": 154,
-      "source": "weights-as-code.pages.dev"
-    },
-    {
-      "title": "ItaliaCiv",
-      "url": "https://italiaciv.it/",
-      "score": 51,
-      "comments": 3,
-      "source": "italiaciv.it"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "score": 127,
-      "comments": 192,
-      "source": "openai.com"
-    },
-    {
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "score": 80,
-      "comments": 35,
-      "source": "devicedaw.github.io"
-    },
-    {
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
-      "score": 209,
-      "comments": 123,
-      "source": "synthanatomy.com"
-    },
-    {
-      "title": "Rail Cube in Prolog",
-      "url": "https://chen.cat/prolog/railcube/",
-      "score": 21,
-      "comments": 0,
-      "source": "chen.cat"
-    },
-    {
-      "title": "Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer",
-      "url": "https://fat16.asciitweezers.com/",
-      "score": 9,
-      "comments": 1,
-      "source": "fat16.asciitweezers.com"
-    },
-    {
-      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "score": 140,
-      "comments": 53,
-      "source": "claude.com"
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "score": 17,
-      "comments": 2,
-      "source": "bel.belfortlabs.com"
-    },
-    {
-      "title": "iOS on iPod Nano",
-      "url": "https://github.com/nfzerox/iOSOniPodNano",
-      "score": 151,
-      "comments": 54,
-      "source": "github.com"
-    },
-    {
-      "title": "A 5090 has more transistors than existed on the planet in 1972",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-      "score": 313,
-      "comments": 140,
-      "source": "piyh.github.io"
-    },
-    {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "score": 434,
-      "comments": 114,
-      "source": "rtfeldman.com"
-    },
-    {
-      "title": "FujiKit \u2013 Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
-      "url": "https://github.com/maam00/fujikit",
-      "score": 77,
-      "comments": 20,
-      "source": "github.com"
-    },
-    {
-      "title": "Opus 5.5 is the most condescending model",
-      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
-      "score": 50,
-      "comments": 51,
-      "source": "micjm.com"
-    },
-    {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "score": 304,
-      "comments": 36,
-      "source": "cdn77.com"
-    },
-    {
-      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-      "score": 383,
-      "comments": 130,
-      "source": "reddit.com"
-    },
-    {
-      "title": "How to Crochet Hyperbolic Space",
-      "url": "https://crochetcoralreef.org/artscience/hyperbolicspace/",
-      "score": 40,
-      "comments": 2,
-      "source": "crochetcoralreef.org"
-    },
-    {
-      "title": "How Engineers Designed a Mission to One of Jupiter's Icy Moons",
-      "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-      "score": 8,
-      "comments": 0,
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "score": 68,
+      "comments": 15,
       "source": "spectrum.ieee.org"
     },
     {
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "score": 157,
-      "comments": 22,
-      "source": "newsletter.maartengrootendorst.com"
+      "title": "The cost of a story, and how it\u2019s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "score": 57,
+      "comments": 26,
+      "source": "sltrib.com"
     },
     {
-      "title": "TrenTorch: Learn machine learning by building it",
-      "url": "https://trentorch.com/",
-      "score": 26,
-      "comments": 2,
-      "source": "trentorch.com"
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "score": 181,
+      "comments": 43,
+      "source": "blog.google"
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "score": 465,
+      "comments": 261,
+      "source": "argmin.net"
+    },
+    {
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "score": 112,
+      "comments": 17,
+      "source": "m17project.org"
+    },
+    {
+      "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "score": 297,
+      "comments": 164,
+      "source": "hugo0.com"
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "score": 195,
+      "comments": 155,
+      "source": "blog.dera.page"
+    },
+    {
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "score": 58,
+      "comments": 24,
+      "source": "lrb.co.uk"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 331,
+      "comments": 141,
+      "source": "requesty.ai"
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "score": 129,
+      "comments": 34,
+      "source": "aws.amazon.com"
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "score": 517,
+      "comments": 160,
+      "source": "deadline.com"
+    },
+    {
+      "title": "The invention of the supermarket",
+      "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket",
+      "score": 60,
+      "comments": 22,
+      "source": "worksinprogress.news"
+    },
+    {
+      "title": "The cost of misdiagnosing a performance problem",
+      "url": "https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem",
+      "score": 20,
+      "comments": 1,
+      "source": "modernleader.is"
+    },
+    {
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "score": 412,
+      "comments": 159,
+      "source": "adam.ci"
+    },
+    {
+      "title": "Jovial J73 Compiler",
+      "url": "https://github.com/Zaneham/jovial-compiler",
+      "score": 24,
+      "comments": 9,
+      "source": "github.com"
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "score": 197,
+      "comments": 176,
+      "source": "local3news.com"
+    },
+    {
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "score": 94,
+      "comments": 28,
+      "source": "gdb-engines.com"
+    },
+    {
+      "title": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "score": 91,
+      "comments": 41,
+      "source": "bagginsend.net"
+    },
+    {
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "score": 156,
+      "comments": 41,
+      "source": "pmc.ncbi.nlm.nih.gov"
+    },
+    {
+      "title": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "score": 311,
+      "comments": 325,
+      "source": "vinniefalco.com"
+    },
+    {
+      "title": "Coalescing small writes on object storage",
+      "url": "https://s2.dev/blog/segment-packing",
+      "score": 20,
+      "comments": 0,
+      "source": "s2.dev"
     }
   ],
   "security": [
+    {
+      "title": "Announcing the general availability of AWS Assurance\u202f",
+      "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+      "date": "2026-12-01 18:33:39",
+      "author": "Rudra Mitra"
+    },
     {
       "title": "Make post-quantum cryptography updates routine with AWS-LC",
       "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
@@ -265,12 +271,6 @@
       "url": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
       "date": "2026-11-24 20:01:08",
       "author": "Edward Sun"
-    },
-    {
-      "title": "AWS completed its second ISO/IEC 42001:2023 surveillance audit",
-      "url": "https://aws.amazon.com/blogs/security/aws-completed-its-second-iso-iec-420012023-surveillance-audit/",
-      "date": "2026-11-24 18:32:21",
-      "author": "Basit Janjua"
     }
   ]
 }
