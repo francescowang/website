@@ -1,214 +1,214 @@
 {
   "tech": [
     {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "score": 78,
+      "comments": 16,
+      "source": "microsoft.ai"
+    },
+    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 807,
-      "comments": 600,
+      "score": 1023,
+      "comments": 706,
       "source": "anthropic.com"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "score": 58,
+      "comments": 16,
+      "source": "esa.int"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 210,
+      "comments": 69,
+      "source": "hatchery.build"
+    },
+    {
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "score": 81,
+      "comments": 13,
+      "source": "viva.pressbooks.pub"
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "score": 117,
+      "comments": 35,
+      "source": "oleksgorpynich.com"
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "score": 95,
+      "comments": 29,
+      "source": "github.com"
     },
     {
       "title": "OpenBridge, a modern standard for industrial UIs",
       "url": "https://www.openbridge.no",
-      "score": 109,
-      "comments": 13,
+      "score": 249,
+      "comments": 47,
       "source": "openbridge.no"
     },
     {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "score": 138,
-      "comments": 23,
-      "source": "dreamstation.systems"
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "score": 42,
+      "comments": 2,
+      "source": "hazyresearch.stanford.edu"
     },
     {
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 962,
-      "comments": 422,
-      "source": "tornikeo.com"
+      "title": "Two-Photon Mesoscope",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+      "score": 17,
+      "comments": 1,
+      "source": "github.com"
     },
     {
-      "title": "I'm Archiving the GTK Bindings",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
-      "score": 48,
-      "comments": 25,
-      "source": "forum.crystal-lang.org"
-    },
-    {
-      "title": "RSS Still Works",
-      "url": "https://toolbox.rss.here.now/",
-      "score": 178,
-      "comments": 74,
-      "source": "toolbox.rss.here.now"
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "score": 34,
+      "comments": 0,
+      "source": "github.com"
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "score": 510,
-      "comments": 261,
+      "score": 590,
+      "comments": 295,
       "source": "github.com"
-    },
-    {
-      "title": "Cryptography rumors are getting more specific",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-      "score": 60,
-      "comments": 37,
-      "source": "johndcook.com"
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 294,
-      "comments": 107,
-      "source": "mistral.ai"
-    },
-    {
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "score": 178,
-      "comments": 89,
-      "source": "int08h.com"
     },
     {
       "title": "The need for at least a third mobile OS option",
       "url": "https://blog.ovalerio.net/archives/3359",
-      "score": 71,
-      "comments": 47,
+      "score": 188,
+      "comments": 139,
       "source": "blog.ovalerio.net"
     },
     {
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
-      "score": 28,
-      "comments": 3,
-      "source": "royalsociety.org"
+      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+      "score": 9,
+      "comments": 1,
+      "source": "new.life.com"
     },
     {
-      "title": "Science Fiction for People Who Hate Science Fiction",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 363,
+      "comments": 129,
+      "source": "mistral.ai"
+    },
+    {
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "score": 376,
+      "comments": 42,
+      "source": "owlsintowels.org"
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "score": 197,
+      "comments": 32,
+      "source": "dreamstation.systems"
+    },
+    {
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "score": 20,
+      "comments": 14,
+      "source": "github.com"
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "score": 40,
+      "comments": 23,
+      "source": "ghollbeck.github.io"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "score": 275,
+      "comments": 148,
+      "source": "int08h.com"
+    },
+    {
+      "title": "New York court bars Kalshi from offering sports bets to users under 21",
+      "url": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+      "score": 26,
+      "comments": 2,
+      "source": "reuters.com"
+    },
+    {
+      "title": "Investigating Phantom Memory in Kubernetes",
+      "url": "https://hatchet.run/blog/kubernetes-phantom-memory",
+      "score": 4,
+      "comments": 0,
+      "source": "hatchet.run"
+    },
+    {
+      "title": "Science fiction for people who hate science fiction",
       "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-      "score": 43,
-      "comments": 66,
+      "score": 97,
+      "comments": 159,
       "source": "classicsofsciencefiction.com"
     },
     {
-      "title": "Proof-oriented programming in Verus vs. Lean",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-      "score": 23,
-      "comments": 2,
-      "source": "willcrichton.net"
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "score": 154,
+      "comments": 114,
+      "source": "johndcook.com"
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "score": 118,
+      "title": "\u201cI know better than you\u201d: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "score": 53,
       "comments": 34,
-      "source": "latinamericanpost.com"
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "score": 216,
-      "comments": 148,
-      "source": "lesswrong.com"
-    },
-    {
-      "title": "All-Attention Transformer",
-      "url": "https://arxiv.org/abs/1907.01470",
-      "score": 24,
-      "comments": 6,
-      "source": "arxiv.org"
+      "source": "roboticscenter.ai"
     },
     {
       "title": "Celestial Navigation",
       "url": "https://calebkruse.com/10-projects/sextant/",
-      "score": 9,
-      "comments": 0,
+      "score": 72,
+      "comments": 8,
       "source": "calebkruse.com"
     },
     {
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "score": 213,
-      "comments": 203,
-      "source": "github.com"
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "score": 294,
+      "comments": 100,
+      "source": "toolbox.rss.here.now"
     },
     {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "score": 98,
-      "comments": 42,
-      "source": "journals.sagepub.com"
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "score": 65,
+      "comments": 5,
+      "source": "royalsociety.org"
     },
     {
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "url": "https://rlvrbook.com/",
-      "score": 100,
-      "comments": 12,
-      "source": "rlvrbook.com"
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "score": 1113,
+      "comments": 461,
+      "source": "tornikeo.com"
     },
     {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides \u2013 15 Models",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "score": 4,
-      "comments": 1,
-      "source": "roboticscenter.ai"
-    },
-    {
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "score": 122,
-      "comments": 47,
-      "source": "vulncheck.com"
-    },
-    {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "score": 81,
-      "comments": 38,
-      "source": "kidger.site"
-    },
-    {
-      "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "url": "https://d20bench.com",
-      "score": 8,
-      "comments": 1,
-      "source": "d20bench.com"
-    },
-    {
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "score": 375,
-      "comments": 175,
-      "source": "microsoft.github.io"
-    },
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "score": 789,
-      "comments": 419,
-      "source": "consumerrights.wiki"
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "score": 109,
-      "comments": 57,
-      "source": "github.com"
-    },
-    {
-      "title": "Literature and History: Assyriology, Religious Studies, and Classics",
-      "url": "https://literatureandhistory.com/previous-seasons/",
-      "score": 4,
-      "comments": 0,
-      "source": "literatureandhistory.com"
-    },
-    {
-      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
-      "score": 18,
-      "comments": 2,
-      "source": "quantumzeitgeist.com"
+      "title": "I'm archiving the GTK bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "score": 74,
+      "comments": 52,
+      "source": "forum.crystal-lang.org"
     }
   ],
   "security": [
