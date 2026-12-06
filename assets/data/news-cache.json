@@ -1,214 +1,214 @@
 {
   "tech": [
     {
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "score": 117,
-      "comments": 55,
-      "source": "potluria.com"
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 728,
+      "comments": 279,
+      "source": "hy.tencent.ai"
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 58,
+      "comments": 6,
+      "source": "raemond.com"
+    },
+    {
+      "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 381,
+      "comments": 67,
+      "source": "dogatekin.com"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "score": 39,
+      "comments": 2,
+      "source": "github.com"
+    },
+    {
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 41,
+      "comments": 11,
+      "source": "ashutoshai.com"
+    },
+    {
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 267,
+      "comments": 181,
+      "source": "natewooding.com"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "score": 203,
+      "comments": 62,
+      "source": "ecdlp.live"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 345,
+      "comments": 195,
+      "source": "newrepublic.com"
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 627,
+      "comments": 270,
+      "source": "gist.github.com"
+    },
+    {
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "score": 43,
+      "comments": 1,
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "score": 230,
+      "comments": 164,
+      "source": "blog.everstrike.io"
+    },
+    {
+      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+      "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+      "score": 22,
+      "comments": 1,
+      "source": "cybersecuritynewsreport.com"
     },
     {
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 113,
-      "comments": 24,
+      "score": 282,
+      "comments": 111,
       "source": "matthewleighton.substack.com"
     },
     {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 297,
-      "comments": 82,
-      "source": "github.com"
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 51,
+      "comments": 11,
+      "source": "vectoral.com"
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1172,
-      "comments": 780,
-      "source": "anthropic.com"
-    },
-    {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 319,
-      "comments": 102,
-      "source": "microsoft.ai"
-    },
-    {
-      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
-      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
-      "score": 275,
-      "comments": 54,
-      "source": "sciencefocus.com"
-    },
-    {
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "score": 138,
-      "comments": 15,
-      "source": "00f.net"
-    },
-    {
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 198,
-      "comments": 99,
-      "source": "tldrdailynews.com"
-    },
-    {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 253,
-      "comments": 95,
-      "source": "esa.int"
-    },
-    {
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 91,
-      "comments": 7,
-      "source": "academia.edu"
-    },
-    {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 106,
-      "comments": 61,
-      "source": "gist.github.com"
-    },
-    {
-      "title": "An Antikythera Field Trip",
-      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z \u2013 Dual 4-Lane ISP and Open NPU",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
       "score": 11,
-      "comments": 1,
-      "source": "analogue.press"
+      "comments": 5,
+      "source": "allthingsembedded.blogspot.com"
     },
     {
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 422,
-      "comments": 138,
+      "score": 552,
+      "comments": 172,
       "source": "hatchery.build"
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "score": 388,
-      "comments": 92,
-      "source": "openbridge.no"
-    },
-    {
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "score": 354,
-      "comments": 293,
-      "source": "blog.ovalerio.net"
-    },
-    {
-      "title": "Variable-Length Integers in Go",
-      "url": "https://kmcd.dev/posts/variable-length-integers/",
-      "score": 5,
-      "comments": 1,
-      "source": "kmcd.dev"
-    },
-    {
-      "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-      "score": 156,
-      "comments": 50,
-      "source": "youtube.com"
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 269,
-      "comments": 102,
-      "source": "oleksgorpynich.com"
-    },
-    {
-      "title": "Handling dates and times in SQL queries with PostgreSQL",
-      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
-      "score": 23,
-      "comments": 13,
-      "source": "mon-code.net"
-    },
-    {
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "score": 212,
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "score": 84,
       "comments": 66,
-      "source": "viva.pressbooks.pub"
+      "source": "issei.space"
     },
     {
-      "title": "Dexterity assessment of hospital workers: prospective comparative study",
-      "url": "https://www.bmj.com/content/387/bmj-2024-081814",
-      "score": 9,
-      "comments": 1,
-      "source": "bmj.com"
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 48,
+      "comments": 7,
+      "source": "twitter.com"
     },
     {
-      "title": "The Busy Beaver Frontier (2020) [pdf]",
-      "url": "https://www.scottaaronson.com/papers/bb.pdf",
-      "score": 22,
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "score": 31,
+      "comments": 12,
+      "source": "forcechains.jkool.dev"
+    },
+    {
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "score": 156,
+      "comments": 63,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "score": 1,
+      "comments": 0,
+      "source": "artie.com"
+    },
+    {
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "score": 21,
+      "comments": 0,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "score": 490,
+      "comments": 401,
+      "source": "potluria.com"
+    },
+    {
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "score": 58,
+      "comments": 12,
+      "source": "cactuscompute.com"
+    },
+    {
+      "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+      "url": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+      "score": 10,
+      "comments": 0,
+      "source": "ccsi.columbia.edu"
+    },
+    {
+      "title": "Making It Easier to Build and Ship Games on Xbox",
+      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
+      "score": 144,
+      "comments": 65,
+      "source": "news.xbox.com"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "score": 80,
+      "comments": 26,
+      "source": "blog.google"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "score": 299,
+      "comments": 141,
+      "source": "tldrdailynews.com"
+    },
+    {
+      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+      "score": 32,
       "comments": 4,
-      "source": "scottaaronson.com"
+      "source": "theregister.com"
     },
     {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 453,
-      "comments": 152,
-      "source": "mistral.ai"
-    },
-    {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 170,
-      "comments": 45,
-      "source": "github.com"
-    },
-    {
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "score": 372,
-      "comments": 202,
-      "source": "int08h.com"
-    },
-    {
-      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-      "url": "https://github.com/baidu/Unlimited-SVG/",
-      "score": 107,
-      "comments": 11,
-      "source": "github.com"
-    },
-    {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "score": 91,
-      "comments": 30,
-      "source": "hazyresearch.stanford.edu"
-    },
-    {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html",
-      "score": 227,
-      "comments": 37,
-      "source": "dreamstation.systems"
-    },
-    {
-      "title": "Two-Photon Mesoscope",
-      "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
-      "score": 77,
-      "comments": 9,
-      "source": "github.com"
-    },
-    {
-      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
-      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
-      "score": 42,
-      "comments": 25,
-      "source": "noc.org"
+      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "score": 149,
+      "comments": 26,
+      "source": "academia.edu"
     }
   ],
   "security": [
