@@ -1,214 +1,214 @@
 {
   "tech": [
     {
+      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "score": 246,
+      "comments": 49,
+      "source": "chetaslua.github.io"
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "score": 259,
+      "comments": 120,
+      "source": "math.ias.edu"
+    },
+    {
       "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 728,
-      "comments": 279,
+      "score": 840,
+      "comments": 306,
       "source": "hy.tencent.ai"
     },
     {
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "url": "https://raemond.com/enigma/",
-      "score": 58,
-      "comments": 6,
-      "source": "raemond.com"
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 93,
+      "comments": 54,
+      "source": "lesswrong.com"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "score": 54,
+      "comments": 7,
+      "source": "github.com"
+    },
+    {
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "score": 64,
+      "comments": 17,
+      "source": "predictabledesigns.com"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 251,
+      "comments": 244,
+      "source": "reuters.com"
     },
     {
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 381,
-      "comments": 67,
+      "score": 475,
+      "comments": 77,
       "source": "dogatekin.com"
     },
     {
       "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
       "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "score": 39,
-      "comments": 2,
+      "score": 150,
+      "comments": 40,
       "source": "github.com"
-    },
-    {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
-      "score": 41,
-      "comments": 11,
-      "source": "ashutoshai.com"
     },
     {
       "title": "I randomly started caring about coconut water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 267,
-      "comments": 181,
+      "score": 398,
+      "comments": 271,
       "source": "natewooding.com"
     },
     {
-      "title": "How fast can you break an elliptic curve?",
-      "url": "https://ecdlp.live/",
-      "score": 203,
-      "comments": 62,
-      "source": "ecdlp.live"
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "score": 67,
+      "comments": 46,
+      "source": "cnas.org"
     },
     {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "score": 345,
-      "comments": 195,
-      "source": "newrepublic.com"
+      "title": "Visited Links Are Purple",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "score": 21,
+      "comments": 5,
+      "source": "dbushell.com"
     },
     {
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 627,
-      "comments": 270,
-      "source": "gist.github.com"
+      "title": "A dispute over a startup CEO\u2019s $4.6M loan leads to wrongful-termination lawsuit",
+      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "score": 84,
+      "comments": 18,
+      "source": "inc.com"
     },
     {
-      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-      "url": "https://arxiv.org/abs/2612.00568",
-      "score": 43,
-      "comments": 1,
-      "source": "arxiv.org"
+      "title": "The Arraylist That Never Moves",
+      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+      "score": 26,
+      "comments": 10,
+      "source": "shkhuz.github.io"
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 107,
+      "comments": 9,
+      "source": "raemond.com"
     },
     {
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 230,
-      "comments": 164,
+      "score": 291,
+      "comments": 191,
       "source": "blog.everstrike.io"
     },
     {
-      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
-      "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
-      "score": 22,
-      "comments": 1,
-      "source": "cybersecuritynewsreport.com"
+      "title": "The Proof in the Code",
+      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "score": 16,
+      "comments": 0,
+      "source": "quantabooks.org"
     },
     {
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 282,
-      "comments": 111,
-      "source": "matthewleighton.substack.com"
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "score": 114,
+      "comments": 29,
+      "source": "ashutoshai.com"
     },
     {
-      "title": "Learnings from running an LLM honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "score": 51,
-      "comments": 11,
-      "source": "vectoral.com"
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 575,
+      "comments": 334,
+      "source": "newrepublic.com"
     },
     {
-      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z \u2013 Dual 4-Lane ISP and Open NPU",
-      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
-      "score": 11,
-      "comments": 5,
-      "source": "allthingsembedded.blogspot.com"
-    },
-    {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 552,
-      "comments": 172,
-      "source": "hatchery.build"
-    },
-    {
-      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
-      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "score": 84,
-      "comments": 66,
-      "source": "issei.space"
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "score": 247,
+      "comments": 74,
+      "source": "ecdlp.live"
     },
     {
       "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
       "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "score": 48,
-      "comments": 7,
+      "score": 280,
+      "comments": 79,
       "source": "twitter.com"
     },
     {
-      "title": "Show HN: Plastic disk force chain simulator",
-      "url": "https://forcechains.jkool.dev/",
-      "score": 31,
-      "comments": 12,
-      "source": "forcechains.jkool.dev"
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "score": 60,
+      "comments": 13,
+      "source": "unseen-japan.com"
     },
     {
-      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "score": 156,
-      "comments": 63,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
-      "url": "https://artie.com/careers",
-      "score": 1,
+      "title": "A Design for a Mechanical Computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "score": 4,
       "comments": 0,
-      "source": "artie.com"
+      "source": "timhutton.github.io"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 596,
+      "comments": 180,
+      "source": "hatchery.build"
     },
     {
       "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
       "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-      "score": 21,
-      "comments": 0,
+      "score": 198,
+      "comments": 65,
       "source": "twitter.com"
+    },
+    {
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "score": 117,
+      "comments": 79,
+      "source": "issei.space"
     },
     {
       "title": "Local models are good enough now",
       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "score": 490,
-      "comments": 401,
+      "score": 560,
+      "comments": 441,
       "source": "potluria.com"
     },
     {
-      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-      "url": "https://cactuscompute.com/blog/mirage",
-      "score": 58,
-      "comments": 12,
-      "source": "cactuscompute.com"
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "score": 72,
+      "comments": 5,
+      "source": "arxiv.org"
     },
     {
-      "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
-      "url": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
-      "score": 10,
-      "comments": 0,
-      "source": "ccsi.columbia.edu"
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "score": 129,
+      "comments": 61,
+      "source": "maddo.xxx"
     },
     {
-      "title": "Making It Easier to Build and Ship Games on Xbox",
-      "url": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/",
-      "score": 144,
-      "comments": 65,
-      "source": "news.xbox.com"
-    },
-    {
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "score": 80,
-      "comments": 26,
-      "source": "blog.google"
-    },
-    {
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "score": 299,
-      "comments": 141,
-      "source": "tldrdailynews.com"
-    },
-    {
-      "title": "Lisp machines refuse to stay consigned to the parentheses of history",
-      "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
-      "score": 32,
-      "comments": 4,
-      "source": "theregister.com"
-    },
-    {
-      "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
-      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
-      "score": 149,
-      "comments": 26,
-      "source": "academia.edu"
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 92,
+      "comments": 18,
+      "source": "vectoral.com"
     }
   ],
   "security": [
