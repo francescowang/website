@@ -3,180 +3,207 @@
     {
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 115,
-      "comments": 44,
+      "score": 885,
+      "comments": 444,
       "source": "blog.google"
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 642,
-      "comments": 245,
-      "source": "discuss.hashicorp.com"
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 240,
+      "comments": 79,
+      "source": "web.eecs.umich.edu"
     },
     {
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-      "score": 109,
-      "comments": 60,
-      "source": "developers.cloudflare.com"
-    },
-    {
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-      "score": 92,
-      "comments": 37,
-      "source": "nine.com.au"
-    },
-    {
-      "title": "Donald Knuth, Near the End",
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 271,
-      "comments": 189,
+      "score": 702,
+      "comments": 497,
       "source": "lesswrong.com"
     },
     {
-      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-      "score": 231,
-      "comments": 163,
-      "source": "warthunder.com"
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 311,
+      "comments": 82,
+      "source": "nianticspatial.com"
     },
     {
-      "title": "Plasma physics progress towards fusion energy",
-      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-      "score": 20,
-      "comments": 10,
-      "source": "fusionenergybase.com"
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 336,
+      "comments": 122,
+      "source": "openrouter.ai"
     },
     {
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "url": "https://superspl.at/scene/5a0f9818",
-      "score": 111,
-      "comments": 19,
-      "source": "superspl.at"
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "score": 102,
+      "comments": 80,
+      "source": "construction-physics.com"
     },
     {
-      "title": "System Settings and its last mile problem",
-      "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/",
-      "score": 30,
-      "comments": 6,
-      "source": "unsung.aresluna.org"
-    },
-    {
-      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
-      "url": "https://www.nature.com/articles/s43247-025-02904-y",
-      "score": 47,
-      "comments": 5,
-      "source": "nature.com"
-    },
-    {
-      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-      "score": 30,
-      "comments": 12,
-      "source": "thomasfazi.com"
-    },
-    {
-      "title": "Record number of downloads and donations for LibreOffice",
-      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-      "score": 221,
-      "comments": 62,
-      "source": "blog.documentfoundation.org"
-    },
-    {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "score": 730,
-      "comments": 167,
-      "source": "openwall.com"
-    },
-    {
-      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
-      "url": "https://questdb.com/careers/core-database-engineer/",
-      "score": 1,
-      "comments": 0,
-      "source": "questdb.com"
-    },
-    {
-      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "score": 600,
-      "comments": 572,
-      "source": "twitter.com"
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "score": 119,
+      "comments": 58,
+      "source": "yalereview.org"
     },
     {
       "title": "Life has seven secrets but I can only remember one at a time",
       "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "score": 7,
-      "comments": 0,
+      "score": 214,
+      "comments": 80,
       "source": "experimental-history.com"
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 266,
+      "comments": 289,
+      "source": "blog.klabbet.com"
+    },
+    {
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "score": 142,
+      "comments": 74,
+      "source": "coindesk.com"
+    },
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "score": 299,
+      "comments": 201,
+      "source": "science.org"
+    },
+    {
+      "title": "The Impossible Dance: Proving Saari's four-body conjecture after 56 years",
+      "url": "https://saariproject.web.illinois.edu/",
+      "score": 11,
+      "comments": 1,
+      "source": "saariproject.web.illinois.edu"
+    },
+    {
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "score": 90,
+      "comments": 31,
+      "source": "developers.cloudflare.com"
+    },
+    {
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "score": 139,
+      "comments": 238,
+      "source": "forum.warthunder.com"
+    },
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "score": 125,
+      "comments": 72,
+      "source": "claude.com"
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "score": 758,
+      "comments": 328,
+      "source": "discuss.hashicorp.com"
+    },
+    {
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "score": 686,
+      "comments": 283,
+      "source": "thomasfazi.com"
     },
     {
       "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
       "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "score": 12,
-      "comments": 1,
+      "score": 110,
+      "comments": 20,
       "source": "kyle.cascade.family"
     },
     {
-      "title": "Kite Gas/Fuel Ship",
-      "url": "https://www.oceanergy.com/kite-gas-fuel-ship/",
-      "score": 9,
-      "comments": 2,
-      "source": "oceanergy.com"
+      "title": "Frank Miller has died",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "score": 266,
+      "comments": 112,
+      "source": "hollywoodreporter.com"
     },
     {
-      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
-      "score": 53,
-      "comments": 27,
-      "source": "norsewanderer.com"
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "score": 166,
+      "comments": 102,
+      "source": "blog.github.com"
     },
     {
-      "title": "Jeveration: A frozen vision-language model \u2013> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "score": 134,
-      "comments": 21,
-      "source": "carol-lyh.github.io"
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "score": 127,
+      "comments": 105,
+      "source": "fusionenergybase.com"
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "score": 337,
-      "comments": 203,
-      "source": "techcrunch.com"
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "score": 90,
+      "comments": 16,
+      "source": "nature.com"
     },
     {
-      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
-      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
-      "score": 54,
-      "comments": 10,
-      "source": "garethstack.wordpress.com"
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "score": 62,
+      "comments": 11,
+      "source": "zydra.sh"
     },
     {
-      "title": "Anthropic makes first payment in record \u00a31.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "score": 77,
-      "comments": 62,
-      "source": "independent.co.uk"
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "score": 164,
+      "comments": 29,
+      "source": "superspl.at"
     },
     {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/",
-      "score": 302,
-      "comments": 50,
-      "source": "mrbruh.com"
+      "title": "Repair vs. Replace",
+      "url": "https://kaverennedy.substack.com/p/repair-vs-replace",
+      "score": 19,
+      "comments": 8,
+      "source": "kaverennedy.substack.com"
     },
     {
-      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+      "score": 42,
+      "comments": 59,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "url": "https://github.com/olegantonyan/discfw",
+      "score": 44,
+      "comments": 19,
+      "source": "github.com"
+    },
+    {
+      "title": "Measuring the impact of ads on Netflix",
       "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
-      "score": 17,
-      "comments": 27,
+      "score": 50,
+      "comments": 83,
       "source": "netflixtechblog.com"
     }
   ],
   "security": [
+    {
+      "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+      "url": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+      "date": "2026-12-08 17:14:13",
+      "author": "Shalini Mishra"
+    },
     {
       "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
       "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
@@ -230,12 +257,6 @@
       "url": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
       "date": "2026-11-25 21:00:37",
       "author": "Vaibhav Chowla"
-    },
-    {
-      "title": "Reduce operational overhead by migrating from AWS CloudHSM to AWS KMS",
-      "url": "https://aws.amazon.com/blogs/security/reduce-operational-overhead-by-migrating-from-aws-cloudhsm-to-aws-kms/",
-      "date": "2026-11-25 19:54:52",
-      "author": "Derek Tumulak"
     }
   ]
 }
