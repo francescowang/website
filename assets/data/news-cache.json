@@ -1,207 +1,214 @@
 {
   "tech": [
     {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "score": 217,
+      "comments": 96,
+      "source": "maccus.fr"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "score": 157,
+      "comments": 16,
+      "source": "hyperknot.com"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "score": 392,
+      "comments": 249,
+      "source": "blog.cloudflare.com"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "score": 77,
+      "comments": 55,
+      "source": "geekspin.co"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 350,
+      "comments": 125,
+      "source": "github.com"
+    },
+    {
       "title": "The internet needs new locks. Don't let NSA pick them",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 182,
-      "comments": 39,
+      "score": 1161,
+      "comments": 450,
       "source": "soghoian.net"
+    },
+    {
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "score": 125,
+      "comments": 60,
+      "source": "rollingstone.com"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "score": 72,
+      "comments": 22,
+      "source": "ollyconn.com"
+    },
+    {
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "score": 31,
+      "comments": 6,
+      "source": "clickhouse.com"
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "score": 265,
+      "comments": 154,
+      "source": "github.com"
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "score": 212,
+      "comments": 75,
+      "source": "blog.bosscher.ch"
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "score": 192,
+      "comments": 44,
+      "source": "fortiguard.com"
+    },
+    {
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "score": 481,
+      "comments": 232,
+      "source": "olo-desktop.com"
+    },
+    {
+      "title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "score": 119,
+      "comments": 18,
+      "source": "toaster.locust.lol"
+    },
+    {
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "score": 67,
+      "comments": 41,
+      "source": "flit.bike"
+    },
+    {
+      "title": "A better description of LSM trees",
+      "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+      "score": 44,
+      "comments": 2,
+      "source": "scattered-thoughts.net"
+    },
+    {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "score": 48,
+      "comments": 0,
+      "source": "github.com"
+    },
+    {
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "score": 36,
+      "comments": 2,
+      "source": "causisresearch.com"
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "score": 269,
+      "comments": 106,
+      "source": "radar.cloudflare.com"
     },
     {
       "title": "Theta \u2013 A foundation model trained on neural network weights directly",
       "url": "https://weightspacelabs.ai/theta/",
-      "score": 372,
-      "comments": 134,
+      "score": 567,
+      "comments": 185,
       "source": "weightspacelabs.ai"
     },
     {
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "score": 151,
-      "comments": 39,
-      "source": "discuss.hashicorp.com"
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "score": 192,
+      "comments": 77,
+      "source": "sec.cloudapps.cisco.com"
     },
     {
-      "title": "Proofs for Free",
-      "url": "https://elm-lang.org/news/proofs-for-free",
-      "score": 53,
-      "comments": 10,
-      "source": "elm-lang.org"
+      "title": "Oranges (2002)",
+      "url": "https://zefrank.com/oranges/",
+      "score": 8,
+      "comments": 1,
+      "source": "zefrank.com"
     },
     {
-      "title": "SwiftCrossUI",
-      "url": "https://swiftcrossui.dev",
-      "score": 92,
-      "comments": 23,
-      "source": "swiftcrossui.dev"
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "score": 642,
+      "comments": 307,
+      "source": "oaklandside.org"
     },
     {
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-      "score": 70,
-      "comments": 32,
-      "source": "msn.com"
+      "title": "How to Cite a Fried Egg",
+      "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
+      "score": 5,
+      "comments": 0,
+      "source": "joinreboot.org"
     },
     {
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 695,
-      "comments": 199,
-      "source": "github.com"
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "score": 367,
+      "comments": 261,
+      "source": "sarajacobs.house.gov"
     },
     {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "score": 434,
-      "comments": 211,
-      "source": "kodak.com"
+      "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+      "score": 65,
+      "comments": 4,
+      "source": "perthirtysix.com"
     },
     {
-      "title": "Understanding the VP \u2260 VNP Proof",
-      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-      "score": 79,
-      "comments": 25,
-      "source": "daniellowengrub.com"
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "score": 262,
+      "comments": 83,
+      "source": "zed.dev"
     },
     {
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 1267,
-      "comments": 580,
-      "source": "blog.google"
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "score": 95,
+      "comments": 40,
+      "source": "lamag.com"
     },
     {
-      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-      "url": "https://arxiv.org/abs/2612.13694",
-      "score": 90,
-      "comments": 87,
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "score": 146,
-      "comments": 135,
-      "source": "bbc.com"
-    },
-    {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "score": 48,
-      "comments": 15,
-      "source": "aisi.gov.uk"
-    },
-    {
-      "title": "The 10 Levels of Shader Math",
-      "url": "https://fragcoord.xyz/t/tf1bv2g5",
-      "score": 313,
-      "comments": 69,
-      "source": "fragcoord.xyz"
-    },
-    {
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "score": 364,
-      "comments": 253,
-      "source": "windowslatest.com"
-    },
-    {
-      "title": "Solving the K8s-1M Problem",
-      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "score": 48,
-      "comments": 15,
-      "source": "kyle.cascade.family"
-    },
-    {
-      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 1048,
-      "comments": 663,
-      "source": "lesswrong.com"
-    },
-    {
-      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-      "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-      "score": 81,
-      "comments": 29,
-      "source": "cia.gov"
-    },
-    {
-      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 475,
-      "comments": 190,
-      "source": "web.eecs.umich.edu"
-    },
-    {
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "score": 239,
-      "comments": 76,
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "score": 1043,
+      "comments": 569,
       "source": "twitter.com"
     },
     {
-      "title": "I am curious about the anti-AI motivations",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "score": 459,
-      "comments": 1148,
-      "source": "twitter.com"
-    },
-    {
-      "title": "We Are All Playable Characters",
-      "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-      "score": 79,
-      "comments": 66,
-      "source": "asteriskmag.com"
-    },
-    {
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 589,
-      "comments": 192,
-      "source": "openrouter.ai"
-    },
-    {
-      "title": "What are OnlyFans creators really selling?",
-      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-      "score": 115,
-      "comments": 251,
-      "source": "theguardian.com"
-    },
-    {
-      "title": "Building a networking switch ASIC chip",
-      "url": "https://essenceia.github.io/projects/expresso/",
-      "score": 200,
-      "comments": 24,
-      "source": "essenceia.github.io"
-    },
-    {
-      "title": "Vega",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "score": 483,
-      "comments": 124,
-      "source": "nianticspatial.com"
-    },
-    {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 153,
-      "comments": 35,
-      "source": "righto.com"
-    },
-    {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 484,
-      "comments": 416,
-      "source": "blog.klabbet.com"
-    },
-    {
-      "title": "Ed448 \u2013 Goldilocks and Elliptic Curve Cryptography",
-      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
-      "score": 134,
-      "comments": 68,
-      "source": "johndcook.com"
+      "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
+      "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2",
+      "score": 14,
+      "comments": 2,
+      "source": "amnh.org"
     }
   ],
   "security": [
