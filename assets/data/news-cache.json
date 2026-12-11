@@ -1,217 +1,223 @@
 {
   "tech": [
     {
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "score": 217,
-      "comments": 96,
-      "source": "maccus.fr"
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "score": 338,
+      "comments": 64,
+      "source": "trustmebrocertificateauthority.com"
     },
     {
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "score": 17,
+      "comments": 192,
+      "source": "reuters.com"
+    },
+    {
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "score": 83,
+      "comments": 28,
+      "source": "mopan.ai"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "score": 608,
+      "comments": 324,
+      "source": "blog.dera.page"
+    },
+    {
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "score": 666,
+      "comments": 121,
+      "source": "ff.bio"
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "score": 157,
-      "comments": 16,
-      "source": "hyperknot.com"
+      "comments": 115,
+      "source": "alignment.anthropic.com"
     },
     {
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 392,
-      "comments": 249,
-      "source": "blog.cloudflare.com"
-    },
-    {
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "score": 77,
-      "comments": 55,
-      "source": "geekspin.co"
-    },
-    {
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 350,
-      "comments": 125,
-      "source": "github.com"
-    },
-    {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "score": 1161,
-      "comments": 450,
-      "source": "soghoian.net"
-    },
-    {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "score": 125,
-      "comments": 60,
-      "source": "rollingstone.com"
-    },
-    {
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "score": 72,
-      "comments": 22,
-      "source": "ollyconn.com"
-    },
-    {
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "score": 31,
-      "comments": 6,
-      "source": "clickhouse.com"
-    },
-    {
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "score": 265,
-      "comments": 154,
-      "source": "github.com"
-    },
-    {
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-      "score": 212,
-      "comments": 75,
-      "source": "blog.bosscher.ch"
-    },
-    {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "score": 192,
-      "comments": 44,
-      "source": "fortiguard.com"
-    },
-    {
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "score": 481,
-      "comments": 232,
-      "source": "olo-desktop.com"
-    },
-    {
-      "title": "Toaster \u2013 Turns whatever\u2019s playing into live Strudel code",
-      "url": "https://toaster.locust.lol",
-      "score": 119,
-      "comments": 18,
-      "source": "toaster.locust.lol"
-    },
-    {
-      "title": "Stolen ebike recovery, the FLIT way",
-      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "score": 67,
-      "comments": 41,
-      "source": "flit.bike"
-    },
-    {
-      "title": "A better description of LSM trees",
-      "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
-      "score": 44,
-      "comments": 2,
-      "source": "scattered-thoughts.net"
-    },
-    {
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "score": 48,
-      "comments": 0,
-      "source": "github.com"
-    },
-    {
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "score": 36,
-      "comments": 2,
-      "source": "causisresearch.com"
-    },
-    {
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-      "score": 269,
-      "comments": 106,
-      "source": "radar.cloudflare.com"
-    },
-    {
-      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 567,
-      "comments": 185,
-      "source": "weightspacelabs.ai"
-    },
-    {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "score": 192,
-      "comments": 77,
-      "source": "sec.cloudapps.cisco.com"
-    },
-    {
-      "title": "Oranges (2002)",
-      "url": "https://zefrank.com/oranges/",
-      "score": 8,
-      "comments": 1,
-      "source": "zefrank.com"
-    },
-    {
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "score": 642,
-      "comments": 307,
-      "source": "oaklandside.org"
-    },
-    {
-      "title": "How to Cite a Fried Egg",
-      "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
-      "score": 5,
-      "comments": 0,
-      "source": "joinreboot.org"
-    },
-    {
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 367,
-      "comments": 261,
-      "source": "sarajacobs.house.gov"
-    },
-    {
-      "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
-      "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
-      "score": 65,
-      "comments": 4,
-      "source": "perthirtysix.com"
-    },
-    {
-      "title": "GPUI Has Its Own Repository",
-      "url": "https://zed.dev/blog/gpui-own-repository",
-      "score": 262,
-      "comments": 83,
-      "source": "zed.dev"
-    },
-    {
-      "title": "Oil Wells Hidden in Plain Sight in L.A",
-      "url": "https://lamag.com/technology/hidden-oil-wells/",
-      "score": 95,
-      "comments": 40,
-      "source": "lamag.com"
-    },
-    {
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "score": 1043,
-      "comments": 569,
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "score": 163,
+      "comments": 102,
       "source": "twitter.com"
     },
     {
-      "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
-      "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2",
-      "score": 14,
-      "comments": 2,
-      "source": "amnh.org"
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "score": 378,
+      "comments": 389,
+      "source": "jetgirl.art"
+    },
+    {
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "score": 560,
+      "comments": 192,
+      "source": "nickalexander.org"
+    },
+    {
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+      "score": 906,
+      "comments": 393,
+      "source": "cphpost.dk"
+    },
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "score": 533,
+      "comments": 267,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "score": 506,
+      "comments": 269,
+      "source": "blog.google"
+    },
+    {
+      "title": "A tale of two production designs: Ramayana and Whalefall",
+      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+      "score": 6,
+      "comments": 0,
+      "source": "arstechnica.com"
+    },
+    {
+      "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "score": 159,
+      "comments": 63,
+      "source": "binary.ninja"
+    },
+    {
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "score": 130,
+      "comments": 45,
+      "source": "github.com"
+    },
+    {
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "score": 243,
+      "comments": 88,
+      "source": "robimoller.com"
+    },
+    {
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "score": 273,
+      "comments": 19,
+      "source": "grafana.com"
+    },
+    {
+      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+      "score": 15,
+      "comments": 1,
+      "source": "medium.com"
+    },
+    {
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "score": 222,
+      "comments": 116,
+      "source": "thanosapollo.org"
+    },
+    {
+      "title": "German restaurant serves up the full grandma experience",
+      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+      "score": 159,
+      "comments": 75,
+      "source": "apnews.com"
+    },
+    {
+      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+      "url": "https://seg6.space/underlay/",
+      "score": 48,
+      "comments": 22,
+      "source": "seg6.space"
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "score": 131,
+      "comments": 16,
+      "source": "zyphra.com"
+    },
+    {
+      "title": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
+      "url": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/",
+      "score": 16,
+      "comments": 7,
+      "source": "bbt-se.com"
+    },
+    {
+      "title": "CircuitPlan \u2013 paper schematics in, step-by-step breadboard guide out",
+      "url": "https://circuitplan.com/",
+      "score": 24,
+      "comments": 5,
+      "source": "circuitplan.com"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "score": 296,
+      "comments": 47,
+      "source": "deepmind.google"
+    },
+    {
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "score": 1,
+      "comments": 0,
+      "source": "ycombinator.com"
+    },
+    {
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "score": 110,
+      "comments": 29,
+      "source": "wiki.tcl-lang.org"
+    },
+    {
+      "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+      "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+      "score": 102,
+      "comments": 91,
+      "source": "youtube.com"
+    },
+    {
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "score": 319,
+      "comments": 206,
+      "source": "spaf.cerias.purdue.edu"
+    },
+    {
+      "title": "Art is best seen in person",
+      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
+      "score": 123,
+      "comments": 59,
+      "source": "tourreilles.com"
     }
   ],
   "security": [
+    {
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+      "date": "2026-12-10 18:30:33",
+      "author": "Avik Mukherjee"
+    },
     {
       "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
       "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
@@ -265,12 +271,6 @@
       "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
       "date": "2026-11-26 00:15:29",
       "author": "Josh Williams"
-    },
-    {
-      "title": "ICYMI: October 2026 @AWS Security",
-      "url": "https://aws.amazon.com/blogs/security/icymi-october-2026-aws-security/",
-      "date": "2026-11-25 23:04:26",
-      "author": "Rodolfo Brenes"
     }
   ]
 }
