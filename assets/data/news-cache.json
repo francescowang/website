@@ -1,214 +1,207 @@
 {
   "tech": [
     {
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "score": 338,
-      "comments": 64,
-      "source": "trustmebrocertificateauthority.com"
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 1260,
+      "comments": 715,
+      "source": "openai.com"
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 17,
-      "comments": 192,
-      "source": "reuters.com"
-    },
-    {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "score": 83,
-      "comments": 28,
-      "source": "mopan.ai"
-    },
-    {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 608,
-      "comments": 324,
-      "source": "blog.dera.page"
-    },
-    {
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "score": 666,
-      "comments": 121,
-      "source": "ff.bio"
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "score": 157,
-      "comments": 115,
-      "source": "alignment.anthropic.com"
-    },
-    {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "score": 163,
-      "comments": 102,
-      "source": "twitter.com"
-    },
-    {
-      "title": "Bring back netbooks please",
-      "url": "https://jetgirl.art/bring-back-netbooks-please/",
-      "score": 378,
-      "comments": 389,
-      "source": "jetgirl.art"
-    },
-    {
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "score": 560,
-      "comments": 192,
-      "source": "nickalexander.org"
-    },
-    {
-      "title": "New Danish social network Theta reaches 86k users in two days",
-      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-      "score": 906,
-      "comments": 393,
-      "source": "cphpost.dk"
-    },
-    {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "score": 533,
-      "comments": 267,
-      "source": "twitter.com"
-    },
-    {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 506,
-      "comments": 269,
-      "source": "blog.google"
-    },
-    {
-      "title": "A tale of two production designs: Ramayana and Whalefall",
-      "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-      "score": 6,
-      "comments": 0,
-      "source": "arstechnica.com"
-    },
-    {
-      "title": "Breaking HDCP 2.x \u2013 Part 1: Keys in the Firmware",
-      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-      "score": 159,
-      "comments": 63,
-      "source": "binary.ninja"
-    },
-    {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "score": 130,
-      "comments": 45,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "score": 195,
+      "comments": 39,
       "source": "github.com"
     },
     {
-      "title": "Visualizing code helps a lot",
-      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-      "score": 243,
-      "comments": 88,
-      "source": "robimoller.com"
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "score": 282,
+      "comments": 133,
+      "source": "portablemarkdown.com"
     },
     {
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "score": 273,
-      "comments": 19,
-      "source": "grafana.com"
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "score": 163,
+      "comments": 41,
+      "source": "simedw.com"
     },
     {
-      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
-      "score": 15,
-      "comments": 1,
-      "source": "medium.com"
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "score": 211,
+      "comments": 30,
+      "source": "moreisdifferent.blog"
     },
     {
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "score": 222,
-      "comments": 116,
-      "source": "thanosapollo.org"
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 80,
+      "comments": 23,
+      "source": "asteriskmag.com"
     },
     {
-      "title": "German restaurant serves up the full grandma experience",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "score": 159,
-      "comments": 75,
-      "source": "apnews.com"
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "score": 328,
+      "comments": 63,
+      "source": "jank-lang.org"
     },
     {
-      "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-      "url": "https://seg6.space/underlay/",
-      "score": 48,
-      "comments": 22,
-      "source": "seg6.space"
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "score": 141,
+      "comments": 36,
+      "source": "unturnedhovel.bearblog.dev"
     },
     {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "score": 131,
-      "comments": 16,
-      "source": "zyphra.com"
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "score": 25,
+      "comments": 9,
+      "source": "eraofai.org"
     },
     {
-      "title": "TBM Olga Reaches Destination tunnel boring machines shaped mechanised excavation",
-      "url": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/",
-      "score": 16,
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 335,
+      "comments": 140,
+      "source": "artificialanalysis.ai"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "score": 47,
       "comments": 7,
-      "source": "bbt-se.com"
+      "source": "developers.googleblog.com"
     },
     {
-      "title": "CircuitPlan \u2013 paper schematics in, step-by-step breadboard guide out",
-      "url": "https://circuitplan.com/",
-      "score": 24,
-      "comments": 5,
-      "source": "circuitplan.com"
-    },
-    {
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "score": 296,
-      "comments": 47,
-      "source": "deepmind.google"
-    },
-    {
-      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "score": 1,
+      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
+      "url": "https://blue-continuum.com/the-invention-of-immortality",
+      "score": 16,
       "comments": 0,
-      "source": "ycombinator.com"
+      "source": "blue-continuum.com"
     },
     {
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "score": 110,
-      "comments": 29,
-      "source": "wiki.tcl-lang.org"
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "score": 391,
+      "comments": 112,
+      "source": "cryptography-letter.ai"
     },
     {
-      "title": "How Boom Supersonic is building a jet engine from scratch [video]",
-      "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
-      "score": 102,
-      "comments": 91,
-      "source": "youtube.com"
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "score": 201,
+      "comments": 129,
+      "source": "github.com"
     },
     {
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "score": 319,
-      "comments": 206,
-      "source": "spaf.cerias.purdue.edu"
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 190,
+      "comments": 39,
+      "source": "arxiv.org"
     },
     {
-      "title": "Art is best seen in person",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "score": 123,
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
+      "score": 41,
+      "comments": 3,
+      "source": "djmag.com"
+    },
+    {
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "score": 140,
+      "comments": 154,
+      "source": "duggan.ie"
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "score": 262,
+      "comments": 189,
+      "source": "earendil.com"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "score": 531,
+      "comments": 298,
+      "source": "blog.projectnightcrawler.dev"
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "score": 188,
       "comments": 59,
-      "source": "tourreilles.com"
+      "source": "gavinray97.github.io"
+    },
+    {
+      "title": "Fiber Gateway \u2013 performance-first C++23 framework for gateways, reverse proxies",
+      "url": "https://github.com/fiber-net-gateway/fiber-gateway-cpp",
+      "score": 6,
+      "comments": 1,
+      "source": "github.com"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 1895,
+      "comments": 914,
+      "source": "impidev.substack.com"
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "score": 91,
+      "comments": 26,
+      "source": "riscv.org"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "score": 116,
+      "comments": 71,
+      "source": "posthog.com"
+    },
+    {
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "score": 131,
+      "comments": 74,
+      "source": "blog.adafruit.com"
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "score": 369,
+      "comments": 99,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "score": 396,
+      "comments": 292,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "score": 93,
+      "comments": 49,
+      "source": "galileo-unbound.blog"
+    },
+    {
+      "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 936,
+      "comments": 180,
+      "source": "openface.co"
     }
   ],
   "security": [
