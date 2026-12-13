@@ -1,200 +1,200 @@
 {
   "tech": [
     {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "score": 185,
+      "comments": 85,
+      "source": "safe-c-project.github.io"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "score": 551,
+      "comments": 253,
+      "source": "science.caseyhandmer.com"
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "score": 383,
+      "comments": 208,
+      "source": "math.mit.edu"
+    },
+    {
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "score": 27,
+      "comments": 26,
+      "source": "github.com"
+    },
+    {
+      "title": "The CertiRocq Verified Compiler",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "score": 17,
+      "comments": 0,
+      "source": "zoep.github.io"
+    },
+    {
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 361,
-      "comments": 358,
+      "score": 566,
+      "comments": 527,
       "source": "github.com"
     },
     {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 186,
-      "comments": 37,
-      "source": "github.com"
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "score": 187,
-      "comments": 35,
-      "source": "openwall.com"
-    },
-    {
-      "title": "Is your son giving his computer an allowance?",
-      "url": "https://dennis.text-incubation.com/",
-      "score": 30,
-      "comments": 9,
-      "source": "dennis.text-incubation.com"
-    },
-    {
-      "title": "A Brain Tumor Patient's Journey",
-      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "score": 22,
-      "comments": 0,
-      "source": "denizcemonduygu.com"
-    },
-    {
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "score": 78,
-      "comments": 93,
-      "source": "home-assistant.io"
-    },
-    {
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "score": 39,
-      "comments": 17,
-      "source": "bbc.co.uk"
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 643,
-      "comments": 186,
-      "source": "danshapiro.com"
-    },
-    {
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-      "score": 41,
-      "comments": 15,
-      "source": "hzqtc.github.io"
-    },
-    {
-      "title": "Sony's Camera BootROM Backdoor",
-      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-      "score": 10,
-      "comments": 17,
-      "source": "da.vidbuchanan.co.uk"
-    },
-    {
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "score": 182,
-      "comments": 108,
-      "source": "github.com"
-    },
-    {
-      "title": "Ptolemy \u2013 A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "score": 78,
-      "comments": 24,
-      "source": "github.com"
-    },
-    {
-      "title": "How Diplomats See the World",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "score": 572,
-      "comments": 146,
-      "source": "asteriskmag.com"
-    },
-    {
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-      "score": 818,
-      "comments": 259,
-      "source": "blog.cryptographyengineering.com"
-    },
-    {
-      "title": "Where we live, and where we don't",
-      "url": "https://wherewelive.bogachev.fr/",
-      "score": 128,
-      "comments": 53,
-      "source": "wherewelive.bogachev.fr"
-    },
-    {
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "score": 327,
-      "comments": 138,
-      "source": "neilmacintyre.com"
-    },
-    {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "score": 37,
-      "comments": 16,
-      "source": "no-slop-ui.dev"
-    },
-    {
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I\u00b2C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "score": 13,
-      "comments": 2,
-      "source": "github.com"
-    },
-    {
-      "title": "Deconstructing Creativity [pdf]",
-      "url": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
-      "score": 6,
-      "comments": 0,
-      "source": "repository.essex.ac.uk"
-    },
-    {
-      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
-      "url": "https://github.com/victorcarrico/oiapeda",
-      "score": 15,
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "score": 107,
       "comments": 8,
       "source": "github.com"
     },
     {
-      "title": "QEMU is wasting your time",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "score": 89,
-      "comments": 36,
-      "source": "fzakaria.com"
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "score": 214,
+      "comments": 82,
+      "source": "blogs.windows.com"
     },
     {
-      "title": "Interoperable Context",
-      "url": "https://interoperable-context.org/en/letter",
-      "score": 9,
-      "comments": 5,
-      "source": "interoperable-context.org"
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "score": 328,
+      "comments": 105,
+      "source": "pet-the-cat.pages.dev"
     },
     {
-      "title": "Railway Websites: host static sites for free",
-      "url": "https://blog.railway.com/p/railway-websites",
-      "score": 44,
-      "comments": 10,
-      "source": "blog.railway.com"
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "score": 98,
+      "comments": 14,
+      "source": "quantumcomputingreport.com"
     },
     {
-      "title": "Apple Store subscription trial sign-ups",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "score": 456,
-      "comments": 267,
-      "source": "consumerrights.wiki"
-    },
-    {
-      "title": "Show HN: I built a Simulink alternative that runs in the browser",
-      "url": "https://modeloop.app/",
-      "score": 27,
-      "comments": 9,
-      "source": "modeloop.app"
-    },
-    {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "score": 75,
-      "comments": 25,
+      "title": "RScode: A VSCode Clone in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "score": 56,
+      "comments": 23,
       "source": "github.com"
     },
     {
-      "title": "Which UK city leaves you with the most money after rent?",
-      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
-      "score": 67,
-      "comments": 79,
-      "source": "priceplanet.org"
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "score": 42,
+      "comments": 19,
+      "source": "global.oup.com"
     },
     {
-      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 3,
+      "comments": 0,
+      "source": "github.com"
+    },
+    {
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
       "score": 14,
-      "comments": 3,
+      "comments": 0,
+      "source": "jnidzwetzki.github.io"
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "score": 347,
+      "comments": 71,
+      "source": "github.com"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "score": 5,
+      "comments": 1,
+      "source": "adriankrebs.ch"
+    },
+    {
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "score": 5,
+      "comments": 0,
+      "source": "gilesthomas.com"
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "score": 352,
+      "comments": 104,
+      "source": "openwall.com"
+    },
+    {
+      "title": "OriDomi \u2013 fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "score": 45,
+      "comments": 4,
+      "source": "oridomi.dmotz.net"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "score": 769,
+      "comments": 186,
+      "source": "asteriskmag.com"
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "score": 231,
+      "comments": 58,
       "source": "bbc.co.uk"
+    },
+    {
+      "title": "Why JRR Tolkien never goes out of date",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "score": 66,
+      "comments": 140,
+      "source": "economist.com"
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "score": 241,
+      "comments": 159,
+      "source": "home-assistant.io"
+    },
+    {
+      "title": "SSH-only operating system for the Macintosh SE",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "score": 49,
+      "comments": 11,
+      "source": "tinkerdifferent.com"
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "score": 129,
+      "comments": 5,
+      "source": "tunbury.org"
+    },
+    {
+      "title": "An Agreement with Andr\u00e9, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "score": 36,
+      "comments": 8,
+      "source": "rubycentral.org"
+    },
+    {
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "score": 34,
+      "comments": 3,
+      "source": "mattmontag.com"
+    },
+    {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "score": 118,
+      "comments": 17,
+      "source": "github.com"
     }
   ],
   "security": [
