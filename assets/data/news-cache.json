@@ -1,203 +1,223 @@
 {
   "tech": [
     {
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "score": 125,
-      "comments": 31,
-      "source": "nvd.nist.gov"
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 951,
+      "comments": 899,
+      "source": "openai.com"
     },
     {
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "score": 56,
-      "comments": 65,
-      "source": "kidscreen.com"
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1822,
+      "comments": 792,
+      "source": "api-docs.deepseek.com"
     },
     {
-      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "score": 181,
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "score": 135,
       "comments": 40,
-      "source": "vurt.org"
+      "source": "rfd.shared.oxide.computer"
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "score": 391,
-      "comments": 183,
-      "source": "gravitylinux.org"
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "score": 95,
+      "comments": 15,
+      "source": "presse.economie.gouv.fr"
     },
     {
-      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "url": "https://colo.to/vtv.html",
-      "score": 35,
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "score": 145,
+      "comments": 50,
+      "source": "github.com"
+    },
+    {
+      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
+      "url": "https://ieeexplore.ieee.org/document/11839121",
+      "score": 38,
+      "comments": 13,
+      "source": "ieeexplore.ieee.org"
+    },
+    {
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "score": 286,
+      "comments": 106,
+      "source": "ethanmarcotte.com"
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 378,
+      "comments": 201,
+      "source": "gemini.google"
+    },
+    {
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "score": 239,
+      "comments": 101,
+      "source": "nee.lv"
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "score": 201,
+      "comments": 20,
+      "source": "lighthousereports.com"
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "score": 538,
+      "comments": 326,
+      "source": "status.hashicorp.com"
+    },
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "score": 144,
+      "comments": 49,
+      "source": "mrlokans.work"
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "score": 657,
+      "comments": 78,
+      "source": "arm.jonpalmisc.com"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "score": 18,
       "comments": 4,
-      "source": "colo.to"
+      "source": "sebastianraschka.com"
     },
     {
-      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
-      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-      "score": 27,
-      "comments": 4,
-      "source": "quantamagazine.org"
+      "title": "Ant Colony Simulation",
+      "url": "https://antcolonysimulation.com/",
+      "score": 95,
+      "comments": 23,
+      "source": "antcolonysimulation.com"
     },
     {
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "score": 105,
-      "comments": 41,
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "score": 141,
+      "comments": 18,
+      "source": "peachsim.com"
+    },
+    {
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "score": 251,
+      "comments": 105,
+      "source": "status.cloud.microsoft"
+    },
+    {
+      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "url": "https://deepcybo-physai.github.io/360-JEPA/",
+      "score": 21,
+      "comments": 3,
+      "source": "deepcybo-physai.github.io"
+    },
+    {
+      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "score": 147,
+      "comments": 15,
+      "source": "github.com"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "score": 480,
+      "comments": 203,
+      "source": "github.com"
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "score": 59,
+      "comments": 34,
+      "source": "agentjam.com"
+    },
+    {
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "score": 94,
+      "comments": 89,
       "source": "arstechnica.com"
     },
     {
-      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 253,
-      "comments": 114,
-      "source": "thedrive.com"
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "score": 104,
+      "comments": 74,
+      "source": "news.med.miami.edu"
     },
     {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-      "score": 129,
-      "comments": 49,
+      "title": "How AI is impacting Math 55 at Harvard",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "score": 79,
+      "comments": 83,
+      "source": "wsj.com"
+    },
+    {
+      "title": "Using Metadata in RTF",
+      "url": "https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/",
+      "score": 11,
+      "comments": 0,
+      "source": "eclecticlight.co"
+    },
+    {
+      "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "score": 3,
+      "comments": 1,
+      "source": "math.mit.edu"
+    },
+    {
+      "title": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "score": 187,
+      "comments": 46,
       "source": "github.com"
     },
     {
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "score": 433,
-      "comments": 201,
-      "source": "david.alvarezrosa.com"
+      "title": "An offline computer fed through a webcam data diode",
+      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
+      "score": 45,
+      "comments": 15,
+      "source": "dataswamp.org"
     },
     {
-      "title": "MIT CADR Lisp Machine Emulator in the Browser",
-      "url": "https://stass.github.io/webcadr/",
-      "score": 25,
-      "comments": 3,
-      "source": "stass.github.io"
+      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "score": 57,
+      "comments": 5,
+      "source": "medium.com"
     },
     {
-      "title": "A guide through civil court for people who show up alone",
-      "url": "https://free.law/justice-initiatives/litigant-portal/",
-      "score": 107,
-      "comments": 29,
-      "source": "free.law"
-    },
-    {
-      "title": "Be sure to clean up your SPF records when moving hosts",
-      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-      "score": 16,
-      "comments": 0,
-      "source": "darrelherbst.com"
-    },
-    {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "score": 203,
-      "comments": 145,
-      "source": "blog.google"
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 455,
-      "comments": 160,
-      "source": "mlq.ai"
-    },
-    {
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-      "score": 1,
-      "comments": 0,
-      "source": "jobs.ashbyhq.com"
-    },
-    {
-      "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "score": 312,
-      "comments": 147,
-      "source": "quesma.com"
-    },
-    {
-      "title": "Blood: A memory-safe systems language",
-      "url": "https://blood-lang.org/",
-      "score": 16,
-      "comments": 14,
-      "source": "blood-lang.org"
-    },
-    {
-      "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
-      "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
-      "score": 4,
-      "comments": 0,
-      "source": "righto.com"
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "score": 361,
-      "comments": 241,
-      "source": "sid.ai"
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "score": 262,
-      "comments": 41,
-      "source": "github.com"
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "score": 185,
-      "comments": 114,
-      "source": "jyn.dev"
-    },
-    {
-      "title": "Serial Diners Official Rules",
-      "url": "https://probability.ca/diners/rules.html",
-      "score": 21,
-      "comments": 4,
-      "source": "probability.ca"
-    },
-    {
-      "title": "Consider the Lobster (2004) [pdf]",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-      "score": 126,
-      "comments": 36,
-      "source": "columbia.edu"
-    },
-    {
-      "title": "Opus and Sonnet keep breaking written rules in skills",
-      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "score": 115,
-      "comments": 86,
-      "source": "ajaychavda.com"
-    },
-    {
-      "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 264,
-      "comments": 120,
-      "source": "kaust.edu.sa"
-    },
-    {
-      "title": "Show HN: A robot that physically operate an iPhone",
-      "url": "https://github.com/physiclaw/PhysiClaw",
-      "score": 6,
-      "comments": 2,
-      "source": "github.com"
-    },
-    {
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 396,
-      "comments": 226,
-      "source": "adriankrebs.ch"
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "score": 422,
+      "comments": 82,
+      "source": "osaidefense.org"
     }
   ],
   "security": [
+    {
+      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+      "date": "2026-12-14 20:05:50",
+      "author": "Vaibhav Chowla"
+    },
     {
       "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
       "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
@@ -251,12 +271,6 @@
       "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
       "date": "2026-12-01 18:33:39",
       "author": "Rudra Mitra"
-    },
-    {
-      "title": "Make post-quantum cryptography updates routine with AWS-LC",
-      "url": "https://aws.amazon.com/blogs/security/make-post-quantum-cryptography-updates-routine-with-aws-lc/",
-      "date": "2026-11-26 00:15:29",
-      "author": "Josh Williams"
     }
   ]
 }
