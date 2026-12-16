@@ -1,214 +1,207 @@
 {
   "tech": [
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 120,
-      "comments": 52,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 1993,
+      "comments": 451,
+      "source": "annas-archive.gl"
+    },
+    {
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "score": 531,
+      "comments": 175,
+      "source": "ownyourphone.org"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 195,
+      "comments": 81,
       "source": "blog.google"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 281,
+      "comments": 78,
+      "source": "dbg.re"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "score": 217,
+      "comments": 63,
+      "source": "redis.io"
+    },
+    {
+      "title": "Xorg-Server 26.1.0",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "score": 121,
+      "comments": 34,
+      "source": "lists.x.org"
+    },
+    {
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "score": 95,
+      "comments": 35,
+      "source": "dev.meta.ai"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 335,
+      "comments": 150,
+      "source": "fast.ai"
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 152,
-      "comments": 46,
+      "score": 397,
+      "comments": 182,
       "source": "apple.com"
     },
     {
-      "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+      "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "score": 119,
+      "comments": 73,
+      "source": "math.mit.edu"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "score": 29,
+      "comments": 7,
+      "source": "php.net"
+    },
+    {
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 97,
-      "comments": 32,
+      "score": 405,
+      "comments": 106,
       "source": "github.com"
     },
     {
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "score": 118,
-      "comments": 37,
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "score": 70,
+      "comments": 18,
+      "source": "sebastian.io"
+    },
+    {
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "score": 14,
+      "comments": 1,
+      "source": "quantamagazine.org"
+    },
+    {
+      "title": "Finding Shakespeare in a Haystack",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "score": 22,
+      "comments": 0,
+      "source": "resobscura.substack.com"
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 617,
+      "comments": 293,
+      "source": "blog.google"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 18,
+      "comments": 3,
+      "source": "wisdomtable.ai"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 388,
+      "comments": 300,
+      "source": "allstate.com"
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "score": 1,
+      "comments": 0,
+      "source": "workatastartup.com"
+    },
+    {
+      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "score": 34,
+      "comments": 17,
+      "source": "github.com"
+    },
+    {
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "score": 8,
+      "comments": 0,
       "source": "arxiv.org"
+    },
+    {
+      "title": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "score": 103,
+      "comments": 33,
+      "source": "hackaday.io"
+    },
+    {
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "score": 109,
+      "comments": 28,
+      "source": "a.wholelottanothing.org"
+    },
+    {
+      "title": "PGPony: Real PGP encryption, in your pocket",
+      "url": "https://pgpony.app/",
+      "score": 28,
+      "comments": 6,
+      "source": "pgpony.app"
+    },
+    {
+      "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+      "score": 39,
+      "comments": 15,
+      "source": "sushantdhiman.dev"
+    },
+    {
+      "title": "OpenCode \u2013 Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "score": 21,
+      "comments": 7,
+      "source": "opencode.ai"
     },
     {
       "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
       "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "score": 170,
-      "comments": 67,
+      "score": 270,
+      "comments": 118,
       "source": "blog.ui.com"
     },
     {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "score": 100,
-      "comments": 20,
-      "source": "reuters.com"
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 205,
+      "comments": 78,
+      "source": "arxiv.org"
     },
     {
       "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
       "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 335,
-      "comments": 64,
+      "score": 431,
+      "comments": 85,
       "source": "cloud-lab-lovis.vercel.app"
-    },
-    {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 922,
-      "comments": 284,
-      "source": "youtube.com"
-    },
-    {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 2417,
-      "comments": 1211,
-      "source": "github.com"
-    },
-    {
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "score": 37,
-      "comments": 20,
-      "source": "openai.com"
-    },
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 396,
-      "comments": 244,
-      "source": "krebsonsecurity.com"
-    },
-    {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 1037,
-      "comments": 382,
-      "source": "blog.comma.ai"
-    },
-    {
-      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-      "score": 24,
-      "comments": 4,
-      "source": "blocksandfiles.com"
-    },
-    {
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "score": 159,
-      "comments": 48,
-      "source": "plus.maths.org"
-    },
-    {
-      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "url": "https://www.ycombinator.com/companies/truevault",
-      "score": 1,
-      "comments": 0,
-      "source": "ycombinator.com"
-    },
-    {
-      "title": "Path to Flying FPV Quads",
-      "url": "https://spaq.in/blog/pov-fpv-path",
-      "score": 18,
-      "comments": 12,
-      "source": "spaq.in"
-    },
-    {
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "score": 85,
-      "comments": 24,
-      "source": "troyhunt.com"
-    },
-    {
-      "title": "Wiki-numbers: Every number in English Wikipedia",
-      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
-      "score": 8,
-      "comments": 1,
-      "source": "wiki-numbers.grahn.dev"
-    },
-    {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 549,
-      "comments": 162,
-      "source": "blog.google"
-    },
-    {
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "score": 210,
-      "comments": 74,
-      "source": "github.com"
-    },
-    {
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "score": 257,
-      "comments": 164,
-      "source": "upi.com"
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 393,
-      "comments": 111,
-      "source": "health100.com"
-    },
-    {
-      "title": "New Number Theory Results",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-      "score": 109,
-      "comments": 37,
-      "source": "johncarlosbaez.wordpress.com"
-    },
-    {
-      "title": "Mapping my living room with a toy drone",
-      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-      "score": 58,
-      "comments": 8,
-      "source": "marlinski.org"
-    },
-    {
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
-      "score": 19,
-      "comments": 5,
-      "source": "jeremykun.com"
-    },
-    {
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "score": 313,
-      "comments": 281,
-      "source": "ft.com"
-    },
-    {
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 186,
-      "comments": 111,
-      "source": "aeaweb.org"
-    },
-    {
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 548,
-      "comments": 412,
-      "source": "jaywamsted.substack.com"
-    },
-    {
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "score": 5,
-      "comments": 2,
-      "source": "techspot.com"
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 1082,
-      "comments": 347,
-      "source": "openintelligence.foundation"
     }
   ],
   "security": [
