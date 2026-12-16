@@ -1,217 +1,202 @@
 {
   "tech": [
     {
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "score": 951,
-      "comments": 899,
-      "source": "openai.com"
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 214,
+      "comments": 72,
+      "source": "openintelligence.foundation"
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1822,
-      "comments": 792,
-      "source": "api-docs.deepseek.com"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 126,
+      "comments": 26,
+      "source": "youtube.com"
     },
     {
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 135,
-      "comments": 40,
-      "source": "rfd.shared.oxide.computer"
-    },
-    {
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "score": 95,
-      "comments": 15,
-      "source": "presse.economie.gouv.fr"
-    },
-    {
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "score": 145,
-      "comments": 50,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 1791,
+      "comments": 916,
       "source": "github.com"
     },
     {
-      "title": "Why the Vulnerability Flood Is 40 Years of Willful Technical Debt",
-      "url": "https://ieeexplore.ieee.org/document/11839121",
-      "score": 38,
-      "comments": 13,
-      "source": "ieeexplore.ieee.org"
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 334,
+      "comments": 98,
+      "source": "health100.com"
     },
     {
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 286,
-      "comments": 106,
-      "source": "ethanmarcotte.com"
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "score": 591,
+      "comments": 226,
+      "source": "blog.comma.ai"
     },
     {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 378,
-      "comments": 201,
-      "source": "gemini.google"
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 181,
+      "comments": 62,
+      "source": "blog.google"
     },
     {
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "score": 239,
-      "comments": 101,
-      "source": "nee.lv"
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "score": 35,
+      "comments": 26,
+      "source": "aeaweb.org"
     },
     {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "score": 201,
-      "comments": 20,
-      "source": "lighthousereports.com"
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "score": 16,
+      "comments": 7,
+      "source": "simonsfoundation.org"
     },
     {
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
-      "score": 538,
-      "comments": 326,
-      "source": "status.hashicorp.com"
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 327,
+      "comments": 112,
+      "source": "go.dev"
     },
     {
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "score": 529,
+      "comments": 346,
+      "source": "jonathannen.com"
+    },
+    {
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "score": 66,
+      "comments": 15,
+      "source": "ipd.uw.edu"
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 66,
+      "comments": 117,
+      "source": "thepricer.org"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 166,
+      "comments": 100,
+      "source": "jo3-l.dev"
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
       "score": 144,
-      "comments": 49,
-      "source": "mrlokans.work"
-    },
-    {
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "score": 657,
-      "comments": 78,
-      "source": "arm.jonpalmisc.com"
-    },
-    {
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "score": 18,
-      "comments": 4,
-      "source": "sebastianraschka.com"
-    },
-    {
-      "title": "Ant Colony Simulation",
-      "url": "https://antcolonysimulation.com/",
-      "score": 95,
-      "comments": 23,
-      "source": "antcolonysimulation.com"
-    },
-    {
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "score": 141,
-      "comments": 18,
-      "source": "peachsim.com"
-    },
-    {
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/#2026-12-14",
-      "score": 251,
-      "comments": 105,
-      "source": "status.cloud.microsoft"
-    },
-    {
-      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
-      "url": "https://deepcybo-physai.github.io/360-JEPA/",
-      "score": 21,
-      "comments": 3,
-      "source": "deepcybo-physai.github.io"
-    },
-    {
-      "title": "Show HN: Grad \u2013 open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "score": 147,
-      "comments": 15,
+      "comments": 43,
       "source": "github.com"
     },
     {
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "score": 480,
-      "comments": 203,
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "score": 203,
+      "comments": 37,
       "source": "github.com"
     },
     {
-      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
-      "url": "https://agentjam.com",
-      "score": 59,
-      "comments": 34,
-      "source": "agentjam.com"
+      "title": "Historic England's Vanishing Archive",
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "score": 38,
+      "comments": 8,
+      "source": "sarsen.org"
     },
     {
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-      "score": 94,
-      "comments": 89,
-      "source": "arstechnica.com"
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "score": 73,
+      "comments": 69,
+      "source": "blog.google"
     },
     {
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "score": 104,
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "score": 44,
+      "comments": 10,
+      "source": "news.cornell.edu"
+    },
+    {
+      "title": "I found a bird in Gaussian primes",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "score": 66,
+      "comments": 8,
+      "source": "garyrobinson.net"
+    },
+    {
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "score": 107,
       "comments": 74,
-      "source": "news.med.miami.edu"
+      "source": "docs.fly.io"
     },
     {
-      "title": "How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "score": 79,
-      "comments": 83,
-      "source": "wsj.com"
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "score": 143,
+      "comments": 102,
+      "source": "nytimes.com"
     },
     {
-      "title": "Using Metadata in RTF",
-      "url": "https://eclecticlight.co/2026/12/12/using-metadata-in-rtf/",
-      "score": 11,
+      "title": "Trisecting an Angle with Origami",
+      "url": "https://plus.maths.org/trisecting-angle-origami",
+      "score": 7,
       "comments": 0,
-      "source": "eclecticlight.co"
+      "source": "plus.maths.org"
     },
     {
-      "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "score": 3,
-      "comments": 1,
-      "source": "math.mit.edu"
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "score": 74,
+      "comments": 129,
+      "source": "openculture.com"
     },
     {
-      "title": "GPUI Kit 1.0",
-      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-      "score": 187,
-      "comments": 46,
-      "source": "github.com"
-    },
-    {
-      "title": "An offline computer fed through a webcam data diode",
-      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-      "score": 45,
-      "comments": 15,
-      "source": "dataswamp.org"
-    },
-    {
-      "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-      "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+      "title": "Why devs shouldn't concatenate translated strings",
+      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
       "score": 57,
-      "comments": 5,
-      "source": "medium.com"
+      "comments": 62,
+      "source": "ivylocalization.com"
     },
     {
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "score": 422,
-      "comments": 82,
-      "source": "osaidefense.org"
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "score": 114,
+      "comments": 16,
+      "source": "ianbarber.blog"
+    },
+    {
+      "title": "The Delian-Hyperborean Mythos (2023)",
+      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
+      "score": 10,
+      "comments": 0,
+      "source": "storymaps.arcgis.com"
+    },
+    {
+      "title": "Pwned Rewind",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "score": 66,
+      "comments": 21,
+      "source": "rewind.haveibeenpwned.com"
     }
   ],
   "security": [
+    {
+      "title": "Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+      "date": "2026-12-15 18:21:22",
+      "author": "Kevin Donohue"
+    },
     {
       "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
       "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
@@ -265,12 +250,6 @@
       "url": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
       "date": "2026-12-03 03:45:45",
       "author": "AWS Security Team"
-    },
-    {
-      "title": "Announcing the general availability of AWS Assurance\u202f",
-      "url": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
-      "date": "2026-12-01 18:33:39",
-      "author": "Rudra Mitra"
     }
   ]
 }
