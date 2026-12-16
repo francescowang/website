@@ -1,193 +1,214 @@
 {
   "tech": [
     {
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 214,
-      "comments": 72,
-      "source": "openintelligence.foundation"
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 120,
+      "comments": 52,
+      "source": "blog.google"
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 152,
+      "comments": 46,
+      "source": "apple.com"
+    },
+    {
+      "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 97,
+      "comments": 32,
+      "source": "github.com"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "score": 118,
+      "comments": 37,
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "score": 170,
+      "comments": 67,
+      "source": "blog.ui.com"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 100,
+      "comments": 20,
+      "source": "reuters.com"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "score": 335,
+      "comments": 64,
+      "source": "cloud-lab-lovis.vercel.app"
     },
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 126,
-      "comments": 26,
+      "score": 922,
+      "comments": 284,
       "source": "youtube.com"
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1791,
-      "comments": 916,
+      "score": 2417,
+      "comments": 1211,
       "source": "github.com"
     },
     {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "score": 334,
-      "comments": 98,
-      "source": "health100.com"
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "score": 37,
+      "comments": 20,
+      "source": "openai.com"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 396,
+      "comments": 244,
+      "source": "krebsonsecurity.com"
     },
     {
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
-      "score": 591,
-      "comments": 226,
+      "score": 1037,
+      "comments": 382,
       "source": "blog.comma.ai"
+    },
+    {
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+      "score": 24,
+      "comments": 4,
+      "source": "blocksandfiles.com"
+    },
+    {
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "score": 159,
+      "comments": 48,
+      "source": "plus.maths.org"
+    },
+    {
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "url": "https://www.ycombinator.com/companies/truevault",
+      "score": 1,
+      "comments": 0,
+      "source": "ycombinator.com"
+    },
+    {
+      "title": "Path to Flying FPV Quads",
+      "url": "https://spaq.in/blog/pov-fpv-path",
+      "score": 18,
+      "comments": 12,
+      "source": "spaq.in"
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "score": 85,
+      "comments": 24,
+      "source": "troyhunt.com"
+    },
+    {
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "score": 8,
+      "comments": 1,
+      "source": "wiki-numbers.grahn.dev"
     },
     {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 181,
-      "comments": 62,
+      "score": 549,
+      "comments": 162,
       "source": "blog.google"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "score": 210,
+      "comments": 74,
+      "source": "github.com"
+    },
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "score": 257,
+      "comments": 164,
+      "source": "upi.com"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "score": 393,
+      "comments": 111,
+      "source": "health100.com"
+    },
+    {
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "score": 109,
+      "comments": 37,
+      "source": "johncarlosbaez.wordpress.com"
+    },
+    {
+      "title": "Mapping my living room with a toy drone",
+      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
+      "score": 58,
+      "comments": 8,
+      "source": "marlinski.org"
+    },
+    {
+      "title": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "score": 19,
+      "comments": 5,
+      "source": "jeremykun.com"
+    },
+    {
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "score": 313,
+      "comments": 281,
+      "source": "ft.com"
     },
     {
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "score": 35,
-      "comments": 26,
+      "score": 186,
+      "comments": 111,
       "source": "aeaweb.org"
     },
     {
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "score": 16,
-      "comments": 7,
-      "source": "simonsfoundation.org"
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "score": 548,
+      "comments": 412,
+      "source": "jaywamsted.substack.com"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 327,
-      "comments": 112,
-      "source": "go.dev"
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "score": 5,
+      "comments": 2,
+      "source": "techspot.com"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "score": 529,
-      "comments": 346,
-      "source": "jonathannen.com"
-    },
-    {
-      "title": "Statement on Blacklight Findings",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "score": 66,
-      "comments": 15,
-      "source": "ipd.uw.edu"
-    },
-    {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 66,
-      "comments": 117,
-      "source": "thepricer.org"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 166,
-      "comments": 100,
-      "source": "jo3-l.dev"
-    },
-    {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "score": 144,
-      "comments": 43,
-      "source": "github.com"
-    },
-    {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
-      "score": 203,
-      "comments": 37,
-      "source": "github.com"
-    },
-    {
-      "title": "Historic England's Vanishing Archive",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
-      "score": 38,
-      "comments": 8,
-      "source": "sarsen.org"
-    },
-    {
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "score": 73,
-      "comments": 69,
-      "source": "blog.google"
-    },
-    {
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
-      "score": 44,
-      "comments": 10,
-      "source": "news.cornell.edu"
-    },
-    {
-      "title": "I found a bird in Gaussian primes",
-      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
-      "score": 66,
-      "comments": 8,
-      "source": "garyrobinson.net"
-    },
-    {
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
-      "score": 107,
-      "comments": 74,
-      "source": "docs.fly.io"
-    },
-    {
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-      "score": 143,
-      "comments": 102,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "Trisecting an Angle with Origami",
-      "url": "https://plus.maths.org/trisecting-angle-origami",
-      "score": 7,
-      "comments": 0,
-      "source": "plus.maths.org"
-    },
-    {
-      "title": "Why scientists can't recreate the sound of Stradivarius violins",
-      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "score": 74,
-      "comments": 129,
-      "source": "openculture.com"
-    },
-    {
-      "title": "Why devs shouldn't concatenate translated strings",
-      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
-      "score": 57,
-      "comments": 62,
-      "source": "ivylocalization.com"
-    },
-    {
-      "title": "This Weight Does Not Spark Joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-      "score": 114,
-      "comments": 16,
-      "source": "ianbarber.blog"
-    },
-    {
-      "title": "The Delian-Hyperborean Mythos (2023)",
-      "url": "https://storymaps.arcgis.com/stories/b946e7c8e0a94ba0b676168030527ea5",
-      "score": 10,
-      "comments": 0,
-      "source": "storymaps.arcgis.com"
-    },
-    {
-      "title": "Pwned Rewind",
-      "url": "https://rewind.haveibeenpwned.com/",
-      "score": 66,
-      "comments": 21,
-      "source": "rewind.haveibeenpwned.com"
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 1082,
+      "comments": 347,
+      "source": "openintelligence.foundation"
     }
   ],
   "security": [
