@@ -1,193 +1,200 @@
 {
   "tech": [
     {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "score": 3392,
-      "comments": 820,
-      "source": "annas-archive.gl"
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "score": 576,
+      "comments": 186,
+      "source": "mistral.ai"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "score": 1072,
+      "comments": 289,
+      "source": "openmedia.org"
+    },
+    {
+      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 81,
+      "comments": 14,
+      "source": "nvd.nist.gov"
+    },
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "score": 170,
+      "comments": 110,
+      "source": "seroundtable.com"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "score": 710,
+      "comments": 394,
+      "source": "opencode.ai"
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "score": 230,
+      "comments": 57,
+      "source": "thijs.net"
+    },
+    {
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "score": 1,
+      "comments": 0,
+      "source": "workatastartup.com"
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 377,
+      "comments": 210,
+      "source": "anthropic.com"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 185,
+      "comments": 94,
+      "source": "terra.security"
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "score": 11,
+      "comments": 0,
+      "source": "coryalthoff.com"
+    },
+    {
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "score": 64,
+      "comments": 67,
+      "source": "mpic.de"
+    },
+    {
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "score": 61,
+      "comments": 19,
+      "source": "mojolang.org"
+    },
+    {
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "score": 1236,
+      "comments": 256,
+      "source": "xkcd.com"
+    },
+    {
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "score": 47,
+      "comments": 3,
+      "source": "bxfoundry.com"
+    },
+    {
+      "title": "Sergey Brin's remaking of Google",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+      "score": 86,
+      "comments": 41,
+      "source": "ft.com"
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "score": 126,
+      "comments": 56,
+      "source": "go.dev"
+    },
+    {
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "score": 133,
+      "comments": 44,
+      "source": "healeycodes.com"
+    },
+    {
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "score": 141,
+      "comments": 123,
+      "source": "bbc.co.uk"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "score": 204,
+      "comments": 76,
+      "source": "github.com"
+    },
+    {
+      "title": "USB Lidar",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "score": 154,
+      "comments": 46,
+      "source": "github.com"
+    },
+    {
+      "title": "Bumbition \u2013 An alternative route to success in life",
+      "url": "https://www.noahpinion.blog/p/bumbition",
+      "score": 90,
+      "comments": 56,
+      "source": "noahpinion.blog"
+    },
+    {
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs/",
+      "score": 21,
+      "comments": 5,
+      "source": "openii.gs"
+    },
+    {
+      "title": "Pixel art for an incompetent artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "score": 176,
+      "comments": 105,
+      "source": "jonashietala.se"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "score": 48,
+      "comments": 12,
+      "source": "hexagonmath.org"
+    },
+    {
+      "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "score": 327,
+      "comments": 241,
+      "source": "standingpad.org"
+    },
+    {
+      "title": "WebKit Features for Safari 27.3",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "score": 75,
+      "comments": 51,
+      "source": "webkit.org"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 20,
+      "comments": 2,
+      "source": "blog.magnolia-ca.eu"
     },
     {
       "title": "Own Your Phone",
       "url": "https://www.ownyourphone.org/",
-      "score": 1359,
-      "comments": 366,
+      "score": 1701,
+      "comments": 488,
       "source": "ownyourphone.org"
-    },
-    {
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "score": 151,
-      "comments": 32,
-      "source": "community.wolfram.com"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "score": 473,
-      "comments": 179,
-      "source": "seclists.org"
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "score": 515,
-      "comments": 98,
-      "source": "windscribe.com"
-    },
-    {
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "score": 101,
-      "comments": 15,
-      "source": "fontsinuse.com"
-    },
-    {
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "score": 137,
-      "comments": 40,
-      "source": "freebsd.org"
-    },
-    {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 217,
-      "comments": 55,
-      "source": "pgbouncer.org"
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 494,
-      "comments": 136,
-      "source": "dbg.re"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "score": 340,
-      "comments": 88,
-      "source": "wisdomtable.ai"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "score": 305,
-      "comments": 187,
-      "source": "php.net"
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 381,
-      "comments": 95,
-      "source": "redis.io"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 532,
-      "comments": 220,
-      "source": "fast.ai"
-    },
-    {
-      "title": "Bach and the Musical M\u00f6bius Strip",
-      "url": "https://plus.maths.org/topology-music-m-bius-strip",
-      "score": 32,
-      "comments": 8,
-      "source": "plus.maths.org"
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 490,
-      "comments": 234,
-      "source": "apple.com"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 328,
-      "comments": 121,
-      "source": "blog.google"
-    },
-    {
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 535,
-      "comments": 139,
-      "source": "github.com"
-    },
-    {
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "score": 98,
-      "comments": 37,
-      "source": "theconversation.com"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "score": 199,
-      "comments": 83,
-      "source": "dev.meta.ai"
-    },
-    {
-      "title": "A place to find type samples from non-Latin scripts",
-      "url": "https://www.w3.org/International/type-samples/",
-      "score": 6,
-      "comments": 0,
-      "source": "w3.org"
-    },
-    {
-      "title": "Our buildings have grown uglier",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-      "score": 82,
-      "comments": 87,
-      "source": "worksinprogress.news"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 510,
-      "comments": 381,
-      "source": "allstate.com"
-    },
-    {
-      "title": "What's using all my System Data on iOS?",
-      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-      "score": 238,
-      "comments": 74,
-      "source": "sebastian.io"
-    },
-    {
-      "title": "An Olive Harvest in England",
-      "url": "https://www.ft.com/content/534dc788-c4c5-4c9e-955c-afc022a756f9",
-      "score": 12,
-      "comments": 7,
-      "source": "ft.com"
-    },
-    {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 714,
-      "comments": 328,
-      "source": "blog.google"
-    },
-    {
-      "title": "Map a drifting tape tempo onto the REAPER grid",
-      "url": "https://frogwizard.bearblog.dev/reaper-tape-tempo-map/",
-      "score": 6,
-      "comments": 3,
-      "source": "frogwizard.bearblog.dev"
-    },
-    {
-      "title": "The case of the bug that caused network cards to catch fire",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
-      "score": 15,
-      "comments": 2,
-      "source": "devblogs.microsoft.com"
     }
   ],
   "security": [
