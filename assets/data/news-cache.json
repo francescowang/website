@@ -3,44 +3,128 @@
     {
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 576,
-      "comments": 186,
+      "score": 1076,
+      "comments": 297,
       "source": "mistral.ai"
     },
     {
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1072,
-      "comments": 289,
+      "score": 1333,
+      "comments": 369,
       "source": "openmedia.org"
     },
     {
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "score": 81,
-      "comments": 14,
-      "source": "nvd.nist.gov"
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "score": 102,
+      "comments": 42,
+      "source": "support.google.com"
     },
     {
-      "title": "Google Search now forcing login after 30 results",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "score": 170,
-      "comments": 110,
-      "source": "seroundtable.com"
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 304,
+      "comments": 83,
+      "source": "nvd.nist.gov"
     },
     {
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 710,
-      "comments": 394,
+      "score": 846,
+      "comments": 491,
       "source": "opencode.ai"
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "score": 77,
+      "comments": 60,
+      "source": "defensesindepth.bio"
+    },
+    {
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "score": 2121,
+      "comments": 432,
+      "source": "xkcd.com"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "score": 375,
+      "comments": 184,
+      "source": "terra.security"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 198,
+      "comments": 26,
+      "source": "blog.magnolia-ca.eu"
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "score": 523,
+      "comments": 309,
+      "source": "anthropic.com"
     },
     {
       "title": "Unshredding the Epstein Files",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "score": 230,
-      "comments": 57,
+      "score": 491,
+      "comments": 178,
       "source": "thijs.net"
+    },
+    {
+      "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "score": 61,
+      "comments": 9,
+      "source": "pi.website"
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "score": 300,
+      "comments": 315,
+      "source": "bbc.co.uk"
+    },
+    {
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "score": 404,
+      "comments": 232,
+      "source": "seroundtable.com"
+    },
+    {
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "score": 137,
+      "comments": 18,
+      "source": "bxfoundry.com"
+    },
+    {
+      "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "score": 58,
+      "comments": 16,
+      "source": "github.com"
+    },
+    {
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "score": 198,
+      "comments": 54,
+      "source": "healeycodes.com"
+    },
+    {
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "score": 113,
+      "comments": 94,
+      "source": "mpic.de"
     },
     {
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -50,154 +134,95 @@
       "source": "workatastartup.com"
     },
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "score": 377,
-      "comments": 210,
-      "source": "anthropic.com"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 185,
-      "comments": 94,
-      "source": "terra.security"
-    },
-    {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "score": 11,
-      "comments": 0,
-      "source": "coryalthoff.com"
-    },
-    {
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "score": 64,
-      "comments": 67,
-      "source": "mpic.de"
-    },
-    {
-      "title": "Mojo v1.3.0",
-      "url": "https://mojolang.org/releases/v1.3.0/",
-      "score": 61,
-      "comments": 19,
-      "source": "mojolang.org"
-    },
-    {
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338/",
-      "score": 1236,
-      "comments": 256,
-      "source": "xkcd.com"
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "url": "https://www.bxfoundry.com/bx3d/",
-      "score": 47,
-      "comments": 3,
-      "source": "bxfoundry.com"
-    },
-    {
-      "title": "Sergey Brin's remaking of Google",
-      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-      "score": 86,
-      "comments": 41,
-      "source": "ft.com"
-    },
-    {
-      "title": "Go 1.28 Release Candidate is released",
-      "url": "https://go.dev/doc/go1.28",
-      "score": 126,
-      "comments": 56,
-      "source": "go.dev"
-    },
-    {
-      "title": "Evolving a Coding Font for Astigmatism",
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "score": 133,
-      "comments": 44,
-      "source": "healeycodes.com"
-    },
-    {
-      "title": "UK House of Lords to be replaced with elected Senate",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "score": 141,
-      "comments": 123,
-      "source": "bbc.co.uk"
-    },
-    {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "score": 204,
-      "comments": 76,
-      "source": "github.com"
-    },
-    {
-      "title": "USB Lidar",
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "score": 154,
-      "comments": 46,
-      "source": "github.com"
-    },
-    {
-      "title": "Bumbition \u2013 An alternative route to success in life",
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "score": 90,
-      "comments": 56,
-      "source": "noahpinion.blog"
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "score": 21,
-      "comments": 5,
-      "source": "openii.gs"
-    },
-    {
-      "title": "Pixel art for an incompetent artist",
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "score": 176,
-      "comments": 105,
-      "source": "jonashietala.se"
-    },
-    {
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "url": "https://hexagonmath.org/2612.03048v1",
-      "score": 48,
-      "comments": 12,
-      "source": "hexagonmath.org"
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "score": 1765,
+      "comments": 509,
+      "source": "ownyourphone.org"
     },
     {
       "title": "Reflections on xkcd's \u201cInternet Friends\u201d",
       "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "score": 327,
-      "comments": 241,
+      "score": 463,
+      "comments": 326,
       "source": "standingpad.org"
     },
     {
-      "title": "WebKit Features for Safari 27.3",
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "score": 75,
-      "comments": 51,
-      "source": "webkit.org"
+      "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "score": 39,
+      "comments": 15,
+      "source": "whiteboard.build"
     },
     {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "score": 20,
-      "comments": 2,
-      "source": "blog.magnolia-ca.eu"
+      "title": "Mojo v1.3.0",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "score": 114,
+      "comments": 38,
+      "source": "mojolang.org"
     },
     {
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "score": 1701,
-      "comments": 488,
-      "source": "ownyourphone.org"
+      "title": "Pixel art for an incompetent artist",
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "score": 237,
+      "comments": 125,
+      "source": "jonashietala.se"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "score": 229,
+      "comments": 93,
+      "source": "github.com"
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "score": 177,
+      "comments": 71,
+      "source": "go.dev"
+    },
+    {
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "score": 110,
+      "comments": 30,
+      "source": "hexagonmath.org"
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "score": 4,
+      "comments": 0,
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "score": 48,
+      "comments": 6,
+      "source": "lukstei.com"
     }
   ],
   "security": [
+    {
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-17 20:05:31",
+      "author": "Aditya Pandita"
+    },
+    {
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "date": "2026-12-17 19:29:22",
+      "author": "Kedar Karnik"
+    },
+    {
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "date": "2026-12-17 17:00:02",
+      "author": "Amy Herzog"
+    },
     {
       "title": "What to do when you suspect a security event in your AWS account",
       "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
@@ -239,24 +264,6 @@
       "url": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
       "date": "2026-12-08 17:14:13",
       "author": "Shalini Mishra"
-    },
-    {
-      "title": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
-      "url": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
-      "date": "2026-12-07 20:04:04",
-      "author": "Vipul Gupta"
-    },
-    {
-      "title": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
-      "url": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
-      "date": "2026-12-07 17:08:17",
-      "author": "Ranjit Kalidasan"
-    },
-    {
-      "title": "Introducing AWS Credential Daemon",
-      "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
-      "date": "2026-12-04 21:57:05",
-      "author": "Abhi Yadav"
     }
   ]
 }
