@@ -1,200 +1,193 @@
 {
   "tech": [
     {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 198,
+      "comments": 41,
+      "source": "colinhacks.com"
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "score": 32,
+      "comments": 11,
+      "source": "dcaulfield.com"
+    },
+    {
+      "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "score": 43,
+      "comments": 14,
+      "source": "github.com"
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "score": 440,
+      "comments": 199,
+      "source": "compute.cheap"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "score": 278,
+      "comments": 225,
+      "source": "alphaxiv.org"
+    },
+    {
       "title": "Don't pay Claude API rates",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 514,
-      "comments": 240,
+      "score": 806,
+      "comments": 371,
       "source": "lukasschwab.me"
     },
     {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "score": 116,
-      "comments": 21,
-      "source": "daniellitt.com"
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "score": 356,
+      "comments": 180,
+      "source": "theguardian.com"
     },
     {
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 253,
-      "comments": 38,
+      "score": 391,
+      "comments": 44,
       "source": "quin.fyi"
     },
     {
       "title": "City Wikis could make the internet kinda fun again",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 205,
-      "comments": 60,
+      "score": 294,
+      "comments": 104,
       "source": "weirdgloop.org"
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 223,
-      "comments": 118,
-      "source": "theguardian.com"
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "score": 70,
+      "comments": 13,
+      "source": "chipsandcheese.com"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 91,
-      "comments": 46,
-      "source": "alphaxiv.org"
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "score": 103,
+      "comments": 30,
+      "source": "github.com"
     },
     {
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "score": 178,
-      "comments": 100,
-      "source": "idlewords.com"
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "score": 2505,
+      "comments": 849,
+      "source": "twitter.com"
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 14,
-      "comments": 7,
-      "source": "compute.cheap"
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "score": 383,
+      "comments": 349,
+      "source": "theregister.com"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 8,
+      "comments": 3,
+      "source": "mightycamera.com"
     },
     {
       "title": "FLAME: Modified LAME MP3 encoder",
       "url": "https://github.com/marcoarment/flame",
-      "score": 143,
-      "comments": 54,
+      "score": 199,
+      "comments": 83,
+      "source": "github.com"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "score": 287,
+      "comments": 181,
+      "source": "idlewords.com"
+    },
+    {
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "score": 27,
+      "comments": 3,
+      "source": "philipychen.com"
+    },
+    {
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "score": 44,
+      "comments": 2,
+      "source": "youtube.com"
+    },
+    {
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "score": 41,
+      "comments": 22,
+      "source": "en.wikipedia.org"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "score": 319,
+      "comments": 58,
+      "source": "daniellitt.com"
+    },
+    {
+      "title": "Brilliant computer chip Din\u00e9 weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "score": 168,
+      "comments": 19,
+      "source": "righto.com"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 1944,
+      "comments": 450,
       "source": "github.com"
     },
     {
       "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
       "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "score": 81,
-      "comments": 6,
+      "score": 109,
+      "comments": 8,
       "source": "en.ara.cat"
     },
     {
-      "title": "The idea was so cool I just had to try it",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "score": 14,
+      "title": "The Icing Problem",
+      "url": "https://icinganalysis.github.io/the-icing-problem.html",
+      "score": 17,
       "comments": 0,
-      "source": "unsung.aresluna.org"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2120,
-      "comments": 744,
-      "source": "twitter.com"
+      "source": "icinganalysis.github.io"
     },
     {
       "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
       "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "score": 24,
-      "comments": 8,
+      "score": 55,
+      "comments": 25,
       "source": "discovermagazine.com"
     },
     {
-      "title": "Brilliant computer chip Din\u00e9 weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 144,
-      "comments": 19,
-      "source": "righto.com"
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "score": 25,
+      "comments": 3,
+      "source": "androidauthority.com"
     },
     {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "score": 295,
-      "comments": 270,
-      "source": "theregister.com"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 1738,
-      "comments": 415,
-      "source": "github.com"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "score": 54,
-      "comments": 20,
-      "source": "resident.ngo"
-    },
-    {
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "score": 75,
-      "comments": 22,
-      "source": "github.com"
-    },
-    {
-      "title": "The Core Math Behind Transformers Was Invented in Soviet Georgia",
-      "url": "https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01",
-      "score": 70,
-      "comments": 13,
-      "source": "valeman.medium.com"
-    },
-    {
-      "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
-      "score": 22,
-      "comments": 4,
-      "source": "orazioscicolone.it"
-    },
-    {
-      "title": "SSHush \u2013 a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "score": 41,
-      "comments": 11,
-      "source": "sshu.sh"
-    },
-    {
-      "title": "Digital Watercolors Postcards",
-      "url": "https://postcards.olup.me/windward-point",
-      "score": 81,
-      "comments": 9,
-      "source": "postcards.olup.me"
-    },
-    {
-      "title": "ADHD Simulator",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "score": 184,
-      "comments": 116,
-      "source": "straitstimes.com"
-    },
-    {
-      "title": "Precision Clock XL",
-      "url": "https://mitxela.com/projects/precision_clock_xl",
-      "score": 67,
-      "comments": 5,
-      "source": "mitxela.com"
-    },
-    {
-      "title": "The law of leaky abstractions (2002)",
-      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
-      "score": 88,
-      "comments": 22,
-      "source": "joelonsoftware.com"
-    },
-    {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "url": "https://mrbruh.com/zoom/#exploitation",
-      "score": 21,
-      "comments": 2,
-      "source": "mrbruh.com"
-    },
-    {
-      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-      "score": 27,
-      "comments": 1,
-      "source": "pointersgonewild.com"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "score": 73,
-      "comments": 8,
-      "source": "manifold.security"
+      "title": "The idea was so cool I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "score": 108,
+      "comments": 18,
+      "source": "unsung.aresluna.org"
     }
   ],
   "security": [
