@@ -1,186 +1,179 @@
 {
   "tech": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 877,
-      "comments": 386,
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 166,
+      "comments": 35,
       "source": "github.com"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 205,
+      "comments": 18,
+      "source": "sebastianraschka.com"
+    },
+    {
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 53,
+      "comments": 11,
+      "source": "paul.koeck.dev"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "score": 82,
+      "comments": 8,
+      "source": "blog.yossarian.net"
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "score": 27,
+      "comments": 2,
+      "source": "core77.com"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "score": 53,
+      "comments": 7,
+      "source": "luxir.org"
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "score": 33,
+      "comments": 11,
+      "source": "loderunner2099.techpique.com"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 385,
-      "comments": 98,
+      "score": 488,
+      "comments": 120,
       "source": "colinhacks.com"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1268,
+      "comments": 537,
+      "source": "github.com"
     },
     {
       "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 91,
-      "comments": 12,
+      "score": 157,
+      "comments": 48,
       "source": "windigoproductions.itch.io"
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "score": 57,
-      "comments": 6,
-      "source": "youtube.com"
+      "title": "The next version of Bluetooth will stream video",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+      "score": 63,
+      "comments": 45,
+      "source": "makeuseof.com"
     },
     {
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 177,
-      "comments": 72,
+      "score": 262,
+      "comments": 97,
       "source": "dcaulfield.com"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 120,
-      "comments": 27,
-      "source": "mightycamera.com"
-    },
-    {
-      "title": "40C3 \u2013 Schedule Calendar",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 122,
-      "comments": 10,
-      "source": "fahrplan.events.ccc.de"
     },
     {
       "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 10,
-      "comments": 1,
+      "score": 67,
+      "comments": 29,
       "source": "uab.edu"
     },
     {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "score": 22,
-      "comments": 4,
-      "source": "science.org"
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "score": 104,
+      "comments": 12,
+      "source": "youtube.com"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 174,
+      "comments": 54,
+      "source": "mightycamera.com"
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "url": "https://valk-lang.dev/blog/valk-0-11",
+      "score": 18,
+      "comments": 7,
+      "source": "valk-lang.dev"
+    },
+    {
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "score": 175,
+      "comments": 29,
+      "source": "fahrplan.events.ccc.de"
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "score": 129,
+      "comments": 53,
+      "source": "kumc.edu"
     },
     {
       "title": "Great Stalacpipe Organ",
       "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "score": 65,
-      "comments": 16,
+      "score": 89,
+      "comments": 21,
       "source": "en.wikipedia.org"
     },
     {
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "score": 380,
-      "comments": 207,
+      "score": 553,
+      "comments": 292,
       "source": "lemmy.ml"
+    },
+    {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "score": 48,
+      "comments": 22,
+      "source": "science.org"
     },
     {
       "title": "What if the genie helped us experience beauty in code?",
       "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "score": 8,
-      "comments": 0,
+      "score": 41,
+      "comments": 10,
       "source": "newsletter.kentbeck.com"
     },
     {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "score": 45,
-      "comments": 3,
-      "source": "github.com"
-    },
-    {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-      "score": 20,
-      "comments": 6,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "score": 233,
-      "comments": 133,
-      "source": "apnews.com"
-    },
-    {
-      "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-      "url": "https://github.com/jordanful/supergif",
-      "score": 129,
-      "comments": 33,
-      "source": "github.com"
+      "title": "Battle of Kadesh",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+      "score": 61,
+      "comments": 84,
+      "source": "en.wikipedia.org"
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 338,
-      "comments": 259,
+      "score": 368,
+      "comments": 274,
       "source": "alphaxiv.org"
     },
     {
-      "title": "Announcing: Login with Bridgy",
-      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
-      "score": 17,
-      "comments": 3,
-      "source": "blog.anew.social"
-    },
-    {
-      "title": "What RLHF and human in the loop mean",
-      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-      "score": 25,
-      "comments": 3,
-      "source": "skillfrog.io"
-    },
-    {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 406,
-      "comments": 216,
-      "source": "theguardian.com"
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 465,
-      "comments": 59,
-      "source": "quin.fyi"
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 344,
-      "comments": 112,
-      "source": "weirdgloop.org"
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 917,
-      "comments": 410,
-      "source": "lukasschwab.me"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2743,
-      "comments": 893,
-      "source": "twitter.com"
-    },
-    {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "score": 44,
-      "comments": 15,
-      "source": "publicseminar.org"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "score": 438,
-      "comments": 395,
-      "source": "theregister.com"
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "score": 117,
+      "comments": 11,
+      "source": "github.com"
     }
   ],
   "security": [
