@@ -1,193 +1,186 @@
 {
   "tech": [
     {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 877,
+      "comments": 386,
+      "source": "github.com"
+    },
+    {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 198,
-      "comments": 41,
+      "score": 385,
+      "comments": 98,
       "source": "colinhacks.com"
+    },
+    {
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "score": 91,
+      "comments": 12,
+      "source": "windigoproductions.itch.io"
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "score": 57,
+      "comments": 6,
+      "source": "youtube.com"
     },
     {
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 32,
-      "comments": 11,
+      "score": 177,
+      "comments": 72,
       "source": "dcaulfield.com"
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "score": 120,
+      "comments": 27,
+      "source": "mightycamera.com"
+    },
+    {
+      "title": "40C3 \u2013 Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "score": 122,
+      "comments": 10,
+      "source": "fahrplan.events.ccc.de"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "score": 10,
+      "comments": 1,
+      "source": "uab.edu"
+    },
+    {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "score": 22,
+      "comments": 4,
+      "source": "science.org"
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "score": 65,
+      "comments": 16,
+      "source": "en.wikipedia.org"
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "score": 380,
+      "comments": 207,
+      "source": "lemmy.ml"
+    },
+    {
+      "title": "What if the genie helped us experience beauty in code?",
+      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+      "score": 8,
+      "comments": 0,
+      "source": "newsletter.kentbeck.com"
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "score": 45,
+      "comments": 3,
+      "source": "github.com"
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "score": 20,
+      "comments": 6,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "score": 233,
+      "comments": 133,
+      "source": "apnews.com"
     },
     {
       "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
       "url": "https://github.com/jordanful/supergif",
-      "score": 43,
-      "comments": 14,
+      "score": 129,
+      "comments": 33,
       "source": "github.com"
-    },
-    {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "score": 440,
-      "comments": 199,
-      "source": "compute.cheap"
     },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 278,
-      "comments": 225,
+      "score": 338,
+      "comments": 259,
       "source": "alphaxiv.org"
     },
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 806,
-      "comments": 371,
-      "source": "lukasschwab.me"
+      "title": "Announcing: Login with Bridgy",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "score": 17,
+      "comments": 3,
+      "source": "blog.anew.social"
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "score": 25,
+      "comments": 3,
+      "source": "skillfrog.io"
     },
     {
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-      "score": 356,
-      "comments": 180,
+      "score": 406,
+      "comments": 216,
       "source": "theguardian.com"
     },
     {
       "title": "What code looks like when you're blind",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 391,
-      "comments": 44,
+      "score": 465,
+      "comments": 59,
       "source": "quin.fyi"
     },
     {
       "title": "City Wikis could make the internet kinda fun again",
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 294,
-      "comments": 104,
+      "score": 344,
+      "comments": 112,
       "source": "weirdgloop.org"
     },
     {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "score": 70,
-      "comments": 13,
-      "source": "chipsandcheese.com"
-    },
-    {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "score": 103,
-      "comments": 30,
-      "source": "github.com"
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 917,
+      "comments": 410,
+      "source": "lukasschwab.me"
     },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2505,
-      "comments": 849,
+      "score": 2743,
+      "comments": 893,
       "source": "twitter.com"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "score": 44,
+      "comments": 15,
+      "source": "publicseminar.org"
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "score": 383,
-      "comments": 349,
+      "score": 438,
+      "comments": 395,
       "source": "theregister.com"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 8,
-      "comments": 3,
-      "source": "mightycamera.com"
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "score": 199,
-      "comments": 83,
-      "source": "github.com"
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "score": 287,
-      "comments": 181,
-      "source": "idlewords.com"
-    },
-    {
-      "title": "Replicas halved p99 for my vector search; shards didn't",
-      "url": "https://philipychen.com/writing/replicate-vs-shard/",
-      "score": 27,
-      "comments": 3,
-      "source": "philipychen.com"
-    },
-    {
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "score": 44,
-      "comments": 2,
-      "source": "youtube.com"
-    },
-    {
-      "title": "5k chariots: the largest chariot battle ever fought",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "score": 41,
-      "comments": 22,
-      "source": "en.wikipedia.org"
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "score": 319,
-      "comments": 58,
-      "source": "daniellitt.com"
-    },
-    {
-      "title": "Brilliant computer chip Din\u00e9 weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 168,
-      "comments": 19,
-      "source": "righto.com"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 1944,
-      "comments": 450,
-      "source": "github.com"
-    },
-    {
-      "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "score": 109,
-      "comments": 8,
-      "source": "en.ara.cat"
-    },
-    {
-      "title": "The Icing Problem",
-      "url": "https://icinganalysis.github.io/the-icing-problem.html",
-      "score": 17,
-      "comments": 0,
-      "source": "icinganalysis.github.io"
-    },
-    {
-      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-      "score": 55,
-      "comments": 25,
-      "source": "discovermagazine.com"
-    },
-    {
-      "title": "Google confirms sign-in requirement for extensive search results",
-      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-      "score": 25,
-      "comments": 3,
-      "source": "androidauthority.com"
-    },
-    {
-      "title": "The idea was so cool I just had to try it",
-      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "score": 108,
-      "comments": 18,
-      "source": "unsung.aresluna.org"
     }
   ],
   "security": [
