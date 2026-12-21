@@ -1,179 +1,193 @@
 {
   "tech": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "score": 166,
-      "comments": 35,
-      "source": "github.com"
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 465,
+      "comments": 231,
+      "source": "verne.sh"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 240,
+      "comments": 65,
+      "source": "danclark.org"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "score": 62,
+      "comments": 23,
+      "source": "ey.com"
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 554,
+      "comments": 170,
+      "source": "paul.koeck.dev"
+    },
+    {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "score": 89,
+      "comments": 31,
+      "source": "tokyobrief.com"
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "score": 14,
+      "comments": 5,
+      "source": "tbsnews.net"
     },
     {
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 205,
-      "comments": 18,
+      "score": 375,
+      "comments": 49,
       "source": "sebastianraschka.com"
     },
     {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 53,
-      "comments": 11,
-      "source": "paul.koeck.dev"
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "score": 167,
+      "comments": 32,
+      "source": "cnbc.com"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 82,
-      "comments": 8,
-      "source": "blog.yossarian.net"
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "score": 253,
+      "comments": 144,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "score": 57,
+      "comments": 2,
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "score": 48,
+      "comments": 10,
+      "source": "twitter.com"
+    },
+    {
+      "title": "The rise and fall of hallucinated citations",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "score": 7,
+      "comments": 0,
+      "source": "paperpile.com"
+    },
+    {
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "score": 17,
+      "comments": 1,
+      "source": "xlwings.org"
     },
     {
       "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 27,
-      "comments": 2,
+      "score": 157,
+      "comments": 60,
       "source": "core77.com"
     },
     {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "url": "https://luxir.org/",
-      "score": 53,
-      "comments": 7,
-      "source": "luxir.org"
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "score": 172,
+      "comments": 19,
+      "source": "blog.yossarian.net"
     },
     {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "url": "https://loderunner2099.techpique.com",
-      "score": 33,
-      "comments": 11,
-      "source": "loderunner2099.techpique.com"
+      "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "score": 146,
+      "comments": 81,
+      "source": "petervijeh.com"
     },
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 488,
-      "comments": 120,
-      "source": "colinhacks.com"
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "score": 79,
+      "comments": 36,
+      "source": "reuters.com"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 1268,
-      "comments": 537,
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "score": 61,
+      "comments": 4,
       "source": "github.com"
-    },
-    {
-      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 157,
-      "comments": 48,
-      "source": "windigoproductions.itch.io"
-    },
-    {
-      "title": "The next version of Bluetooth will stream video",
-      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "score": 63,
-      "comments": 45,
-      "source": "makeuseof.com"
     },
     {
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 262,
-      "comments": 97,
+      "score": 315,
+      "comments": 117,
       "source": "dcaulfield.com"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 67,
-      "comments": 29,
-      "source": "uab.edu"
+      "title": "Pattern Matching for C++29",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "score": 20,
+      "comments": 11,
+      "source": "mpark.github.io"
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "score": 104,
-      "comments": 12,
-      "source": "youtube.com"
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "score": 43,
+      "comments": 17,
+      "source": "petapixel.com"
     },
     {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 174,
-      "comments": 54,
-      "source": "mightycamera.com"
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "score": 83,
+      "comments": 30,
+      "source": "loderunner2099.techpique.com"
     },
     {
-      "title": "Valk Lang 0.11 Release",
-      "url": "https://valk-lang.dev/blog/valk-0-11",
-      "score": 18,
-      "comments": 7,
-      "source": "valk-lang.dev"
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1444,
+      "comments": 611,
+      "source": "github.com"
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 269,
+      "comments": 56,
+      "source": "github.com"
     },
     {
       "title": "40C3 \u2013 Schedule Calendar",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 175,
-      "comments": 29,
+      "score": 231,
+      "comments": 42,
       "source": "fahrplan.events.ccc.de"
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "score": 129,
-      "comments": 53,
-      "source": "kumc.edu"
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "score": 123,
+      "comments": 19,
+      "source": "luxir.org"
     },
     {
-      "title": "Great Stalacpipe Organ",
-      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "score": 89,
-      "comments": 21,
-      "source": "en.wikipedia.org"
-    },
-    {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "score": 553,
-      "comments": 292,
-      "source": "lemmy.ml"
-    },
-    {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "score": 48,
-      "comments": 22,
-      "source": "science.org"
-    },
-    {
-      "title": "What if the genie helped us experience beauty in code?",
-      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "score": 41,
-      "comments": 10,
-      "source": "newsletter.kentbeck.com"
-    },
-    {
-      "title": "Battle of Kadesh",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "score": 61,
-      "comments": 84,
-      "source": "en.wikipedia.org"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 368,
-      "comments": 274,
-      "source": "alphaxiv.org"
-    },
-    {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "score": 117,
-      "comments": 11,
-      "source": "github.com"
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "score": 196,
+      "comments": 65,
+      "source": "windigoproductions.itch.io"
     }
   ],
   "security": [
