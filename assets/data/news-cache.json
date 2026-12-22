@@ -1,217 +1,194 @@
 {
   "tech": [
     {
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "score": 964,
+      "comments": 255,
+      "source": "comentr.com"
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 2372,
+      "comments": 669,
+      "source": "claude.ai"
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "score": 55,
+      "comments": 25,
+      "source": "developer.bosch-homecomfortgroup.com"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "score": 844,
+      "comments": 419,
+      "source": "mutable.cc"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "score": 721,
+      "comments": 140,
+      "source": "kimi.ai"
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "score": 25,
+      "comments": 3,
+      "source": "vals.ai"
+    },
+    {
       "title": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "score": 880,
-      "comments": 1024,
+      "score": 1220,
+      "comments": 1308,
       "source": "anthropic.com"
     },
     {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "score": 464,
-      "comments": 119,
-      "source": "jonat.li"
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "score": 555,
+      "comments": 84,
+      "source": "simonwillison.net"
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "score": 84,
-      "comments": 12,
-      "source": "claude.ai"
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "score": 69,
+      "comments": 16,
+      "source": "virtu.is"
     },
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
-      "score": 281,
-      "comments": 36,
+      "score": 831,
+      "comments": 254,
       "source": "commontraces.org"
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "url": "https://www.cgd.pt/",
-      "score": 163,
-      "comments": 77,
-      "source": "cgd.pt"
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "score": 135,
+      "comments": 34,
+      "source": "colorado.edu"
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "score": 244,
+      "comments": 39,
+      "source": "sparcero.com"
+    },
+    {
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "score": 23,
+      "comments": 25,
+      "source": "rex.mindmeld360.com"
     },
     {
       "title": "Pi Roam",
       "url": "https://pi.dev/roam",
-      "score": 642,
-      "comments": 190,
+      "score": 865,
+      "comments": 242,
       "source": "pi.dev"
+    },
+    {
+      "title": "The Sword Polisher Who Chooses Not to Finish",
+      "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
+      "score": 9,
+      "comments": 0,
+      "source": "masters.bespoke-discovery.com"
+    },
+    {
+      "title": "I'm in Love with the Logo",
+      "url": "https://hitogata.neocities.org/Logo",
+      "score": 54,
+      "comments": 15,
+      "source": "hitogata.neocities.org"
+    },
+    {
+      "title": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "score": 37,
+      "comments": 17,
+      "source": "xlii.space"
+    },
+    {
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+      "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+      "score": 11,
+      "comments": 0,
+      "source": "oldvcr.blogspot.com"
     },
     {
       "title": "Google Antigravity on Android and iOS",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "score": 331,
-      "comments": 115,
+      "score": 509,
+      "comments": 166,
       "source": "antigravity.google"
     },
     {
-      "title": "An Update from the GameMaker Team",
-      "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "score": 18,
+      "title": "Zotero 11",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "score": 52,
       "comments": 3,
-      "source": "gamemaker.io"
+      "source": "zotero.org"
     },
     {
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "url": "https://support.apple.com/en-us/150285",
-      "score": 64,
-      "comments": 43,
-      "source": "support.apple.com"
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "score": 202,
+      "comments": 42,
+      "source": "mesmer.tools"
     },
     {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "score": 93,
-      "comments": 58,
-      "source": "frontiermodelforum.org"
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "score": 37,
+      "comments": 30,
+      "source": "beautifulpublicdata.com"
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "score": 257,
-      "comments": 84,
-      "source": "research.jfrog.com"
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "score": 238,
+      "comments": 54,
+      "source": "github.com"
     },
     {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "score": 14,
-      "comments": 5,
-      "source": "iacr.org"
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "score": 102,
+      "comments": 11,
+      "source": "github.com"
     },
     {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "score": 508,
-      "comments": 377,
-      "source": "openai.com"
-    },
-    {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "score": 43,
-      "comments": 5,
-      "source": "pluto.security"
-    },
-    {
-      "title": "Lost John le Carr\u00e9 novella featuring George Smiley discovered in Oxford",
-      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "score": 91,
-      "comments": 35,
-      "source": "theguardian.com"
-    },
-    {
-      "title": "Starship Flight 16",
-      "url": "https://www.spacex.com/launches/starship-flight-16",
-      "score": 190,
-      "comments": 71,
-      "source": "spacex.com"
-    },
-    {
-      "title": "Old Intel Datasheets Are a Mess",
-      "url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/",
-      "score": 24,
-      "comments": 0,
-      "source": "os2museum.com"
-    },
-    {
-      "title": "A cheating scandal at the world stone skimming championship",
-      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
-      "score": 15,
-      "comments": 2,
-      "source": "espn.com"
-    },
-    {
-      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "score": 317,
-      "comments": 148,
-      "source": "openai.com"
-    },
-    {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "score": 17,
-      "comments": 1,
-      "source": "liorpachter.wordpress.com"
-    },
-    {
-      "title": "How the carrier snail carefully dresses itself",
-      "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
-      "score": 7,
-      "comments": 0,
-      "source": "news.umich.edu"
-    },
-    {
-      "title": "GNM \u2013 Google's new open-source 3D digital human head engine",
-      "url": "https://google.github.io/GNM/",
-      "score": 40,
-      "comments": 9,
-      "source": "google.github.io"
-    },
-    {
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "score": 74,
-      "comments": 34,
-      "source": "andonlabs.com"
-    },
-    {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "score": 310,
-      "comments": 118,
-      "source": "cam.ac.uk"
-    },
-    {
-      "title": "Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "score": 79,
-      "comments": 17,
-      "source": "blog.github.com"
-    },
-    {
-      "title": "Darktable 5.8",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-      "score": 256,
-      "comments": 63,
-      "source": "darktable.org"
-    },
-    {
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "url": "https://abixb.github.io/hindsight/",
-      "score": 23,
-      "comments": 14,
-      "source": "abixb.github.io"
-    },
-    {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "score": 86,
-      "comments": 36,
-      "source": "tomshardware.com"
-    },
-    {
-      "title": "A protein-folding expert would like a word with mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "score": 206,
-      "comments": 129,
-      "source": "quantamagazine.org"
-    },
-    {
-      "title": "Computing matmul with exponent 9/4",
-      "url": "https://rdpc.ai/ComputingMatrixMultiplicationWithExponentNineFourths/",
-      "score": 34,
-      "comments": 2,
-      "source": "rdpc.ai"
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "score": 151,
+      "comments": 133,
+      "source": "investor.asml.com"
     }
   ],
   "security": [
+    {
+      "title": "AWS\u202fachieves 2026 C5 Type 2 attestation report with 186 services in scope",
+      "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+      "date": "2026-12-21 18:41:58",
+      "author": "Tea Jioshvili"
+    },
+    {
+      "title": "Introducing the new rule management experience in the AWS WAF console",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+      "date": "2026-12-21 17:03:46",
+      "author": "Abhinav Bhardwaj"
+    },
     {
       "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
       "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
@@ -259,18 +236,6 @@
       "url": "https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
       "date": "2026-12-15 18:21:22",
       "author": "Kevin Donohue"
-    },
-    {
-      "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
-      "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
-      "date": "2026-12-14 20:05:50",
-      "author": "Vaibhav Chowla"
-    },
-    {
-      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
-      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
-      "date": "2026-12-10 18:30:33",
-      "author": "Avik Mukherjee"
     }
   ]
 }
