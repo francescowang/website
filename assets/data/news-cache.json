@@ -3,187 +3,193 @@
     {
       "title": "Starship Caught",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 682,
-      "comments": 375,
+      "score": 1227,
+      "comments": 655,
       "source": "space.com"
-    },
-    {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 222,
-      "comments": 78,
-      "source": "openrouter.ai"
     },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1147,
-      "comments": 233,
+      "score": 1384,
+      "comments": 273,
+      "source": "mistral.ai"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 402,
+      "comments": 181,
+      "source": "openrouter.ai"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 211,
+      "comments": 46,
       "source": "mistral.ai"
     },
     {
       "title": "New York governor vetoes threat to the open web",
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 178,
-      "comments": 35,
+      "score": 368,
+      "comments": 97,
       "source": "eff.org"
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "score": 144,
-      "comments": 23,
-      "source": "humanparadox.org"
+      "title": "Clint Eastwood Dead at 96",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "score": 359,
+      "comments": 93,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "score": 9,
+      "comments": 0,
+      "source": "news.arizona.edu"
     },
     {
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 126,
-      "comments": 45,
+      "score": 320,
+      "comments": 135,
       "source": "blog.google"
     },
     {
-      "title": "Blood \u2013 Programming Language",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 202,
-      "comments": 87,
+      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+      "url": "https://github.com/xyproto/tinyhat",
+      "score": 42,
+      "comments": 15,
       "source": "github.com"
     },
     {
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "score": 152,
-      "comments": 63,
-      "source": "skepticalscience.com"
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "score": 75,
+      "comments": 4,
+      "source": "themarginalian.org"
     },
     {
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
-      "score": 680,
-      "comments": 582,
+      "score": 799,
+      "comments": 661,
       "source": "aurorasilicon.org"
     },
     {
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "score": 104,
-      "comments": 41,
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 388,
+      "comments": 197,
       "source": "github.com"
     },
     {
-      "title": "The NSF wants to fast-track PhDs",
-      "url": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
-      "score": 31,
-      "comments": 8,
-      "source": "cen.acs.org"
+      "title": "Next.js now supports Go route handlers",
+      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "score": 28,
+      "comments": 0,
+      "source": "nextjs.org"
     },
     {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "score": 32,
-      "comments": 1,
-      "source": "arxiv.org"
+      "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+      "url": "https://github.com/rdaum/rekursiv",
+      "score": 21,
+      "comments": 2,
+      "source": "github.com"
     },
     {
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "score": 52,
-      "comments": 4,
-      "source": "buttondown.com"
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "score": 98,
+      "comments": 49,
+      "source": "tellviolet.com"
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "score": 28,
+      "comments": 11,
+      "source": "smallcultfollowing.com"
+    },
+    {
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "score": 15,
+      "comments": 2,
+      "source": "plicara.ai"
     },
     {
       "title": "Endometriosis: A cancer-like phenomenon",
       "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 458,
-      "comments": 144,
+      "score": 517,
+      "comments": 169,
       "source": "intechopen.com"
-    },
-    {
-      "title": "BookedOS: Community Driven Android E-Ink Experience",
-      "url": "https://bookedos.dev/",
-      "score": 29,
-      "comments": 3,
-      "source": "bookedos.dev"
-    },
-    {
-      "title": "Anthropic Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes/tree/main",
-      "score": 10,
-      "comments": 1,
-      "source": "github.com"
-    },
-    {
-      "title": "Bike Around NYC",
-      "url": "https://bikenyc.netlify.app/",
-      "score": 106,
-      "comments": 34,
-      "source": "bikenyc.netlify.app"
-    },
-    {
-      "title": "Post-Millennium Problems",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-      "score": 15,
-      "comments": 7,
-      "source": "johncarlosbaez.wordpress.com"
-    },
-    {
-      "title": "Melbourne, One Tram Stop at a Time",
-      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
-      "score": 13,
-      "comments": 0,
-      "source": "teddyaryono.dev"
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 438,
-      "comments": 236,
-      "source": "developer.bosch-homecomfortgroup.com"
-    },
-    {
-      "title": "Can an indoor antenna hear shooting stars?",
-      "url": "https://eirvane.com/meteores/en/",
-      "score": 47,
-      "comments": 6,
-      "source": "eirvane.com"
-    },
-    {
-      "title": "You probably want to train your own decision model",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "score": 137,
-      "comments": 32,
-      "source": "gradiated.com"
     },
     {
       "title": "BOOX Picco",
       "url": "https://shop.boox.com/products/picco",
-      "score": 14,
-      "comments": 14,
+      "score": 95,
+      "comments": 71,
       "source": "shop.boox.com"
     },
     {
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "score": 192,
-      "comments": 106,
-      "source": "railsatscale.com"
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "score": 42,
+      "comments": 5,
+      "source": "deadlanguagesociety.com"
     },
     {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 7,
-      "comments": 0,
-      "source": "mistral.ai"
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "score": 179,
+      "comments": 67,
+      "source": "github.com"
     },
     {
-      "title": "Claude says this is the Ultimate Question (whose answer is 42)",
-      "url": "https://claude.ai/share/66d9c163-5bb5-45ec-a6c8-743a9f95635d",
-      "score": 9,
-      "comments": 2,
-      "source": "claude.ai"
+      "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+      "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+      "score": 47,
+      "comments": 3,
+      "source": "laurentrdc.xyz"
+    },
+    {
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "score": 56,
+      "comments": 4,
+      "source": "social.anoxinon.de"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "score": 66,
+      "comments": 19,
+      "source": "openai.com"
+    },
+    {
+      "title": "What one person can operate",
+      "url": "https://blog.leonbecker.de/what-one-person-can-actually-operate/",
+      "score": 6,
+      "comments": 1,
+      "source": "blog.leonbecker.de"
+    },
+    {
+      "title": "What made Bell Labs special? (2012) [pdf]",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "score": 43,
+      "comments": 24,
+      "source": "sites.stat.columbia.edu"
     }
   ],
   "security": [
+    {
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "date": "2026-12-22 21:01:44",
+      "author": "Daniele Bonadiman"
+    },
     {
       "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
       "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
@@ -237,12 +243,6 @@
       "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
       "date": "2026-12-17 02:31:25",
       "author": "Derek Ramirez"
-    },
-    {
-      "title": "Accelerating PQC migration on AWS",
-      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
-      "date": "2026-12-17 01:58:49",
-      "author": "Ken Beer"
     }
   ]
 }
