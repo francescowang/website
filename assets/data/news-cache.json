@@ -1,179 +1,200 @@
 {
   "tech": [
     {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 774,
+      "comments": 115,
+      "source": "eieio.games"
+    },
+    {
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 121,
+      "comments": 148,
+      "source": "borischerny.com"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 277,
+      "comments": 135,
+      "source": "adriankrebs.ch"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "score": 95,
+      "comments": 20,
+      "source": "righto.com"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "score": 67,
+      "comments": 4,
+      "source": "pagedout.institute"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "score": 255,
+      "comments": 99,
+      "source": "vectorware.com"
+    },
+    {
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "score": 26,
+      "comments": 15,
+      "source": "hippocraticpost.com"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 73,
+      "comments": 38,
+      "source": "e2b.dev"
+    },
+    {
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "score": 20,
+      "comments": 9,
+      "source": "perplexity.ai"
+    },
+    {
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "score": 28,
+      "comments": 5,
+      "source": "hexagonmath.org"
+    },
+    {
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 285,
+      "comments": 81,
+      "source": "github.com"
+    },
+    {
+      "title": "Ironies of Automation [pdf]",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "score": 13,
+      "comments": 1,
+      "source": "ckrybus.com"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 15,
+      "comments": 2,
+      "source": "jamanetwork.com"
+    },
+    {
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "score": 96,
+      "comments": 28,
+      "source": "quin.fyi"
+    },
+    {
+      "title": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "score": 44,
+      "comments": 16,
+      "source": "longnow.org"
+    },
+    {
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "score": 88,
+      "comments": 9,
+      "source": "baseten.co"
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "score": 51,
+      "comments": 26,
+      "source": "the-decoder.com"
+    },
+    {
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "score": 52,
+      "comments": 15,
+      "source": "github.com"
+    },
+    {
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 239,
-      "comments": 64,
+      "score": 454,
+      "comments": 148,
       "source": "platform.kimi.ai"
     },
     {
-      "title": "The PhD System in Mathematics",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "score": 68,
-      "comments": 35,
-      "source": "xenaproject.wordpress.com"
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "score": 113,
+      "comments": 16,
+      "source": "bl.uk"
     },
     {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "score": 245,
-      "comments": 21,
-      "source": "github.com"
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "score": 275,
+      "comments": 283,
+      "source": "yle.fi"
+    },
+    {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "score": 97,
+      "comments": 12,
+      "source": "spectrum.ieee.org"
     },
     {
       "title": "Baldur's Gate II",
       "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 142,
-      "comments": 60,
+      "score": 314,
+      "comments": 162,
       "source": "filfre.net"
-    },
-    {
-      "title": "Microsoft's 1.4B Buildings",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "score": 104,
-      "comments": 14,
-      "source": "tech.marksblogg.com"
-    },
-    {
-      "title": "Using GitHub from IPv6-only hosts",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "score": 97,
-      "comments": 44,
-      "source": "bitblueten.de"
-    },
-    {
-      "title": "Show HN: Cubicles",
-      "url": "https://karimmaassen.com/cubicles/",
-      "score": 9,
-      "comments": 2,
-      "source": "karimmaassen.com"
-    },
-    {
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 498,
-      "comments": 217,
-      "source": "openrouter.ai"
-    },
-    {
-      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
-      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
-      "score": 27,
-      "comments": 2,
-      "source": "upcoder.com"
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing/",
-      "score": 368,
-      "comments": 102,
-      "source": "mistral.ai"
     },
     {
       "title": "Companies Race to Make Their Cochlear Implants Invisible",
       "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "score": 3,
-      "comments": 0,
+      "score": 110,
+      "comments": 73,
       "source": "spectrum.ieee.org"
     },
     {
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "score": 24,
-      "comments": 20,
-      "source": "endorlabs.com"
-    },
-    {
-      "title": "Targeted model compression leads to compute multipliers",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
       "score": 71,
-      "comments": 18,
-      "source": "doubleai.com"
+      "comments": 112,
+      "source": "construction-physics.com"
     },
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1560,
-      "comments": 829,
-      "source": "space.com"
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "score": 146,
+      "comments": 40,
+      "source": "aartaka.me"
     },
     {
-      "title": "How the Clipboard Works (2022)",
-      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
-      "score": 23,
-      "comments": 2,
-      "source": "whynothugo.nl"
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "score": 505,
+      "comments": 156,
+      "source": "github.com"
     },
     {
-      "title": "Show HN: A benchmark for Libc string/memory functions",
-      "url": "https://github.com/ClickHouse/libcBench",
-      "score": 26,
+      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
+      "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+      "score": 7,
       "comments": 0,
-      "source": "github.com"
-    },
-    {
-      "title": "Show HN: Random Earth \u2013 Spin the globe and zoom in on a random place on Earth",
-      "url": "https://random.earth/",
-      "score": 44,
-      "comments": 13,
-      "source": "random.earth"
-    },
-    {
-      "title": "WebAssembly components define a canonical ABI for cross-language values",
-      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
-      "score": 60,
-      "comments": 10,
-      "source": "github.com"
-    },
-    {
-      "title": "Building a Flying Whale",
-      "url": "https://uzupan.com/projects/flying-whale/",
-      "score": 8,
-      "comments": 1,
-      "source": "uzupan.com"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1523,
-      "comments": 311,
-      "source": "mistral.ai"
-    },
-    {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 530,
-      "comments": 268,
-      "source": "github.com"
-    },
-    {
-      "title": "A woman who mapped the moon",
-      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "score": 145,
-      "comments": 10,
-      "source": "themarginalian.org"
-    },
-    {
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "score": 795,
-      "comments": 178,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "The bitter lesson is still upon us",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "score": 230,
-      "comments": 126,
-      "source": "plicara.ai"
-    },
-    {
-      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
-      "url": "https://github.com/xyproto/tinyhat",
-      "score": 105,
-      "comments": 49,
-      "source": "github.com"
+      "source": "judiciary.uk"
     }
   ],
   "security": [
