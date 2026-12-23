@@ -1,186 +1,179 @@
 {
   "tech": [
     {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 1227,
-      "comments": 655,
-      "source": "space.com"
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 239,
+      "comments": 64,
+      "source": "platform.kimi.ai"
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1384,
-      "comments": 273,
-      "source": "mistral.ai"
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "score": 68,
+      "comments": 35,
+      "source": "xenaproject.wordpress.com"
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "score": 245,
+      "comments": 21,
+      "source": "github.com"
+    },
+    {
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "score": 142,
+      "comments": 60,
+      "source": "filfre.net"
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "score": 104,
+      "comments": 14,
+      "source": "tech.marksblogg.com"
+    },
+    {
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "score": 97,
+      "comments": 44,
+      "source": "bitblueten.de"
+    },
+    {
+      "title": "Show HN: Cubicles",
+      "url": "https://karimmaassen.com/cubicles/",
+      "score": 9,
+      "comments": 2,
+      "source": "karimmaassen.com"
+    },
+    {
+      "title": "Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 402,
-      "comments": 181,
+      "score": 498,
+      "comments": 217,
       "source": "openrouter.ai"
+    },
+    {
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "score": 27,
+      "comments": 2,
+      "source": "upcoder.com"
     },
     {
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing/",
-      "score": 211,
-      "comments": 46,
+      "score": 368,
+      "comments": 102,
       "source": "mistral.ai"
     },
     {
-      "title": "New York governor vetoes threat to the open web",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 368,
-      "comments": 97,
-      "source": "eff.org"
-    },
-    {
-      "title": "Clint Eastwood Dead at 96",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "score": 359,
-      "comments": 93,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "Can decoding dog DNA explain how genes influence personality?",
-      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-      "score": 9,
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "score": 3,
       "comments": 0,
-      "source": "news.arizona.edu"
+      "source": "spectrum.ieee.org"
     },
     {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "score": 320,
-      "comments": 135,
-      "source": "blog.google"
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "score": 24,
+      "comments": 20,
+      "source": "endorlabs.com"
     },
     {
-      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
-      "url": "https://github.com/xyproto/tinyhat",
-      "score": 42,
-      "comments": 15,
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "score": 71,
+      "comments": 18,
+      "source": "doubleai.com"
+    },
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 1560,
+      "comments": 829,
+      "source": "space.com"
+    },
+    {
+      "title": "How the Clipboard Works (2022)",
+      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "score": 23,
+      "comments": 2,
+      "source": "whynothugo.nl"
+    },
+    {
+      "title": "Show HN: A benchmark for Libc string/memory functions",
+      "url": "https://github.com/ClickHouse/libcBench",
+      "score": 26,
+      "comments": 0,
+      "source": "github.com"
+    },
+    {
+      "title": "Show HN: Random Earth \u2013 Spin the globe and zoom in on a random place on Earth",
+      "url": "https://random.earth/",
+      "score": 44,
+      "comments": 13,
+      "source": "random.earth"
+    },
+    {
+      "title": "WebAssembly components define a canonical ABI for cross-language values",
+      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+      "score": 60,
+      "comments": 10,
+      "source": "github.com"
+    },
+    {
+      "title": "Building a Flying Whale",
+      "url": "https://uzupan.com/projects/flying-whale/",
+      "score": 8,
+      "comments": 1,
+      "source": "uzupan.com"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1523,
+      "comments": 311,
+      "source": "mistral.ai"
+    },
+    {
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 530,
+      "comments": 268,
       "source": "github.com"
     },
     {
       "title": "A woman who mapped the moon",
       "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "score": 75,
-      "comments": 4,
+      "score": 145,
+      "comments": 10,
       "source": "themarginalian.org"
     },
     {
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "score": 799,
-      "comments": 661,
-      "source": "aurorasilicon.org"
-    },
-    {
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 388,
-      "comments": 197,
-      "source": "github.com"
-    },
-    {
-      "title": "Next.js now supports Go route handlers",
-      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
-      "score": 28,
-      "comments": 0,
-      "source": "nextjs.org"
-    },
-    {
-      "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
-      "url": "https://github.com/rdaum/rekursiv",
-      "score": 21,
-      "comments": 2,
-      "source": "github.com"
-    },
-    {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "url": "https://tellviolet.com/",
-      "score": 98,
-      "comments": 49,
-      "source": "tellviolet.com"
-    },
-    {
-      "title": "2027 will be a pivotal year for Rust",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
-      "score": 28,
-      "comments": 11,
-      "source": "smallcultfollowing.com"
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "score": 795,
+      "comments": 178,
+      "source": "nytimes.com"
     },
     {
       "title": "The bitter lesson is still upon us",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "score": 15,
-      "comments": 2,
+      "score": 230,
+      "comments": 126,
       "source": "plicara.ai"
     },
     {
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 517,
-      "comments": 169,
-      "source": "intechopen.com"
-    },
-    {
-      "title": "BOOX Picco",
-      "url": "https://shop.boox.com/products/picco",
-      "score": 95,
-      "comments": 71,
-      "source": "shop.boox.com"
-    },
-    {
-      "title": "I love you, William Morris",
-      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "score": 42,
-      "comments": 5,
-      "source": "deadlanguagesociety.com"
-    },
-    {
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "score": 179,
-      "comments": 67,
+      "title": "Tiny Hat Linux \u2013 the new distro for old computers",
+      "url": "https://github.com/xyproto/tinyhat",
+      "score": 105,
+      "comments": 49,
       "source": "github.com"
-    },
-    {
-      "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
-      "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
-      "score": 47,
-      "comments": 3,
-      "source": "laurentrdc.xyz"
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "score": 56,
-      "comments": 4,
-      "source": "social.anoxinon.de"
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "score": 66,
-      "comments": 19,
-      "source": "openai.com"
-    },
-    {
-      "title": "What one person can operate",
-      "url": "https://blog.leonbecker.de/what-one-person-can-actually-operate/",
-      "score": 6,
-      "comments": 1,
-      "source": "blog.leonbecker.de"
-    },
-    {
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-      "score": 43,
-      "comments": 24,
-      "source": "sites.stat.columbia.edu"
     }
   ],
   "security": [
