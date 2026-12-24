@@ -1,201 +1,269 @@
 {
   "tech": [
     {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 194,
-      "comments": 178,
-      "source": "openai.com"
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "score": 275,
+      "comments": 80,
+      "source": "thefirewall.eu"
     },
     {
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 525,
-      "comments": 794,
-      "source": "borischerny.com"
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "score": 190,
+      "comments": 33,
+      "source": "uitspraken.rechtspraak.nl"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 225,
+      "comments": 154,
+      "source": "vectorwire.ai"
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "score": 461,
+      "comments": 211,
+      "source": "fermionresearch.com"
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "score": 49,
+      "comments": 29,
+      "source": "mackgrenfell.com"
+    },
+    {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "score": 60,
+      "comments": 33,
+      "source": "conductorshare.nd.edu"
+    },
+    {
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "score": 114,
+      "comments": 36,
+      "source": "community.smartthings.com"
     },
     {
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 987,
-      "comments": 139,
+      "score": 1186,
+      "comments": 156,
       "source": "eieio.games"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "score": 123,
+      "comments": 66,
+      "source": "reuters.com"
+    },
+    {
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 775,
+      "comments": 1116,
+      "source": "borischerny.com"
+    },
+    {
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "score": 22,
+      "comments": 6,
+      "source": "rechtspraak.nl"
     },
     {
       "title": "The PalmPilot was a software wonderland\u2013no app store required",
       "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "score": 51,
-      "comments": 29,
+      "score": 194,
+      "comments": 137,
       "source": "fastcompany.com"
-    },
-    {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 325,
-      "comments": 183,
-      "source": "micjm.com"
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 179,
-      "comments": 57,
+      "score": 401,
+      "comments": 141,
       "source": "devin.ai"
+    },
+    {
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "score": 115,
+      "comments": 20,
+      "source": "thinkingmachines.ai"
+    },
+    {
+      "title": "Ugly (But Fast) Dot Product",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "score": 79,
+      "comments": 18,
+      "source": "fedemagnani.github.io"
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 380,
-      "comments": 176,
+      "score": 458,
+      "comments": 212,
       "source": "adriankrebs.ch"
     },
     {
-      "title": "I Stand with ASML",
-      "url": "https://lithowar.com/stand-with-asml/",
-      "score": 153,
-      "comments": 109,
-      "source": "lithowar.com"
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+      "score": 67,
+      "comments": 15,
+      "source": "science.org"
     },
     {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 158,
-      "comments": 89,
-      "source": "jamanetwork.com"
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "score": 1,
+      "comments": 0,
+      "source": "gist.github.com"
     },
     {
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 177,
-      "comments": 13,
-      "source": "pagedout.institute"
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 535,
+      "comments": 258,
+      "source": "micjm.com"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 153,
-      "comments": 39,
-      "source": "righto.com"
+      "title": "A (Long) Peek into Reinforcement Learning (2018)",
+      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "score": 4,
+      "comments": 0,
+      "source": "lilianweng.github.io"
+    },
+    {
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "score": 82,
+      "comments": 7,
+      "source": "paulirish.github.io"
+    },
+    {
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "score": 63,
+      "comments": 41,
+      "source": "wired.com"
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 325,
-      "comments": 128,
+      "score": 381,
+      "comments": 144,
       "source": "vectorware.com"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 232,
+      "comments": 126,
+      "source": "jamanetwork.com"
+    },
+    {
+      "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
+      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+      "score": 15,
+      "comments": 0,
+      "source": "metaoptics.sg"
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "score": 272,
+      "comments": 27,
+      "source": "pagedout.institute"
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 407,
+      "comments": 400,
+      "source": "openai.com"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "score": 202,
+      "comments": 49,
+      "source": "righto.com"
     },
     {
       "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "score": 94,
-      "comments": 37,
+      "score": 143,
+      "comments": 54,
       "source": "hippocraticpost.com"
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 137,
-      "comments": 73,
-      "source": "e2b.dev"
-    },
-    {
-      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
-      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-      "score": 8,
-      "comments": 0,
-      "source": "futhark-lang.org"
-    },
-    {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "url": "https://nissestyrelsen.dk/en/index.html",
-      "score": 16,
-      "comments": 6,
-      "source": "nissestyrelsen.dk"
-    },
-    {
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "score": 44,
-      "comments": 17,
-      "source": "runbeyondreality.com"
-    },
-    {
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "score": 88,
-      "comments": 15,
-      "source": "hexagonmath.org"
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "score": 84,
-      "comments": 30,
-      "source": "pion.ly"
-    },
-    {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "score": 65,
-      "comments": 30,
-      "source": "perplexity.ai"
-    },
-    {
-      "title": "What happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "score": 149,
-      "comments": 47,
-      "source": "quin.fyi"
-    },
-    {
-      "title": "Deterministic GPU training and inference with integers instead of floats",
-      "url": "https://github.com/dj-haley/nocklayer",
-      "score": 34,
-      "comments": 8,
-      "source": "github.com"
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 495,
-      "comments": 169,
-      "source": "platform.kimi.ai"
-    },
-    {
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "score": 90,
-      "comments": 34,
-      "source": "longnow.org"
-    },
-    {
-      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
-      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
-      "score": 23,
-      "comments": 0,
-      "source": "bumbershootsoft.wordpress.com"
-    },
-    {
-      "title": "Ironies of Automation [pdf] (1983)",
-      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "score": 62,
-      "comments": 6,
-      "source": "ckrybus.com"
-    },
-    {
-      "title": "OLED ink jet printing: introduction and market status (2025)",
-      "url": "https://www.oled-info.com/oled-inkjet-printing",
-      "score": 25,
-      "comments": 4,
-      "source": "oled-info.com"
-    },
-    {
-      "title": "Baldur's Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 347,
-      "comments": 173,
-      "source": "filfre.net"
     }
   ],
-  "security": []
+  "security": [
+    {
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "date": "2026-12-22 21:01:44",
+      "author": "Daniele Bonadiman"
+    },
+    {
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+      "date": "2026-12-22 18:52:55",
+      "author": "Noah Miller"
+    },
+    {
+      "title": "AWS\u202fachieves 2026 C5 Type 2 attestation report with 186 services in scope",
+      "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+      "date": "2026-12-21 18:41:58",
+      "author": "Tea Jioshvili"
+    },
+    {
+      "title": "Introducing the new rule management experience in the AWS WAF console",
+      "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+      "date": "2026-12-21 17:03:46",
+      "author": "Abhinav Bhardwaj"
+    },
+    {
+      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "date": "2026-12-19 00:58:28",
+      "author": "Sof\u00eda Aluma-Santos"
+    },
+    {
+      "title": "Managing vulnerabilities across the software lifecycle on AWS",
+      "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
+      "date": "2026-12-19 00:55:40",
+      "author": "Marshall Jones"
+    },
+    {
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-17 20:05:31",
+      "author": "Aditya Pandita"
+    },
+    {
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "date": "2026-12-17 19:29:22",
+      "author": "Kedar Karnik"
+    },
+    {
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "date": "2026-12-17 17:00:02",
+      "author": "Amy Herzog"
+    },
+    {
+      "title": "What to do when you suspect a security event in your AWS account",
+      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "date": "2026-12-17 02:31:25",
+      "author": "Derek Ramirez"
+    }
+  ]
 }
