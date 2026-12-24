@@ -1,207 +1,193 @@
 {
   "tech": [
     {
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "score": 275,
-      "comments": 80,
-      "source": "thefirewall.eu"
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "score": 330,
+      "comments": 120,
+      "source": "github.com"
     },
     {
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "score": 190,
-      "comments": 33,
-      "source": "uitspraken.rechtspraak.nl"
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 692,
+      "comments": 266,
+      "source": "semafor.com"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 225,
-      "comments": 154,
-      "source": "vectorwire.ai"
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 404,
+      "comments": 47,
+      "source": "gist.github.com"
     },
     {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "score": 461,
-      "comments": 211,
-      "source": "fermionresearch.com"
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "score": 361,
+      "comments": 170,
+      "source": "jeffgeerling.com"
     },
     {
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "score": 49,
-      "comments": 29,
-      "source": "mackgrenfell.com"
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "score": 111,
+      "comments": 10,
+      "source": "openwall.com"
     },
     {
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "score": 60,
-      "comments": 33,
-      "source": "conductorshare.nd.edu"
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "score": 52,
+      "comments": 10,
+      "source": "arjunbajaj.com"
     },
     {
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "score": 114,
-      "comments": 36,
-      "source": "community.smartthings.com"
-    },
-    {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 1186,
-      "comments": 156,
-      "source": "eieio.games"
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 148,
+      "comments": 59,
+      "source": "nsarchive.gwu.edu"
     },
     {
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 123,
-      "comments": 66,
+      "score": 583,
+      "comments": 964,
       "source": "reuters.com"
     },
     {
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 775,
-      "comments": 1116,
-      "source": "borischerny.com"
+      "title": "Show HN: Say Sans \u2013 see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 124,
+      "comments": 67,
+      "source": "adam.am"
     },
     {
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "score": 22,
-      "comments": 6,
-      "source": "rechtspraak.nl"
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "score": 113,
+      "comments": 178,
+      "source": "astralcodexten.com"
     },
     {
-      "title": "The PalmPilot was a software wonderland\u2013no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "score": 194,
-      "comments": 137,
-      "source": "fastcompany.com"
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "score": 93,
+      "comments": 50,
+      "source": "nytimes.com"
     },
     {
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "score": 401,
-      "comments": 141,
-      "source": "devin.ai"
+      "title": "Cutting files is a broken abstraction",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "score": 30,
+      "comments": 4,
+      "source": "whynothugo.nl"
     },
     {
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "score": 115,
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "score": 83,
+      "comments": 25,
+      "source": "arstechnica.com"
+    },
+    {
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "score": 62,
+      "comments": 12,
+      "source": "simedw.com"
+    },
+    {
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "score": 14,
+      "comments": 0,
+      "source": "yagiz.co"
+    },
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 1319,
+      "comments": 163,
+      "source": "eieio.games"
+    },
+    {
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "score": 39,
       "comments": 20,
-      "source": "thinkingmachines.ai"
+      "source": "github.com"
     },
     {
-      "title": "Ugly (But Fast) Dot Product",
-      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
-      "score": 79,
-      "comments": 18,
-      "source": "fedemagnani.github.io"
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "score": 1015,
+      "comments": 622,
+      "source": "vectorwire.ai"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 458,
-      "comments": 212,
-      "source": "adriankrebs.ch"
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "score": 37,
+      "comments": 1,
+      "source": "statnews.com"
     },
     {
-      "title": "Derek Lowe: A Clinical Trial Nightmare",
-      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "score": 67,
-      "comments": 15,
-      "source": "science.org"
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "score": 78,
+      "comments": 56,
+      "source": "blog.reverberate.org"
     },
     {
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "score": 1,
-      "comments": 0,
-      "source": "gist.github.com"
-    },
-    {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "score": 535,
-      "comments": 258,
-      "source": "micjm.com"
-    },
-    {
-      "title": "A (Long) Peek into Reinforcement Learning (2018)",
-      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
-      "score": 4,
-      "comments": 0,
-      "source": "lilianweng.github.io"
-    },
-    {
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "url": "https://paulirish.github.io/chromatype/",
-      "score": 82,
-      "comments": 7,
-      "source": "paulirish.github.io"
-    },
-    {
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "score": 63,
-      "comments": 41,
-      "source": "wired.com"
-    },
-    {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 381,
-      "comments": 144,
-      "source": "vectorware.com"
-    },
-    {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 232,
-      "comments": 126,
-      "source": "jamanetwork.com"
-    },
-    {
-      "title": "Beyond the camera bump \u2013 An interview with MetaOptics",
-      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
-      "score": 15,
-      "comments": 0,
-      "source": "metaoptics.sg"
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 272,
-      "comments": 27,
-      "source": "pagedout.institute"
-    },
-    {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "score": 407,
-      "comments": 400,
-      "source": "openai.com"
-    },
-    {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "score": 202,
-      "comments": 49,
-      "source": "righto.com"
+      "comments": 92,
+      "source": "conductorshare.nd.edu"
     },
     {
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "score": 143,
-      "comments": 54,
-      "source": "hippocraticpost.com"
+      "title": "How Paul Dirac Discovered His Famous Equation",
+      "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+      "score": 43,
+      "comments": 4,
+      "source": "physicsespresso.substack.com"
+    },
+    {
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "score": 188,
+      "comments": 78,
+      "source": "mackgrenfell.com"
+    },
+    {
+      "title": "Show HN: Wikimile: Pok\u00e9mon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "score": 38,
+      "comments": 16,
+      "source": "wikimile.com"
+    },
+    {
+      "title": "Einstein and G\u00f6del, Reversed",
+      "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
+      "score": 37,
+      "comments": 5,
+      "source": "mikecaulfield.substack.com"
+    },
+    {
+      "title": "How A Solar Storm Early Warning System Will Alert Earth",
+      "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+      "score": 18,
+      "comments": 5,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "Anatomy of a Shakespeare Discovery",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+      "score": 36,
+      "comments": 9,
+      "source": "folger.edu"
     }
   ],
   "security": [
