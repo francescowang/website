@@ -1,262 +1,201 @@
 {
   "tech": [
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 774,
-      "comments": 115,
-      "source": "eieio.games"
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "score": 194,
+      "comments": 178,
+      "source": "openai.com"
     },
     {
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 121,
-      "comments": 148,
+      "score": 525,
+      "comments": 794,
       "source": "borischerny.com"
+    },
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 987,
+      "comments": 139,
+      "source": "eieio.games"
+    },
+    {
+      "title": "The PalmPilot was a software wonderland\u2013no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "score": 51,
+      "comments": 29,
+      "source": "fastcompany.com"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 325,
+      "comments": 183,
+      "source": "micjm.com"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 179,
+      "comments": 57,
+      "source": "devin.ai"
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 277,
-      "comments": 135,
+      "score": 380,
+      "comments": 176,
       "source": "adriankrebs.ch"
     },
     {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 95,
-      "comments": 20,
-      "source": "righto.com"
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "score": 153,
+      "comments": 109,
+      "source": "lithowar.com"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 158,
+      "comments": 89,
+      "source": "jamanetwork.com"
     },
     {
       "title": "Paged Out Issue #10 [pdf]",
       "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "score": 67,
-      "comments": 4,
+      "score": 177,
+      "comments": 13,
       "source": "pagedout.institute"
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "score": 153,
+      "comments": 39,
+      "source": "righto.com"
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 255,
-      "comments": 99,
+      "score": 325,
+      "comments": 128,
       "source": "vectorware.com"
     },
     {
-      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "score": 26,
-      "comments": 15,
+      "score": 94,
+      "comments": 37,
       "source": "hippocraticpost.com"
     },
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 73,
-      "comments": 38,
+      "score": 137,
+      "comments": 73,
       "source": "e2b.dev"
     },
     {
-      "title": "Perplexity for Engineering",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-      "score": 20,
-      "comments": 9,
-      "source": "perplexity.ai"
+      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+      "score": 8,
+      "comments": 0,
+      "source": "futhark-lang.org"
+    },
+    {
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "url": "https://nissestyrelsen.dk/en/index.html",
+      "score": 16,
+      "comments": 6,
+      "source": "nissestyrelsen.dk"
+    },
+    {
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "score": 44,
+      "comments": 17,
+      "source": "runbeyondreality.com"
     },
     {
       "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
       "url": "https://hexagonmath.org/2612.06298v1",
-      "score": 28,
-      "comments": 5,
+      "score": 88,
+      "comments": 15,
       "source": "hexagonmath.org"
     },
     {
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "score": 285,
-      "comments": 81,
-      "source": "github.com"
+      "title": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "score": 84,
+      "comments": 30,
+      "source": "pion.ly"
     },
     {
-      "title": "Ironies of Automation [pdf]",
-      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "score": 13,
-      "comments": 1,
-      "source": "ckrybus.com"
-    },
-    {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "score": 15,
-      "comments": 2,
-      "source": "jamanetwork.com"
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "score": 65,
+      "comments": 30,
+      "source": "perplexity.ai"
     },
     {
       "title": "What happened to SkyMall's IP addresses?",
       "url": "https://quin.fyi/posts/skymall.html",
-      "score": 96,
-      "comments": 28,
+      "score": 149,
+      "comments": 47,
       "source": "quin.fyi"
     },
     {
-      "title": "The Technobenedictine Way",
-      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "score": 44,
-      "comments": 16,
-      "source": "longnow.org"
-    },
-    {
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "score": 88,
-      "comments": 9,
-      "source": "baseten.co"
-    },
-    {
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "score": 51,
-      "comments": 26,
-      "source": "the-decoder.com"
-    },
-    {
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "url": "https://github.com/manurueda/dardo",
-      "score": 52,
-      "comments": 15,
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "score": 34,
+      "comments": 8,
       "source": "github.com"
     },
     {
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 454,
-      "comments": 148,
+      "score": 495,
+      "comments": 169,
       "source": "platform.kimi.ai"
     },
     {
-      "title": "The UK Web Archive: continuing our work behind the scenes",
-      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-      "score": 113,
-      "comments": 16,
-      "source": "bl.uk"
+      "title": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "score": 90,
+      "comments": 34,
+      "source": "longnow.org"
     },
     {
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "score": 275,
-      "comments": 283,
-      "source": "yle.fi"
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "score": 23,
+      "comments": 0,
+      "source": "bumbershootsoft.wordpress.com"
     },
     {
-      "title": "Why Tonga Is Betting on Underwater Volcano Power",
-      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-      "score": 97,
-      "comments": 12,
-      "source": "spectrum.ieee.org"
+      "title": "Ironies of Automation [pdf] (1983)",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "score": 62,
+      "comments": 6,
+      "source": "ckrybus.com"
+    },
+    {
+      "title": "OLED ink jet printing: introduction and market status (2025)",
+      "url": "https://www.oled-info.com/oled-inkjet-printing",
+      "score": 25,
+      "comments": 4,
+      "source": "oled-info.com"
     },
     {
       "title": "Baldur's Gate II",
       "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "score": 314,
-      "comments": 162,
+      "score": 347,
+      "comments": 173,
       "source": "filfre.net"
-    },
-    {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "score": 110,
-      "comments": 73,
-      "source": "spectrum.ieee.org"
-    },
-    {
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "score": 71,
-      "comments": 112,
-      "source": "construction-physics.com"
-    },
-    {
-      "title": "C Appreciation: Curl",
-      "url": "https://aartaka.me/curl.html",
-      "score": 146,
-      "comments": 40,
-      "source": "aartaka.me"
-    },
-    {
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "score": 505,
-      "comments": 156,
-      "source": "github.com"
-    },
-    {
-      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
-      "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
-      "score": 7,
-      "comments": 0,
-      "source": "judiciary.uk"
     }
   ],
-  "security": [
-    {
-      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
-      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
-      "date": "2026-12-22 21:01:44",
-      "author": "Daniele Bonadiman"
-    },
-    {
-      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
-      "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
-      "date": "2026-12-22 18:52:55",
-      "author": "Noah Miller"
-    },
-    {
-      "title": "AWS\u202fachieves 2026 C5 Type 2 attestation report with 186 services in scope",
-      "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
-      "date": "2026-12-21 18:41:58",
-      "author": "Tea Jioshvili"
-    },
-    {
-      "title": "Introducing the new rule management experience in the AWS WAF console",
-      "url": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
-      "date": "2026-12-21 17:03:46",
-      "author": "Abhinav Bhardwaj"
-    },
-    {
-      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
-      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
-      "date": "2026-12-19 00:58:28",
-      "author": "Sof\u00eda Aluma-Santos"
-    },
-    {
-      "title": "Managing vulnerabilities across the software lifecycle on AWS",
-      "url": "https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/",
-      "date": "2026-12-19 00:55:40",
-      "author": "Marshall Jones"
-    },
-    {
-      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
-      "date": "2026-12-17 20:05:31",
-      "author": "Aditya Pandita"
-    },
-    {
-      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
-      "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
-      "date": "2026-12-17 19:29:22",
-      "author": "Kedar Karnik"
-    },
-    {
-      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-      "date": "2026-12-17 17:00:02",
-      "author": "Amy Herzog"
-    },
-    {
-      "title": "What to do when you suspect a security event in your AWS account",
-      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "date": "2026-12-17 02:31:25",
-      "author": "Derek Ramirez"
-    }
-  ]
+  "security": []
 }
