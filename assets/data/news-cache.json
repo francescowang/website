@@ -1,207 +1,200 @@
 {
   "tech": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1687,
-      "comments": 606,
-      "source": "semafor.com"
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 472,
+      "comments": 160,
+      "source": "freenet.org"
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
-      "score": 182,
-      "comments": 130,
-      "source": "yle.fi"
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 53,
+      "comments": 40,
+      "source": "mpov.timmorgan.org"
     },
     {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "score": 887,
-      "comments": 292,
-      "source": "twitter.com"
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "score": 235,
+      "comments": 92,
+      "source": "docs.inference.coop"
     },
     {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "score": 1200,
-      "comments": 161,
-      "source": "gist.github.com"
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "score": 65,
+      "comments": 0,
+      "source": "washingtonpost.com"
     },
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "score": 18,
-      "comments": 10,
-      "source": "pixelart.studio"
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "score": 47,
+      "comments": 8,
+      "source": "github.com"
     },
     {
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "score": 204,
-      "comments": 76,
-      "source": "nithinbekal.com"
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "score": 32,
+      "comments": 1,
+      "source": "nautil.us"
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "score": 602,
-      "comments": 219,
-      "source": "openwall.com"
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 90,
+      "comments": 37,
+      "source": "austinhenley.com"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "score": 360,
-      "comments": 107,
-      "source": "calif.io"
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "score": 36,
+      "comments": 8,
+      "source": "aaryan1524.github.io"
     },
     {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 895,
-      "comments": 1096,
-      "source": "reuters.com"
+      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "score": 51,
+      "comments": 6,
+      "source": "github.com"
     },
     {
-      "title": "Anacron was backdoored, what now",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-      "score": 120,
-      "comments": 83,
-      "source": "codon.org.uk"
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "score": 28,
+      "comments": 9,
+      "source": "teletext.mb21.co.uk"
     },
     {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "score": 141,
-      "comments": 55,
-      "source": "status.zerotier.com"
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "score": 54,
+      "comments": 7,
+      "source": "johncarlosbaez.wordpress.com"
     },
     {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "score": 55,
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 537,
+      "comments": 179,
+      "source": "grugbrain.dev"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "score": 465,
+      "comments": 365,
+      "source": "discourse.nixos.org"
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "score": 77,
+      "comments": 8,
+      "source": "github.com"
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "score": 51,
       "comments": 29,
-      "source": "regolith-desktop.com"
+      "source": "thelibre.news"
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 510,
-      "comments": 233,
-      "source": "jeffgeerling.com"
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "url": "https://heartofthelake.art/",
+      "score": 14,
+      "comments": 9,
+      "source": "heartofthelake.art"
     },
     {
-      "title": "Trying Nuance Audio's Glasses",
-      "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+      "title": "Why does England have green belts?",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "score": 24,
+      "comments": 7,
+      "source": "worksinprogress.co"
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "score": 52,
+      "comments": 14,
+      "source": "rejigged.app"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "score": 29,
+      "comments": 1,
+      "source": "developers.googleblog.com"
+    },
+    {
+      "title": "What makes a quantum programming language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "score": 31,
+      "comments": 6,
+      "source": "abhamra.com"
+    },
+    {
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "score": 110,
+      "comments": 59,
+      "source": "typesafe.ai"
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "score": 79,
+      "comments": 14,
+      "source": "github.com"
+    },
+    {
+      "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "score": 23,
+      "comments": 4,
+      "source": "youtube.com"
+    },
+    {
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
+      "score": 26,
+      "comments": 9,
+      "source": "github.com"
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "score": 106,
+      "comments": 36,
+      "source": "github.com"
+    },
+    {
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "score": 27,
+      "comments": 4,
+      "source": "progklub.si"
+    },
+    {
+      "title": "Show HN: Zr \u2013 Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
       "score": 4,
       "comments": 0,
-      "source": "bentasker.co.uk"
+      "source": "github.com"
     },
     {
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "score": 1406,
-      "comments": 166,
-      "source": "eieio.games"
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "score": 1,
-      "comments": 0,
-      "source": "ycombinator.com"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "score": 284,
-      "comments": 496,
-      "source": "astralcodexten.com"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "score": 69,
-      "comments": 21,
-      "source": "meetevenlab.vercel.app"
-    },
-    {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "score": 5,
-      "comments": 0,
-      "source": "japan.kfc.co.jp"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "score": 271,
-      "comments": 129,
-      "source": "nsarchive.gwu.edu"
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "score": 190,
-      "comments": 101,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "score": 200,
-      "comments": 91,
-      "source": "arstechnica.com"
-    },
-    {
-      "title": "Show HN: Say Sans \u2013 see how English sounds",
-      "url": "https://adam.am/saysans/",
-      "score": 244,
-      "comments": 128,
-      "source": "adam.am"
-    },
-    {
-      "title": "Roc is sans-io",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/",
-      "score": 153,
-      "comments": 36,
-      "source": "arjunbajaj.com"
-    },
-    {
-      "title": "I built a live commentator for my kids' table hockey game",
-      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "score": 178,
-      "comments": 26,
-      "source": "simedw.com"
-    },
-    {
-      "title": "Windows 3.1 source code from OS/2 leaked",
-      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-      "score": 120,
-      "comments": 29,
-      "source": "archive.org"
-    },
-    {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "score": 6,
-      "comments": 0,
-      "source": "twitter.com"
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "score": 135,
-      "comments": 103,
-      "source": "blog.reverberate.org"
-    },
-    {
-      "title": "I spent three months investigating Pangram's false positives",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "score": 174,
-      "comments": 97,
-      "source": "xda-developers.com"
+      "title": "Show HN: Microsprite \u2013 Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "score": 41,
+      "comments": 12,
+      "source": "microsprite.com"
     }
   ],
   "security": [
