@@ -3,198 +3,198 @@
     {
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 472,
-      "comments": 160,
+      "score": 858,
+      "comments": 285,
       "source": "freenet.org"
     },
     {
-      "title": "I Built a Ruby Compiler",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-      "score": 53,
-      "comments": 40,
-      "source": "mpov.timmorgan.org"
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "score": 137,
+      "comments": 78,
+      "source": "lesswrong.com"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "score": 25,
+      "comments": 15,
+      "source": "asminternational.org"
     },
     {
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
-      "score": 235,
-      "comments": 92,
+      "score": 315,
+      "comments": 112,
       "source": "docs.inference.coop"
     },
     {
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 65,
-      "comments": 0,
+      "score": 144,
+      "comments": 13,
       "source": "washingtonpost.com"
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "score": 69,
+      "comments": 21,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "score": 17,
+      "comments": 1,
+      "source": "eevblog.com"
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 119,
+      "comments": 67,
+      "source": "mpov.timmorgan.org"
     },
     {
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://github.com/daedlock/hyperbox",
-      "score": 47,
-      "comments": 8,
+      "score": 143,
+      "comments": 73,
       "source": "github.com"
     },
     {
-      "title": "World's largest telescope dome perform its first half-turn",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "score": 32,
-      "comments": 1,
-      "source": "nautil.us"
-    },
-    {
-      "title": "Challenging projects every programmer should try (2019)",
-      "url": "https://austinhenley.com/blog/challengingprojects.html",
-      "score": 90,
-      "comments": 37,
-      "source": "austinhenley.com"
-    },
-    {
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "score": 36,
-      "comments": 8,
-      "source": "aaryan1524.github.io"
-    },
-    {
-      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "score": 51,
-      "comments": 6,
-      "source": "github.com"
-    },
-    {
-      "title": "The Teletext Museum",
-      "url": "https://teletext.mb21.co.uk/",
-      "score": 28,
-      "comments": 9,
-      "source": "teletext.mb21.co.uk"
-    },
-    {
-      "title": "Post-Millennium Problem 1",
-      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-      "score": 54,
-      "comments": 7,
-      "source": "johncarlosbaez.wordpress.com"
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "score": 7,
+      "comments": 0,
+      "source": "mindstalk.net"
     },
     {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
-      "score": 537,
-      "comments": 179,
+      "score": 603,
+      "comments": 197,
       "source": "grugbrain.dev"
     },
     {
-      "title": "Found a backdoor on my NixOS laptop",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "score": 465,
-      "comments": 365,
-      "source": "discourse.nixos.org"
-    },
-    {
-      "title": "Hy4.1 Flash",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "score": 77,
-      "comments": 8,
-      "source": "github.com"
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "score": 100,
+      "comments": 37,
+      "source": "nautil.us"
     },
     {
       "title": "A proposal for a new KDE design system",
       "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "score": 51,
-      "comments": 29,
+      "score": 130,
+      "comments": 76,
       "source": "thelibre.news"
     },
     {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "url": "https://heartofthelake.art/",
-      "score": 14,
-      "comments": 9,
-      "source": "heartofthelake.art"
-    },
-    {
-      "title": "Why does England have green belts?",
-      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-      "score": 24,
-      "comments": 7,
-      "source": "worksinprogress.co"
-    },
-    {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "score": 52,
-      "comments": 14,
-      "source": "rejigged.app"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "score": 29,
-      "comments": 1,
-      "source": "developers.googleblog.com"
-    },
-    {
-      "title": "What makes a quantum programming language?",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "score": 31,
-      "comments": 6,
-      "source": "abhamra.com"
-    },
-    {
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "score": 110,
-      "comments": 59,
-      "source": "typesafe.ai"
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "score": 153,
+      "comments": 80,
+      "source": "austinhenley.com"
     },
     {
       "title": "C-Portify: USB-B to USB-C conversion kit",
       "url": "https://github.com/1c3d1v3r/C-Portify",
-      "score": 79,
-      "comments": 14,
+      "score": 168,
+      "comments": 37,
       "source": "github.com"
+    },
+    {
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "score": 83,
+      "comments": 16,
+      "source": "dolphin-emu.org"
+    },
+    {
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "score": 121,
+      "comments": 50,
+      "source": "johncarlosbaez.wordpress.com"
     },
     {
       "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
       "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-      "score": 23,
-      "comments": 4,
+      "score": 81,
+      "comments": 11,
       "source": "youtube.com"
+    },
+    {
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "score": 58,
+      "comments": 14,
+      "source": "teletext.mb21.co.uk"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "score": 27,
+      "comments": 2,
+      "source": "bair.berkeley.edu"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "score": 543,
+      "comments": 431,
+      "source": "discourse.nixos.org"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "score": 268,
+      "comments": 153,
+      "source": "twitter.com"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "score": 57,
+      "comments": 2,
+      "source": "developers.googleblog.com"
     },
     {
       "title": "A V.92 software modem that connects to real modems, plus the BBS",
       "url": "https://github.com/D-Modem",
-      "score": 26,
-      "comments": 9,
+      "score": 59,
+      "comments": 12,
+      "source": "github.com"
+    },
+    {
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "score": 131,
+      "comments": 38,
+      "source": "github.com"
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "score": 88,
+      "comments": 80,
+      "source": "ytimesy.com"
+    },
+    {
+      "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "score": 74,
+      "comments": 10,
       "source": "github.com"
     },
     {
       "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
       "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-      "score": 106,
-      "comments": 36,
+      "score": 147,
+      "comments": 55,
       "source": "github.com"
-    },
-    {
-      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
-      "url": "https://progklub.si/news/programmable-christmas-tree/",
-      "score": 27,
-      "comments": 4,
-      "source": "progklub.si"
-    },
-    {
-      "title": "Show HN: Zr \u2013 Ruby compiler written in Ruby",
-      "url": "https://github.com/ryanseys/zr",
-      "score": 4,
-      "comments": 0,
-      "source": "github.com"
-    },
-    {
-      "title": "Show HN: Microsprite \u2013 Pixel art editor with Godot/Phaser export and MCP",
-      "url": "https://microsprite.com/",
-      "score": 41,
-      "comments": 12,
-      "source": "microsprite.com"
     }
   ],
   "security": [
