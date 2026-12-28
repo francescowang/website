@@ -1,214 +1,200 @@
 {
   "tech": [
     {
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 272,
-      "comments": 120,
-      "source": "axxzywastaken.github.io"
+      "title": "OpenSSH 10.7 Released",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 182,
+      "comments": 25,
+      "source": "openssh.org"
     },
     {
-      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "score": 185,
+      "comments": 96,
+      "source": "somebodygpt.com"
+    },
+    {
+      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "score": 384,
+      "comments": 92,
+      "source": "twitter.com"
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "score": 74,
+      "comments": 9,
+      "source": "events.ccc.de"
+    },
+    {
+      "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 41,
-      "comments": 5,
+      "score": 616,
+      "comments": 144,
       "source": "historians.org"
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1231,
-      "comments": 554,
-      "source": "joshstrange.com"
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "score": 66,
+      "comments": 19,
+      "source": "fastapi.tiangolo.com"
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "score": 100,
-      "comments": 40,
-      "source": "status.ansible.community"
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "score": 25,
+      "comments": 11,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 648,
+      "comments": 328,
+      "source": "axxzywastaken.github.io"
+    },
+    {
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "score": 124,
+      "comments": 47,
+      "source": "andyrdt.com"
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "score": 118,
+      "comments": 34,
+      "source": "nethack.org"
+    },
+    {
+      "title": "Why you can't get into big marathons anymore",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "score": 5,
+      "comments": 10,
+      "source": "cannyrun.com"
+    },
+    {
+      "title": "Fsend \u2013 Computer-to-computer file transfer",
+      "url": "https://github.com/polius/fsend",
+      "score": 36,
+      "comments": 23,
+      "source": "github.com"
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "score": 184,
+      "comments": 60,
+      "source": "sciencedaily.com"
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 176,
+      "comments": 14,
+      "source": "it.arizona.edu"
+    },
+    {
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "score": 55,
+      "comments": 11,
+      "source": "corlin.io"
     },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 445,
-      "comments": 121,
+      "score": 2049,
+      "comments": 575,
       "source": "twitter.com"
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 68,
-      "comments": 38,
-      "source": "royalsociety.org"
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "score": 11,
+      "comments": 1,
+      "source": "github.com"
+    },
+    {
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "score": 314,
+      "comments": 288,
+      "source": "ivysly.com"
+    },
+    {
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "score": 36,
+      "comments": 7,
+      "source": "david.alvarezrosa.com"
+    },
+    {
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "score": 125,
+      "comments": 9,
+      "source": "blog.hboeck.de"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 197,
+      "comments": 83,
+      "source": "status.ansible.community"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 513,
-      "comments": 92,
+      "score": 617,
+      "comments": 106,
       "source": "chunkofcoal.com"
     },
     {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 53,
-      "comments": 14,
-      "source": "echo.ls"
+      "title": "Simulating audio effects with SPICE (2013)",
+      "url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+      "score": 11,
+      "comments": 0,
+      "source": "hforsten.com"
     },
     {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "score": 45,
-      "comments": 23,
-      "source": "arxiv.org"
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1582,
+      "comments": 658,
+      "source": "joshstrange.com"
     },
     {
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
-      "score": 54,
-      "comments": 28,
-      "source": "dynomight.net"
+      "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "score": 61,
+      "comments": 5,
+      "source": "theguardian.com"
     },
     {
-      "title": "My Little Software Factory",
-      "url": "https://obryant.dev/p/little-software-factory/",
-      "score": 15,
-      "comments": 4,
-      "source": "obryant.dev"
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 576,
-      "comments": 176,
-      "source": "eprint.iacr.org"
-    },
-    {
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "score": 6,
-      "comments": 1,
-      "source": "chord.xerus.ai"
-    },
-    {
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "score": 24,
-      "comments": 4,
-      "source": "github.com"
-    },
-    {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 144,
-      "comments": 40,
-      "source": "blog.sigfpe.com"
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 166,
+      "comments": 117,
+      "source": "royalsociety.org"
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 355,
-      "comments": 74,
+      "score": 414,
+      "comments": 86,
       "source": "tinyapps.org"
     },
     {
-      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
-      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-      "score": 14,
-      "comments": 0,
-      "source": "spectrum.ieee.org"
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 378,
-      "comments": 300,
-      "source": "epoch.ai"
-    },
-    {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 238,
-      "comments": 110,
-      "source": "events.ccc.de"
-    },
-    {
-      "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
-      "url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
-      "score": 6,
-      "comments": 6,
-      "source": "xxcancel.com"
-    },
-    {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 479,
-      "comments": 193,
-      "source": "asahilinux.org"
-    },
-    {
-      "title": "The Fate of Classics",
-      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-      "score": 4,
-      "comments": 1,
-      "source": "acoup.blog"
-    },
-    {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "score": 332,
-      "comments": 129,
-      "source": "sciencedaily.com"
-    },
-    {
-      "title": "The Art and Architecture of the Temporary Barricade (2016)",
-      "url": "https://placesjournal.org/article/architecture-of-barricades/",
-      "score": 6,
-      "comments": 0,
-      "source": "placesjournal.org"
-    },
-    {
-      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-      "score": 36,
-      "comments": 0,
-      "source": "runtimenotes.com"
-    },
-    {
-      "title": "How to make atomically precise materials",
-      "url": "https://playground.thrice.me/mbe/",
-      "score": 7,
-      "comments": 0,
-      "source": "playground.thrice.me"
-    },
-    {
-      "title": "I built a camera lens that works like the human eye [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 156,
-      "comments": 16,
-      "source": "youtube.com"
-    },
-    {
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "score": 69,
-      "comments": 15,
-      "source": "jbkempf.com"
-    },
-    {
-      "title": "Frequency Modulation Synthesis",
-      "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-      "score": 52,
-      "comments": 1,
-      "source": "blog.spencersalazar.com"
-    },
-    {
-      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "score": 325,
-      "comments": 176,
-      "source": "pulitzercenter.org"
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "score": 134,
+      "comments": 12,
+      "source": "epbarger.github.io"
     }
   ],
   "security": [
