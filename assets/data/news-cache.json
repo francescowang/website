@@ -1,207 +1,214 @@
 {
   "tech": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 272,
+      "comments": 120,
+      "source": "axxzywastaken.github.io"
+    },
+    {
+      "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 41,
+      "comments": 5,
+      "source": "historians.org"
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 554,
-      "comments": 233,
+      "score": 1231,
+      "comments": 554,
       "source": "joshstrange.com"
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "score": 100,
+      "comments": 40,
+      "source": "status.ansible.community"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 445,
+      "comments": 121,
+      "source": "twitter.com"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "score": 68,
+      "comments": 38,
+      "source": "royalsociety.org"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 348,
-      "comments": 64,
+      "score": 513,
+      "comments": 92,
       "source": "chunkofcoal.com"
     },
     {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 301,
-      "comments": 216,
-      "source": "epoch.ai"
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "score": 53,
+      "comments": 14,
+      "source": "echo.ls"
     },
     {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 44,
-      "comments": 14,
-      "source": "blog.sigfpe.com"
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "score": 45,
+      "comments": 23,
+      "source": "arxiv.org"
+    },
+    {
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "score": 54,
+      "comments": 28,
+      "source": "dynomight.net"
+    },
+    {
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "score": 15,
+      "comments": 4,
+      "source": "obryant.dev"
     },
     {
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 487,
-      "comments": 156,
+      "score": 576,
+      "comments": 176,
       "source": "eprint.iacr.org"
     },
     {
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "score": 177,
-      "comments": 85,
-      "source": "events.ccc.de"
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "score": 6,
+      "comments": 1,
+      "source": "chord.xerus.ai"
+    },
+    {
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "score": 24,
+      "comments": 4,
+      "source": "github.com"
+    },
+    {
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "score": 144,
+      "comments": 40,
+      "source": "blog.sigfpe.com"
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 269,
-      "comments": 49,
+      "score": 355,
+      "comments": 74,
       "source": "tinyapps.org"
     },
     {
-      "title": "New stool test detects 90% of colorectal cancer cases",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-      "score": 142,
-      "comments": 52,
-      "source": "sciencedaily.com"
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+      "score": 14,
+      "comments": 0,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 378,
+      "comments": 300,
+      "source": "epoch.ai"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "score": 238,
+      "comments": 110,
+      "source": "events.ccc.de"
+    },
+    {
+      "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
+      "url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "score": 6,
+      "comments": 6,
+      "source": "xxcancel.com"
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 405,
-      "comments": 168,
+      "score": 479,
+      "comments": 193,
       "source": "asahilinux.org"
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "score": 83,
-      "comments": 29,
-      "source": "ft.com"
+      "title": "The Fate of Classics",
+      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+      "score": 4,
+      "comments": 1,
+      "source": "acoup.blog"
     },
     {
-      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-      "score": 53,
-      "comments": 3,
-      "source": "media.ccc.de"
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "score": 332,
+      "comments": 129,
+      "source": "sciencedaily.com"
     },
     {
-      "title": "Predictive store forwarding on Zen 3",
-      "url": "https://hexrat.cc/pages/blog/2026_12_23",
-      "score": 42,
-      "comments": 7,
-      "source": "hexrat.cc"
+      "title": "The Art and Architecture of the Temporary Barricade (2016)",
+      "url": "https://placesjournal.org/article/architecture-of-barricades/",
+      "score": 6,
+      "comments": 0,
+      "source": "placesjournal.org"
     },
     {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "score": 304,
-      "comments": 82,
-      "source": "sylvestre.dev"
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "score": 36,
+      "comments": 0,
+      "source": "runtimenotes.com"
+    },
+    {
+      "title": "How to make atomically precise materials",
+      "url": "https://playground.thrice.me/mbe/",
+      "score": 7,
+      "comments": 0,
+      "source": "playground.thrice.me"
+    },
+    {
+      "title": "I built a camera lens that works like the human eye [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "score": 156,
+      "comments": 16,
+      "source": "youtube.com"
     },
     {
       "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
       "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-      "score": 13,
-      "comments": 2,
+      "score": 69,
+      "comments": 15,
       "source": "jbkempf.com"
-    },
-    {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 96,
-      "comments": 33,
-      "source": "github.com"
-    },
-    {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 556,
-      "comments": 45,
-      "source": "media.mit.edu"
-    },
-    {
-      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "score": 254,
-      "comments": 120,
-      "source": "pulitzercenter.org"
-    },
-    {
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 245,
-      "comments": 49,
-      "source": "jbkempf.com"
-    },
-    {
-      "title": "The anime girl blocking bots from websites",
-      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-      "score": 57,
-      "comments": 72,
-      "source": "keyspace.blog"
     },
     {
       "title": "Frequency Modulation Synthesis",
       "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
-      "score": 8,
-      "comments": 0,
+      "score": 52,
+      "comments": 1,
       "source": "blog.spencersalazar.com"
     },
     {
-      "title": "Windows 3.1 source code leaked",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "score": 99,
-      "comments": 18,
-      "source": "osnews.com"
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 207,
-      "comments": 392,
-      "source": "bsos.umd.edu"
-    },
-    {
-      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
-      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
-      "score": 123,
-      "comments": 13,
-      "source": "youtube.com"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 465,
-      "comments": 237,
-      "source": "nippon.com"
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "score": 159,
-      "comments": 78,
-      "source": "saasmag.com"
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 159,
-      "comments": 186,
-      "source": "deepmind.google"
-    },
-    {
-      "title": "The Vindication of Ernst Mach?",
-      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-      "score": 11,
-      "comments": 2,
-      "source": "aeon.co"
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "score": 180,
-      "comments": 47,
-      "source": "dither-lang.netlify.app"
-    },
-    {
-      "title": "How Does the P-85 EPiano2 Bark?",
-      "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
-      "score": 23,
-      "comments": 3,
-      "source": "jefftk.com"
+      "title": "He was one of the world\u2019s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "score": 325,
+      "comments": 176,
+      "source": "pulitzercenter.org"
     }
   ],
   "security": [
