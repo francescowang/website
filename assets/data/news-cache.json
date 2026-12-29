@@ -1,214 +1,207 @@
 {
   "tech": [
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "score": 316,
-      "comments": 187,
-      "source": "notebookcheck.net"
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 467,
+      "comments": 140,
+      "source": "wakefield.co"
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 46,
-      "comments": 15,
+      "score": 1427,
+      "comments": 731,
       "source": "blog.google"
     },
     {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "url": "https://github.com/constantterm/gln/tree/main",
-      "score": 42,
-      "comments": 6,
-      "source": "github.com"
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "score": 503,
+      "comments": 211,
+      "source": "380kv.eu"
     },
     {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-      "score": 60,
-      "comments": 5,
-      "source": "thinkingmachines.ai"
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "score": 79,
+      "comments": 3,
+      "source": "mainichi.jp"
     },
     {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "score": 136,
-      "comments": 38,
-      "source": "news.txst.edu"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 900,
-      "comments": 645,
-      "source": "support.claude.com"
-    },
-    {
-      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
-      "url": "https://github.com/constantterm/gln",
-      "score": 60,
-      "comments": 17,
-      "source": "github.com"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "score": 248,
-      "comments": 91,
-      "source": "theverge.com"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "score": 512,
-      "comments": 175,
-      "source": "openuncensored.com"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 770,
-      "comments": 354,
-      "source": "fredgao.com"
-    },
-    {
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "score": 913,
-      "comments": 153,
-      "source": "github.com"
-    },
-    {
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "score": 49,
-      "comments": 10,
-      "source": "github.com"
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 530,
-      "comments": 193,
-      "source": "publicdomainreview.org"
-    },
-    {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "score": 297,
-      "comments": 59,
-      "source": "stratosphereips.org"
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 624,
-      "comments": 176,
-      "source": "lava.security"
-    },
-    {
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "score": 281,
-      "comments": 106,
-      "source": "yanirnulman.com"
-    },
-    {
-      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-      "url": "https://iamtechartist.com/medical-imaging/",
-      "score": 67,
-      "comments": 35,
-      "source": "iamtechartist.com"
-    },
-    {
-      "title": "Gratitude in the Time of Private Equity",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "score": 129,
-      "comments": 55,
-      "source": "zeldman.com"
-    },
-    {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "score": 1888,
-      "comments": 471,
-      "source": "de-claude.net"
-    },
-    {
-      "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
-      "url": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
-      "score": 4,
-      "comments": 0,
-      "source": "royalsocietypublishing.org"
-    },
-    {
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
-      "score": 128,
-      "comments": 75,
-      "source": "yespress.io"
-    },
-    {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 1051,
-      "comments": 348,
-      "source": "github.com"
-    },
-    {
-      "title": "ESPC386: An ESP32-Powered PC Emulator",
-      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-      "score": 53,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "score": 107,
       "comments": 16,
-      "source": "unixism.net"
+      "source": "openwall.com"
     },
     {
-      "title": "Sinclair's Mysterious Japanese Laptop",
-      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
-      "score": 45,
-      "comments": 12,
-      "source": "nemanjatrifunovic.substack.com"
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "score": 112,
+      "comments": 41,
+      "source": "media.ccc.de"
     },
     {
-      "title": "rm -rf /usr (2011)",
-      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-      "score": 129,
-      "comments": 60,
-      "source": "github.com"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 915,
-      "comments": 409,
-      "source": "lwn.net"
-    },
-    {
-      "title": "Milk and Cookies: An Abstract Algebra",
-      "url": "https://xorvoid.com/milk_and_cookies.html",
-      "score": 56,
+      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "score": 26,
       "comments": 4,
-      "source": "xorvoid.com"
+      "source": "shkspr.mobi"
     },
     {
-      "title": "Mosquito biting preferences at a large music festival",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "score": 226,
-      "comments": 125,
-      "source": "journals.plos.org"
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "score": 39,
+      "comments": 7,
+      "source": "hkattelu.com"
     },
     {
-      "title": "Lockfree Programming: A Mental Model",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "score": 185,
-      "comments": 53,
-      "source": "xorvoid.com"
+      "title": "EWM \u2013 Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "score": 77,
+      "comments": 4,
+      "source": "codeberg.org"
     },
     {
-      "title": "32Silicon \u2013 Run 32-bit Mac apps on Apple Silicon without Rosetta",
-      "url": "https://github.com/JacksonDam/32Silicon",
-      "score": 52,
-      "comments": 17,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 410,
+      "comments": 108,
       "source": "github.com"
+    },
+    {
+      "title": "String operations are evil, pick a better data structure instead",
+      "url": "https://boppreh.com/strings",
+      "score": 20,
+      "comments": 4,
+      "source": "boppreh.com"
+    },
+    {
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "score": 56,
+      "comments": 15,
+      "source": "tech.marksblogg.com"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "score": 24,
+      "comments": 10,
+      "source": "serce.me"
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "score": 289,
+      "comments": 96,
+      "source": "boingboing.net"
+    },
+    {
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "url": "https://blog.magnolia-ca.eu/signer/",
+      "score": 29,
+      "comments": 0,
+      "source": "blog.magnolia-ca.eu"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "score": 221,
+      "comments": 24,
+      "source": "media.ccc.de"
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "score": 20,
+      "comments": 3,
+      "source": "theblazehen.github.io"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "score": 273,
+      "comments": 193,
+      "source": "github.com"
+    },
+    {
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "score": 46,
+      "comments": 9,
+      "source": "pentester.ca"
+    },
+    {
+      "title": "REMspace founder Michael Raduga's experiments with lucid dreaming",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
+      "score": 15,
+      "comments": 2,
+      "source": "missionlocal.org"
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "score": 42,
+      "comments": 25,
+      "source": "melb.now"
+    },
+    {
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "score": 13,
+      "comments": 0,
+      "source": "crowdhailer.me"
+    },
+    {
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "score": 15,
+      "comments": 3,
+      "source": "github.com"
+    },
+    {
+      "title": "I have been working on P vs. NP for 35 years",
+      "url": "https://twitter.com/LH/status/2137695738570449094",
+      "score": 78,
+      "comments": 48,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Simulation of Gravitation",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "score": 12,
+      "comments": 0,
+      "source": "wedesoft.de"
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "score": 23,
+      "comments": 5,
+      "source": "john-leitch.github.io"
+    },
+    {
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "score": 12,
+      "comments": 0,
+      "source": "snowflake.com"
+    },
+    {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "score": 120,
+      "comments": 12,
+      "source": "github.com"
+    },
+    {
+      "title": "NTP Pool: Overserved and underserved countries",
+      "url": "https://news.ntppool.org/2026/12/country-capacity/",
+      "score": 24,
+      "comments": 4,
+      "source": "news.ntppool.org"
     }
   ],
   "security": [
