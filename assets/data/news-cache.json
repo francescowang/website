@@ -1,200 +1,200 @@
 {
   "tech": [
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 1212,
-      "comments": 534,
-      "source": "wakefield.co"
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 60,
+      "comments": 6,
+      "source": "csrc.nist.gov"
     },
     {
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "url": "https://danluu.com/nothing-works/",
-      "score": 56,
-      "comments": 32,
-      "source": "danluu.com"
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 808,
+      "comments": 401,
+      "source": "ladybird.org"
     },
     {
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 109,
-      "comments": 71,
-      "source": "adriankrebs.ch"
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "score": 75,
+      "comments": 10,
+      "source": "metzdowd.com"
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "score": 109,
-      "comments": 39,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 609,
+      "comments": 129,
+      "source": "jonathanlhuang.com"
+    },
+    {
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 36,
+      "comments": 7,
+      "source": "nickdrozd.github.io"
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 249,
+      "comments": 86,
+      "source": "chrs.wales"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "score": 264,
+      "comments": 162,
+      "source": "chuck.is"
+    },
+    {
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 333,
+      "comments": 111,
+      "source": "github.com"
+    },
+    {
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "score": 7,
+      "comments": 0,
+      "source": "xeiaso.net"
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "score": 85,
+      "comments": 18,
+      "source": "nsa.gov"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "score": 13,
+      "comments": 1,
       "source": "arxiv.org"
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "score": 168,
-      "comments": 63,
-      "source": "trinkle23897.github.io"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 776,
-      "comments": 303,
-      "source": "twitter.com"
-    },
-    {
-      "title": "The end of coding, and the beginning of doing",
-      "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
-      "score": 23,
-      "comments": 18,
-      "source": "pointlessramblings.com"
-    },
-    {
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "score": 805,
-      "comments": 371,
-      "source": "380kv.eu"
-    },
-    {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "score": 315,
-      "comments": 26,
-      "source": "krebsonsecurity.com"
-    },
-    {
-      "title": "Ttf.wtf \u2013 Lying with Ligatures",
-      "url": "https://ttf.wtf/",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
       "score": 64,
-      "comments": 32,
-      "source": "ttf.wtf"
+      "comments": 35,
+      "source": "tgk.dev"
     },
     {
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "score": 342,
-      "comments": 54,
-      "source": "mainichi.jp"
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "score": 72,
+      "comments": 49,
+      "source": "massr.net"
     },
     {
-      "title": "The next wave of software innovation will come from removing layers",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "score": 330,
-      "comments": 203,
-      "source": "serce.me"
+      "title": "My Dinner with Rasputin (1924)",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "score": 45,
+      "comments": 15,
+      "source": "longreads.com"
+    },
+    {
+      "title": "Past Imperfect: The art of telling the full story",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "score": 33,
+      "comments": 5,
+      "source": "yalereview.org"
+    },
+    {
+      "title": "A list of websites that are closed for the holidays",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "score": 360,
+      "comments": 212,
+      "source": "adriankrebs.ch"
+    },
+    {
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "score": 5,
+      "comments": 0,
+      "source": "rgsilva.com"
     },
     {
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 50,
-      "comments": 9,
+      "score": 153,
+      "comments": 53,
       "source": "fractalfir.github.io"
     },
     {
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "score": 223,
-      "comments": 183,
-      "source": "reddit.com"
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "score": 95,
+      "comments": 73,
+      "source": "reptilis.net"
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1702,
-      "comments": 855,
-      "source": "blog.google"
+      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "score": 45,
+      "comments": 21,
+      "source": "strict.ai"
     },
     {
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "score": 76,
-      "comments": 37,
-      "source": "0fps.net"
+      "title": "Why Copenhagen is the coolest place to knit",
+      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+      "score": 22,
+      "comments": 19,
+      "source": "ft.com"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "score": 557,
-      "comments": 140,
-      "source": "github.com"
-    },
-    {
-      "title": "A \u00a36 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "score": 180,
-      "comments": 40,
-      "source": "shkspr.mobi"
-    },
-    {
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "score": 219,
-      "comments": 101,
-      "source": "john-leitch.github.io"
-    },
-    {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "score": 263,
-      "comments": 41,
-      "source": "openwall.com"
-    },
-    {
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "score": 238,
-      "comments": 144,
-      "source": "media.ccc.de"
-    },
-    {
-      "title": "String operations are evil",
-      "url": "https://boppreh.com/strings",
-      "score": 212,
-      "comments": 106,
-      "source": "boppreh.com"
-    },
-    {
-      "title": "The Usefulness of Useless Knowledge (1939)",
-      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
-      "score": 65,
-      "comments": 12,
-      "source": "ias.edu"
-    },
-    {
-      "title": "Troomi: \u201cMilitary-grade security\u201d for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "score": 231,
-      "comments": 79,
-      "source": "pentester.ca"
-    },
-    {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "score": 4,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "score": 7,
       "comments": 1,
-      "source": "nytimes.com"
-    },
-    {
-      "title": "1986: Email \u2013 The Perfect Tech for the Jet Set \u2013 Micro Live \u2013 BBC Archives",
-      "url": "https://www.youtube.com/watch?v=JqJ159pngY8",
-      "score": 6,
-      "comments": 0,
-      "source": "youtube.com"
-    },
-    {
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 147,
-      "comments": 38,
-      "source": "github.com"
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "score": 282,
-      "comments": 38,
       "source": "media.ccc.de"
+    },
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "score": 96,
+      "comments": 143,
+      "source": "economist.com"
+    },
+    {
+      "title": "Why you can't have more than 2,322,868 similarly\u2010named files in a Windows dir",
+      "url": "https://dreamstation.systems/personal/win83names.html",
+      "score": 67,
+      "comments": 21,
+      "source": "dreamstation.systems"
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "score": 168,
+      "comments": 49,
+      "source": "media.ccc.de"
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "score": 204,
+      "comments": 54,
+      "source": "support.withings.com"
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "score": 492,
+      "comments": 267,
+      "source": "washingtonpost.com"
+    },
+    {
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "score": 163,
+      "comments": 109,
+      "source": "nytimes.com"
     }
   ],
   "security": [
