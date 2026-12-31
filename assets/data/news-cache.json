@@ -3,197 +3,204 @@
     {
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 60,
-      "comments": 6,
+      "score": 436,
+      "comments": 271,
       "source": "csrc.nist.gov"
     },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 808,
-      "comments": 401,
+      "score": 1019,
+      "comments": 480,
       "source": "ladybird.org"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "score": 75,
-      "comments": 10,
-      "source": "metzdowd.com"
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "score": 86,
+      "comments": 32,
+      "source": "computerplease.dev"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 609,
-      "comments": 129,
+      "score": 867,
+      "comments": 185,
       "source": "jonathanlhuang.com"
     },
     {
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 36,
-      "comments": 7,
-      "source": "nickdrozd.github.io"
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "score": 261,
+      "comments": 119,
+      "source": "independent.co.uk"
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "score": 249,
-      "comments": 86,
-      "source": "chrs.wales"
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "score": 263,
+      "comments": 66,
+      "source": "reddit.com"
     },
     {
       "title": "Down the USB-C rabbit hole",
       "url": "https://chuck.is/usb-c/",
-      "score": 264,
-      "comments": 162,
+      "score": 366,
+      "comments": 224,
       "source": "chuck.is"
+    },
+    {
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "score": 135,
+      "comments": 43,
+      "source": "nickdrozd.github.io"
     },
     {
       "title": "Shrooms.md \u2013 recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 333,
-      "comments": 111,
+      "score": 465,
+      "comments": 145,
       "source": "github.com"
     },
     {
-      "title": "How to Install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "score": 7,
-      "comments": 0,
-      "source": "xeiaso.net"
-    },
-    {
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "score": 85,
-      "comments": 18,
-      "source": "nsa.gov"
-    },
-    {
-      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
-      "url": "https://arxiv.org/abs/2612.40127",
-      "score": 13,
-      "comments": 1,
-      "source": "arxiv.org"
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "url": "https://www.tgk.dev/",
-      "score": 64,
-      "comments": 35,
-      "source": "tgk.dev"
-    },
-    {
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "score": 72,
-      "comments": 49,
-      "source": "massr.net"
-    },
-    {
-      "title": "My Dinner with Rasputin (1924)",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "score": 45,
-      "comments": 15,
-      "source": "longreads.com"
-    },
-    {
-      "title": "Past Imperfect: The art of telling the full story",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "score": 33,
-      "comments": 5,
-      "source": "yalereview.org"
-    },
-    {
-      "title": "A list of websites that are closed for the holidays",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 360,
-      "comments": 212,
-      "source": "adriankrebs.ch"
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "score": 98,
+      "comments": 39,
+      "source": "blog.ofdisorder.de"
     },
     {
       "title": "Running Windows NT on a PlayStation 2",
       "url": "https://rgsilva.com/blog/ps2-nt/",
-      "score": 5,
-      "comments": 0,
+      "score": 64,
+      "comments": 41,
       "source": "rgsilva.com"
     },
     {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 153,
-      "comments": 53,
-      "source": "fractalfir.github.io"
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "score": 73,
+      "comments": 25,
+      "source": "twitter.com"
     },
     {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "score": 95,
+      "title": "What's Under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "score": 36,
+      "comments": 17,
+      "source": "priyavr.at"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "score": 363,
+      "comments": 139,
+      "source": "chrs.wales"
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "score": 5,
+      "comments": 0,
+      "source": "declauding.org"
+    },
+    {
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "score": 75,
+      "comments": 33,
+      "source": "xeiaso.net"
+    },
+    {
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "url": "https://github.com/dndx/phantun",
+      "score": 11,
+      "comments": 1,
+      "source": "github.com"
+    },
+    {
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "score": 139,
       "comments": 73,
-      "source": "reptilis.net"
+      "source": "tgk.dev"
     },
     {
-      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "score": 45,
-      "comments": 21,
-      "source": "strict.ai"
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "score": 83,
+      "comments": 13,
+      "source": "theguardian.com"
     },
     {
-      "title": "Why Copenhagen is the coolest place to knit",
-      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-      "score": 22,
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "score": 41,
       "comments": 19,
-      "source": "ft.com"
+      "source": "core77.com"
     },
     {
       "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
       "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 7,
-      "comments": 1,
+      "score": 70,
+      "comments": 8,
       "source": "media.ccc.de"
     },
     {
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "score": 96,
-      "comments": 143,
-      "source": "economist.com"
-    },
-    {
-      "title": "Why you can't have more than 2,322,868 similarly\u2010named files in a Windows dir",
-      "url": "https://dreamstation.systems/personal/win83names.html",
-      "score": 67,
-      "comments": 21,
-      "source": "dreamstation.systems"
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "score": 180,
+      "comments": 57,
+      "source": "fractalfir.github.io"
     },
     {
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "score": 168,
-      "comments": 49,
+      "score": 187,
+      "comments": 53,
       "source": "media.ccc.de"
     },
     {
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "score": 204,
-      "comments": 54,
-      "source": "support.withings.com"
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "score": 73,
+      "comments": 32,
+      "source": "streaming.media.ccc.de"
     },
     {
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "score": 492,
-      "comments": 267,
-      "source": "washingtonpost.com"
+      "title": "Who gets the moon's radio spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "score": 80,
+      "comments": 56,
+      "source": "spectrum.ieee.org"
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "score": 287,
+      "comments": 238,
+      "source": "lawcommentary.com"
+    },
+    {
+      "title": "Marjorie Rice\u2019s Secret Pentagons (2017)",
+      "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+      "score": 41,
+      "comments": 3,
+      "source": "quantamagazine.org"
     },
     {
       "title": "A rare portrait of the newsroom on the night the Titanic sank",
       "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "score": 163,
-      "comments": 109,
+      "score": 172,
+      "comments": 121,
+      "source": "nytimes.com"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 488,
+      "comments": 402,
       "source": "nytimes.com"
     }
   ],
