@@ -1,186 +1,193 @@
 {
   "tech": [
     {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 406,
+      "comments": 84,
+      "source": "river.ai"
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 673,
-      "comments": 258,
+      "score": 539,
+      "comments": 518,
       "source": "github.com"
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "score": 19,
+      "comments": 3,
+      "source": "historyproblems.com"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 36,
+      "comments": 13,
+      "source": "science.org"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 473,
+      "comments": 337,
+      "source": "spacexsi.com"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 1236,
+      "comments": 439,
+      "source": "mooth.ai"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "score": 199,
+      "comments": 86,
+      "source": "twitter.com"
+    },
+    {
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "score": 40,
+      "comments": 8,
+      "source": "csb.gov"
+    },
+    {
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "score": 10,
+      "comments": 0,
+      "source": "alexalejandre.com"
+    },
+    {
+      "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
+      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "score": 23,
+      "comments": 6,
+      "source": "atlasobscura.com"
+    },
+    {
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "score": 135,
+      "comments": 37,
+      "source": "nimony.org"
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "score": 79,
+      "comments": 11,
+      "source": "orlp.net"
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "score": 234,
+      "comments": 142,
+      "source": "wwws.nightwatchcybersecurity.com"
     },
     {
       "title": "Performance Prompts",
       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 48,
-      "comments": 7,
+      "score": 287,
+      "comments": 50,
       "source": "brendangregg.com"
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 123,
-      "comments": 34,
-      "source": "f-droid.org"
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "score": 164,
+      "comments": 74,
+      "source": "lwn.net"
     },
     {
-      "title": "ARTEX attacks and how to stop them",
-      "url": "https://stopartex.com/ttps",
-      "score": 72,
-      "comments": 49,
-      "source": "stopartex.com"
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 124,
+      "comments": 90,
+      "source": "petapixel.com"
     },
     {
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 634,
-      "comments": 387,
-      "source": "csrc.nist.gov"
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1211,
-      "comments": 559,
-      "source": "ladybird.org"
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 298,
-      "comments": 294,
-      "source": "tamilguardian.com"
-    },
-    {
-      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "score": 97,
-      "comments": 20,
-      "source": "github.com"
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "score": 110,
-      "comments": 14,
-      "source": "fedia.io"
-    },
-    {
-      "title": "Dark Magic with Matrix",
-      "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-      "score": 34,
-      "comments": 7,
-      "source": "nijho.lt"
-    },
-    {
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "score": 275,
-      "comments": 83,
-      "source": "computerplease.dev"
-    },
-    {
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "score": 338,
-      "comments": 116,
-      "source": "symbolic.software"
-    },
-    {
-      "title": "Shrooms.md \u2013 recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 635,
-      "comments": 178,
-      "source": "github.com"
-    },
-    {
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "score": 221,
-      "comments": 108,
-      "source": "blog.ofdisorder.de"
-    },
-    {
-      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "score": 23,
-      "comments": 9,
-      "source": "gnu.org"
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "score": 471,
-      "comments": 274,
-      "source": "chuck.is"
-    },
-    {
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "score": 135,
-      "comments": 48,
-      "source": "core77.com"
-    },
-    {
-      "title": "Show HN: Night Photography Planner",
-      "url": "https://starposure.com/",
-      "score": 32,
-      "comments": 4,
-      "source": "starposure.com"
-    },
-    {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "score": 145,
-      "comments": 46,
-      "source": "reclaimthenet.org"
-    },
-    {
-      "title": "Transforming Fanfiction: Enriched Metadata for Fanfiction about Greek Myth [pdf]",
-      "url": "https://openhumanitiesdata.metajnl.com/articles/690/files/6b32469b244bb.pdf",
-      "score": 3,
-      "comments": 0,
-      "source": "openhumanitiesdata.metajnl.com"
-    },
-    {
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "score": 188,
-      "comments": 57,
-      "source": "nickdrozd.github.io"
-    },
-    {
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "score": 211,
-      "comments": 67,
-      "source": "fractalfir.github.io"
-    },
-    {
-      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-      "score": 139,
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "score": 114,
       "comments": 25,
       "source": "media.ccc.de"
     },
     {
-      "title": "Vegetables are now half as nutritious than 60 years ago?",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "score": 434,
-      "comments": 206,
-      "source": "independent.co.uk"
+      "title": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "score": 8,
+      "comments": 0,
+      "source": "fil-c.org"
     },
     {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 1083,
-      "comments": 230,
-      "source": "jonathanlhuang.com"
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 256,
+      "comments": 79,
+      "source": "f-droid.org"
     },
     {
-      "title": "Oooops they did it again [video]",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "score": 137,
-      "comments": 57,
-      "source": "streaming.media.ccc.de"
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 387,
+      "comments": 246,
+      "source": "finance.yahoo.com"
+    },
+    {
+      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
+      "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+      "score": 11,
+      "comments": 1,
+      "source": "modpagespeed.com"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "score": 4,
+      "comments": 0,
+      "source": "jonglage.net"
+    },
+    {
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "score": 106,
+      "comments": 61,
+      "source": "feistyduck.com"
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "score": 149,
+      "comments": 100,
+      "source": "ghuntley.com"
+    },
+    {
+      "title": "Simulation of Gravitation",
+      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+      "score": 44,
+      "comments": 6,
+      "source": "wedesoft.de"
+    },
+    {
+      "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
+      "url": "https://github.com/pgmesa/raxis",
+      "score": 45,
+      "comments": 2,
+      "source": "github.com"
+    },
+    {
+      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "score": 200,
+      "comments": 39,
+      "source": "github.com"
     }
   ],
   "security": [
