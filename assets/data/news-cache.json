@@ -1,193 +1,200 @@
 {
   "tech": [
     {
+      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 87,
+      "comments": 4,
+      "source": "thelastshelf.org"
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 406,
-      "comments": 84,
+      "score": 705,
+      "comments": 176,
       "source": "river.ai"
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "score": 18,
+      "comments": 1,
+      "source": "autodidacts.io"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "score": 24,
+      "comments": 0,
+      "source": "scitechdaily.com"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "score": 23,
+      "comments": 3,
+      "source": "sciencealert.com"
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 539,
-      "comments": 518,
+      "score": 770,
+      "comments": 596,
       "source": "github.com"
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "score": 20,
+      "comments": 0,
+      "source": "henrikkarlsson.xyz"
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "score": 48,
+      "comments": 28,
+      "source": "youtube.com"
     },
     {
       "title": "Open Problems in History",
       "url": "https://historyproblems.com/about",
-      "score": 19,
-      "comments": 3,
+      "score": 123,
+      "comments": 40,
       "source": "historyproblems.com"
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 36,
-      "comments": 13,
-      "source": "science.org"
     },
     {
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "score": 473,
-      "comments": 337,
+      "score": 833,
+      "comments": 603,
       "source": "spacexsi.com"
     },
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1236,
-      "comments": 439,
-      "source": "mooth.ai"
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "score": 43,
+      "comments": 7,
+      "source": "gavin.carothers.name"
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "score": 199,
-      "comments": 86,
-      "source": "twitter.com"
-    },
-    {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "score": 40,
-      "comments": 8,
-      "source": "csb.gov"
-    },
-    {
-      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
-      "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "score": 10,
+      "title": "The Art of Spying",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+      "score": 13,
       "comments": 0,
-      "source": "alexalejandre.com"
+      "source": "engelsbergideas.com"
     },
     {
-      "title": "Mating calls of black drum fish might be the source of Tampa\u2019s thumping bass",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "score": 23,
-      "comments": 6,
-      "source": "atlasobscura.com"
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "score": 76,
+      "comments": 30,
+      "source": "rose-hulman.edu"
     },
     {
-      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
-      "url": "https://nimony.org/version_6_0_0.html",
-      "score": 135,
-      "comments": 37,
-      "source": "nimony.org"
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "score": 7,
+      "comments": 0,
+      "source": "dave.cheney.net"
     },
     {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "score": 79,
-      "comments": 11,
-      "source": "orlp.net"
+      "title": "The Rest Is Noise",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "score": 17,
+      "comments": 2,
+      "source": "blog.coredump.cx"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 234,
-      "comments": 142,
-      "source": "wwws.nightwatchcybersecurity.com"
+      "title": "1950s television \u2013 6 channels, live streaming",
+      "url": "https://1950stelevision.com/",
+      "score": 12,
+      "comments": 3,
+      "source": "1950stelevision.com"
     },
     {
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "score": 287,
-      "comments": 50,
-      "source": "brendangregg.com"
-    },
-    {
-      "title": "Niri 26.12 Released",
-      "url": "https://lwn.net/Articles/1117144/",
-      "score": 164,
+      "title": "Why you can't get into big marathons anymore",
+      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+      "score": 30,
       "comments": 74,
+      "source": "cannyrun.com"
+    },
+    {
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 71,
+      "comments": 70,
+      "source": "keithbradnam.com"
+    },
+    {
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "score": 13,
+      "comments": 0,
       "source": "lwn.net"
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 124,
-      "comments": 90,
-      "source": "petapixel.com"
-    },
-    {
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "score": 114,
-      "comments": 25,
-      "source": "media.ccc.de"
     },
     {
       "title": "Fil-C Forks",
       "url": "https://fil-c.org/forks",
-      "score": 8,
-      "comments": 0,
+      "score": 119,
+      "comments": 4,
       "source": "fil-c.org"
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 256,
-      "comments": 79,
-      "source": "f-droid.org"
-    },
-    {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "score": 387,
-      "comments": 246,
-      "source": "finance.yahoo.com"
-    },
-    {
-      "title": "Cyclone vs. the file cache: Benchmarking a memory-mapped page cache",
-      "url": "https://modpagespeed.com/blog/cyclone-cache-vs-file-cache-benchmark/",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "url": "https://github.com/RoanBrand/espix",
       "score": 11,
       "comments": 1,
-      "source": "modpagespeed.com"
+      "source": "github.com"
+    },
+    {
+      "title": "FreeBSD Is Ready for 2038",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "score": 16,
+      "comments": 10,
+      "source": "vivianvoss.net"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 157,
+      "comments": 117,
+      "source": "science.org"
+    },
+    {
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "score": 10,
+      "comments": 0,
+      "source": "faroutmagazine.co.uk"
     },
     {
       "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
       "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "score": 4,
-      "comments": 0,
+      "score": 37,
+      "comments": 10,
       "source": "jonglage.net"
     },
     {
-      "title": "Goodbye EC-256",
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "score": 106,
-      "comments": 61,
-      "source": "feistyduck.com"
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "score": 146,
+      "comments": 80,
+      "source": "dr-knz.net"
     },
     {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "url": "https://ghuntley.com/quine/",
-      "score": 149,
-      "comments": 100,
-      "source": "ghuntley.com"
+      "title": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "score": 290,
+      "comments": 252,
+      "source": "bcantrill.dtrace.org"
     },
     {
-      "title": "Simulation of Gravitation",
-      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "score": 44,
-      "comments": 6,
-      "source": "wedesoft.de"
-    },
-    {
-      "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
-      "url": "https://github.com/pgmesa/raxis",
-      "score": 45,
+      "title": "BeanDeck: A Z80 Cyberdeck",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "score": 18,
       "comments": 2,
-      "source": "github.com"
-    },
-    {
-      "title": "Show HN: Picgrep \u2013 ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "score": 200,
-      "comments": 39,
-      "source": "github.com"
+      "source": "painfuldiodes.wordpress.com"
     }
   ],
   "security": [
