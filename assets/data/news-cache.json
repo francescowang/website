@@ -1,200 +1,193 @@
 {
   "tech": [
     {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 135,
+      "comments": 38,
+      "source": "charemza.name"
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 696,
+      "comments": 159,
+      "source": "github.com"
+    },
+    {
       "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
       "url": "https://thelastshelf.org/",
-      "score": 87,
-      "comments": 4,
+      "score": 767,
+      "comments": 168,
       "source": "thelastshelf.org"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "score": 174,
+      "comments": 52,
+      "source": "aaddrick.com"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "score": 325,
+      "comments": 98,
+      "source": "floodlightnews.org"
+    },
+    {
+      "title": "How not to release historic source code (2024)",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "score": 39,
+      "comments": 12,
+      "source": "os2museum.com"
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 705,
-      "comments": 176,
+      "score": 942,
+      "comments": 241,
       "source": "river.ai"
     },
     {
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "score": 18,
-      "comments": 1,
-      "source": "autodidacts.io"
-    },
-    {
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "score": 24,
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "score": 26,
       "comments": 0,
-      "source": "scitechdaily.com"
+      "source": "explainextended.com"
     },
     {
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "score": 23,
-      "comments": 3,
-      "source": "sciencealert.com"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 770,
-      "comments": 596,
-      "source": "github.com"
+      "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+      "url": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+      "score": 9,
+      "comments": 1,
+      "source": "media.ccc.de"
     },
     {
       "title": "Bliss lies on the other side of boredom",
       "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "score": 20,
-      "comments": 0,
+      "score": 192,
+      "comments": 37,
       "source": "henrikkarlsson.xyz"
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "score": 115,
+      "comments": 43,
+      "source": "apnews.com"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "score": 139,
+      "comments": 21,
+      "source": "scitechdaily.com"
     },
     {
       "title": "Optimus Gen 3 plays soccer [video]",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "score": 48,
-      "comments": 28,
+      "score": 206,
+      "comments": 280,
       "source": "youtube.com"
     },
     {
       "title": "Open Problems in History",
       "url": "https://historyproblems.com/about",
-      "score": 123,
-      "comments": 40,
+      "score": 196,
+      "comments": 52,
       "source": "historyproblems.com"
-    },
-    {
-      "title": "Grok 5",
-      "url": "https://spacexsi.com/news/grok-5",
-      "score": 833,
-      "comments": 603,
-      "source": "spacexsi.com"
-    },
-    {
-      "title": "Keeping SSH keys off my laptop",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-      "score": 43,
-      "comments": 7,
-      "source": "gavin.carothers.name"
-    },
-    {
-      "title": "The Art of Spying",
-      "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-      "score": 13,
-      "comments": 0,
-      "source": "engelsbergideas.com"
-    },
-    {
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "score": 76,
-      "comments": 30,
-      "source": "rose-hulman.edu"
-    },
-    {
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "score": 7,
-      "comments": 0,
-      "source": "dave.cheney.net"
-    },
-    {
-      "title": "The Rest Is Noise",
-      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
-      "score": 17,
-      "comments": 2,
-      "source": "blog.coredump.cx"
-    },
-    {
-      "title": "1950s television \u2013 6 channels, live streaming",
-      "url": "https://1950stelevision.com/",
-      "score": 12,
-      "comments": 3,
-      "source": "1950stelevision.com"
-    },
-    {
-      "title": "Why you can't get into big marathons anymore",
-      "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
-      "score": 30,
-      "comments": 74,
-      "source": "cannyrun.com"
-    },
-    {
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "score": 71,
-      "comments": 70,
-      "source": "keithbradnam.com"
-    },
-    {
-      "title": "A new generation of futexes",
-      "url": "https://lwn.net/Articles/1102988/",
-      "score": 13,
-      "comments": 0,
-      "source": "lwn.net"
-    },
-    {
-      "title": "Fil-C Forks",
-      "url": "https://fil-c.org/forks",
-      "score": 119,
-      "comments": 4,
-      "source": "fil-c.org"
     },
     {
       "title": "Espix: A small Unix-like operating system for the ESP32",
       "url": "https://github.com/RoanBrand/espix",
-      "score": 11,
-      "comments": 1,
+      "score": 108,
+      "comments": 24,
       "source": "github.com"
     },
     {
-      "title": "FreeBSD Is Ready for 2038",
-      "url": "https://vivianvoss.net/blog/freebsd-2038",
-      "score": 16,
-      "comments": 10,
-      "source": "vivianvoss.net"
+      "title": "Beating Posits at Their Own Game: Takum Arithmetic",
+      "url": "https://arxiv.org/abs/2404.18603",
+      "score": 20,
+      "comments": 2,
+      "source": "arxiv.org"
     },
     {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 157,
-      "comments": 117,
-      "source": "science.org"
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "score": 170,
+      "comments": 79,
+      "source": "gavin.carothers.name"
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 1096,
+      "comments": 757,
+      "source": "spacexsi.com"
+    },
+    {
+      "title": "\"Read Kierkegaard. And Flush.\"",
+      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+      "score": 56,
+      "comments": 23,
+      "source": "oldster.substack.com"
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "score": 97,
+      "comments": 26,
+      "source": "autodidacts.io"
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "score": 30,
+      "comments": 12,
+      "source": "github.com"
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "score": 130,
+      "comments": 185,
+      "source": "keithbradnam.com"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "score": 155,
+      "comments": 78,
+      "source": "aartaka.me"
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "score": 54,
+      "comments": 8,
+      "source": "dave.cheney.net"
     },
     {
       "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
       "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
-      "score": 10,
-      "comments": 0,
+      "score": 67,
+      "comments": 8,
       "source": "faroutmagazine.co.uk"
     },
     {
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "score": 37,
-      "comments": 10,
-      "source": "jonglage.net"
+      "title": "Show HN: Uncraq \u2013 Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "score": 32,
+      "comments": 4,
+      "source": "omalled.com"
     },
     {
-      "title": "Home Assistant, beyond the light switch",
-      "url": "https://dr-knz.net/ha/",
-      "score": 146,
-      "comments": 80,
-      "source": "dr-knz.net"
-    },
-    {
-      "title": "What do people do all day?",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "score": 290,
-      "comments": 252,
-      "source": "bcantrill.dtrace.org"
-    },
-    {
-      "title": "BeanDeck: A Z80 Cyberdeck",
-      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
-      "score": 18,
-      "comments": 2,
-      "source": "painfuldiodes.wordpress.com"
+      "title": "A new generation of futexes",
+      "url": "https://lwn.net/Articles/1102988/",
+      "score": 66,
+      "comments": 9,
+      "source": "lwn.net"
     }
   ],
   "security": [
